@@ -1,12 +1,11 @@
-# 512 - Province0512
+# 512 - Subterrel
 
 # County Title
-title = c_province0512
+title = c_subterrel
 
 # Settlements
 max_settlements = 4
-b_barony0512` = tribal
-b_barony0512a = temple
+b_subterrel = tribal
 
 # Misc
 culture = uncultured_swine

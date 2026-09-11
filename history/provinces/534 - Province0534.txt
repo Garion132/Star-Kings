@@ -1,12 +1,11 @@
-# 534 - Province0534
+# 534 - Neelanon
 
 # County Title
-title = c_province0534
+title = c_neelanon
 
 # Settlements
 max_settlements = 5
-b_barony0534` = tribal
-b_barony0534a = temple
+b_neelanon = tribal
 
 # Misc
 culture = uncultured_swine

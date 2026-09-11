@@ -1503,4 +1503,263 @@
 		death=yes
 	}
 }
-
+51680 = {
+	name= "Dahon" 
+	dynasty = 127 #Indupar
+	religion = pagan
+	culture = core_worlder
+	943.1.1={
+		birth=yes
+	}
+	1002.1.1={
+		death=yes
+	}
+}
+51690 = {
+	name= "Antbbianplourr" 
+	dynasty = 128 #Cartha
+	religion = pagan
+	culture = core_worlder
+	924.1.1={
+		birth=yes
+	}
+	987.1.1={
+		death=yes
+	}
+}
+51691 = {
+	name= "Uthorrferrell" 
+	dynasty = 128 #Cartha
+	religion = pagan
+	culture = core_worlder
+	father = 51690
+	949.1.1={
+		birth=yes
+	}
+	992.1.1={
+		death=yes
+	}
+}
+51692 = {
+	name= "Kassen" 
+	dynasty = 128 #Cartha
+	religion = pagan
+	culture = core_worlder
+	father = 51691
+	female = yes
+	968.1.1={
+		birth=yes
+	}
+	992.1.1={
+		death=yes
+	}
+}
+51692 = {
+	name= "Dullourr" 
+	dynasty = 128 #Cartha
+	religion = pagan
+	culture = core_worlder
+	father = 51691
+	female = yes
+	970.1.1={
+		birth=yes
+	}
+	992.1.1={
+		death=yes
+	}
+}
+51693 = {
+	name= "Isplourrdacartha" 
+	dynasty = 128 #Cartha
+	religion = pagan
+	culture = core_worlder
+	father = 51691
+	female = yes
+	974.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+51694 = {
+	name= "Harrandatha" 
+	dynasty = 128 #Cartha
+	religion = pagan
+	culture = core_worlder
+	father = 51691
+	979.1.1={
+		birth=yes
+	}
+	992.1.1={
+		death=yes
+	}
+}
+51700 = {
+	name= "Sebastian" 
+	dynasty = 130 #Parnell
+	religion = pagan
+	culture = core_worlder
+	951.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+51710 = {
+	name= "Gem" 
+	dynasty = 131 #Sirrom
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	942.1.1={
+		birth=yes
+	}
+	981.1.1={
+		#move to bespin
+	}
+	1010.1.1={
+		death=yes
+	}
+}
+51711 = {
+	name= "Jake" 
+	dynasty = 131 #Sirrom
+	religion = pagan
+	culture = core_worlder
+	mother = 51710
+	967.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+51712 = {
+	name= "Nile" 
+	dynasty = 132 #Owen
+	religion = pagan
+	culture = core_worlder
+	958.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+51720 = {
+	name= "Crueya" 
+	dynasty = 138 #Vandron
+	religion = pagan
+	culture = core_worlder
+	942.1.1={
+		birth=yes
+	}
+	966.1.1={
+		add_spouse = 51721
+	}
+	1012.1.1={
+		death=yes
+	}
+}
+51721 = {
+	name= "Theala" 
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	949.1.1={
+		birth=yes
+	}
+	1012.1.1={
+		death=yes
+	}
+}
+51722 = {
+	name= "Theala" 
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	father = 51720
+	mother = 51721
+	967.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+51730 = {
+	name= "" 
+	dynasty = 139 #Sreethyn
+	religion = pagan
+	culture = core_worlder
+	931.1.1={
+		birth=yes
+	}
+	1010.1.1={
+		death=yes
+	}
+}
+51740 = {
+	name= "Terr" 
+	dynasty = 140 #Taneel
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	943.1.1={
+		birth=yes
+	}
+	1010.1.1={
+		death=yes
+	}
+}
+51750 = {
+	name= "" 
+	dynasty = 141 #Kassido
+	religion = pagan
+	culture = core_worlder
+	927.1.1={
+		birth=yes
+	}
+	1001.1.1={
+		death=yes
+	}
+}
+51760 = {
+	name= "" 
+	dynasty = 142 #Garonnin
+	religion = pagan
+	culture = core_worlder
+	941.1.1={
+		birth=yes
+	}
+	987.1.1={
+		death=yes
+	}
+}
+51761 = {
+	name= "Garonnin" 
+	dynasty = 142 #Garonnin
+	religion = pagan
+	culture = core_worlder
+	father = 51760
+	962.1.1={
+		birth=yes
+	}
+	1012.1.1={
+		death=yes
+	}
+}
+51770 = {
+	name= "Tanner" 
+	dynasty = 143 #Cadaman
+	religion = pagan
+	culture = core_worlder
+	923.1.1={
+		birth=yes
+	}
+	982.1.1={
+		death=yes
+	}
+}

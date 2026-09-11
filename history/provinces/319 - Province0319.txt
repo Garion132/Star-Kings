@@ -1,12 +1,11 @@
-# 319 - Province0319
+# 319 - Terminus
 
 # County Title
-title = c_province0319
+title = c_terminus
 
 # Settlements
 max_settlements = 3
-b_barony0319` = tribal
-b_barony0319a = temple
+b_terminus = tribal
 
 # Misc
 culture = uncultured_swine

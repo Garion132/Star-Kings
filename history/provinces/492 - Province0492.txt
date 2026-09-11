@@ -1,12 +1,11 @@
-# 492 - Province0492
+# 492 - Procopia
 
 # County Title
-title = c_province0492
+title = c_procopia
 
 # Settlements
 max_settlements = 1
-b_barony0492` = tribal
-b_barony0492a = temple
+b_procopia = tribal
 
 # Misc
 culture = uncultured_swine

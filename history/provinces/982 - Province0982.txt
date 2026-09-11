@@ -1,12 +1,11 @@
-# 982 - Province0982
+# 982 - Dargulli
 
 # County Title
-title = c_province0982
+title = c_dargulli
 
 # Settlements
 max_settlements = 2
-b_barony0982` = tribal
-b_barony0982a = temple
+b_dargulli = tribal
 
 # Misc
 culture = uncultured_swine

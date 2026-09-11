@@ -1,12 +1,11 @@
-# 685 - Province0685
+# 685 - Harrin
 
 # County Title
-title = c_province0685
+title = c_harrin
 
 # Settlements
 max_settlements = 3
-b_barony0685` = tribal
-b_barony0685a = temple
+b_harrin = tribal
 
 # Misc
 culture = uncultured_swine

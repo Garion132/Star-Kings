@@ -1,12 +1,11 @@
-# 256 - Province0256
+# 256 - Faldos
 
 # County Title
-title = c_province0256
+title = c_faldos
 
 # Settlements
 max_settlements = 3
-b_barony0256` = tribal
-b_barony0256a = temple
+b_faldos = tribal
 
 # Misc
 culture = uncultured_swine

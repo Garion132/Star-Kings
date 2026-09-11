@@ -1,12 +1,11 @@
-# 902 - Province0902
+# 902 - Kath
 
 # County Title
-title = c_province0902
+title = c_kath
 
 # Settlements
 max_settlements = 3
-b_barony0902` = tribal
-b_barony0902a = temple
+b_kath = tribal
 
 # Misc
 culture = uncultured_swine

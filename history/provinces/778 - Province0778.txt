@@ -1,12 +1,11 @@
-# 778 - Province0778
+# 778 - Enisca
 
 # County Title
-title = c_province0778
+title = c_enisca
 
 # Settlements
 max_settlements = 3
-b_barony0778` = tribal
-b_barony0778a = temple
+b_enisca = tribal
 
 # Misc
 culture = uncultured_swine

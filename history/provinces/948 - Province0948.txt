@@ -1,15 +1,14 @@
-# 948 - Province0948
+# 948 - Vaklin
 
 # County Title
-title = c_province0948
+title = c_vaklin
 
 # Settlements
 max_settlements = 2
-b_barony0948` = tribal
-b_barony0948a = temple
+b_vaklin = tribal
 
 # Misc
 culture = uncultured_swine
-religion = pagan
+religion = pagan #pro Jedi
 
 # History

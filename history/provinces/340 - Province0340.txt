@@ -1,12 +1,11 @@
-# 340 - Province0340
+# 340 - Polmanar
 
 # County Title
-title = c_province0340
+title = c_polmanar
 
 # Settlements
 max_settlements = 4
-b_barony0340` = tribal
-b_barony0340a = temple
+b_polmanar = tribal
 
 # Misc
 culture = uncultured_swine

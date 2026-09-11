@@ -1,12 +1,11 @@
-# 127 - Province0127
+# 127 - Coveway
 
 # County Title
-title = c_province0127
+title = c_coveway
 
 # Settlements
 max_settlements = 2
-b_barony0127` = tribal
-b_barony0127a = temple
+b_coveway = tribal
 
 # Misc
 culture = uncultured_swine

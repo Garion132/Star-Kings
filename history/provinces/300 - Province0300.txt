@@ -1,12 +1,11 @@
 # 300 - Province0300
 
 # County Title
-title = c_province0300
+title = c_isde_naha
 
 # Settlements
 max_settlements = 1
-b_barony0300` = tribal
-b_barony0300a = temple
+b_isde_naha = tribal
 
 # Misc
 culture = uncultured_swine

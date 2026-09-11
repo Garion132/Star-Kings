@@ -1,12 +1,11 @@
-# 339 - Province0339
+# 339 - Quamar
 
 # County Title
-title = c_province0339
+title = c_quamar
 
 # Settlements
 max_settlements = 4
-b_barony0339` = tribal
-b_barony0339a = temple
+b_quamar = tribal
 
 # Misc
 culture = uncultured_swine

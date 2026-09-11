@@ -1,12 +1,11 @@
-# 222 - Province0222
+# 222 - Dahvil
 
 # County Title
-title = c_province0222
+title = c_dahvil
 
 # Settlements
 max_settlements = 3
-b_barony0222` = tribal
-b_barony0222a = temple
+b_dahvil = tribal
 
 # Misc
 culture = uncultured_swine

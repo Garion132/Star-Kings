@@ -1,12 +1,11 @@
-# 207 - Province0207
+# 207 - Zonju
 
 # County Title
-title = c_province0207
+title = c_zonju
 
 # Settlements
 max_settlements = 3
-b_barony0207` = tribal
-b_barony0207a = temple
+b_zonju = tribal
 
 # Misc
 culture = uncultured_swine

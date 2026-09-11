@@ -1,15 +1,14 @@
-# 637 - Province0637
+# 637 - Roona
 
 # County Title
-title = c_province0637
+title = c_roona
 
 # Settlements
 max_settlements = 1
-b_barony0637` = tribal
-b_barony0637a = temple
+b_roona = tribal
 
 # Misc
-culture = uncultured_swine
+culture = roonan
 religion = pagan
 
 # History

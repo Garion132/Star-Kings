@@ -1,12 +1,11 @@
-# 171 - Province0171
+# 171 - Keskin
 
 # County Title
-title = c_province0171
+title = c_keskin
 
 # Settlements
 max_settlements = 6
-b_barony0171` = tribal
-b_barony0171a = temple
+b_keskin = tribal
 
 # Misc
 culture = uncultured_swine

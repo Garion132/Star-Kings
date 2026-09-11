@@ -1,12 +1,11 @@
-# 744 - Province0744
+# 744 - Tregillis
 
 # County Title
-title = c_province0744
+title = c_tregillis
 
 # Settlements
 max_settlements = 3
-b_barony0744` = tribal
-b_barony0744a = temple
+b_tregillis = tribal
 
 # Misc
 culture = uncultured_swine

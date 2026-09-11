@@ -1,15 +1,14 @@
-# 730 - Province0730
+# 730 - Bestine
 
 # County Title
-title = c_province0730
+title = c_bestine
 
 # Settlements
 max_settlements = 3
-b_barony0730` = tribal
-b_barony0730a = temple
+b_bestine = tribal
 
 # Misc
 culture = uncultured_swine
-religion = pagan
+religion = pagan #H'kig
 
 # History

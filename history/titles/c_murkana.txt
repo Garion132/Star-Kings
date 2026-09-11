@@ -1,0 +1,6 @@
+1.1.1 = {
+	liege = k_corporate_alliance
+}
+966.1.1={
+	holder = 60320
+}

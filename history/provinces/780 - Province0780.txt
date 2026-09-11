@@ -1,12 +1,11 @@
-# 780 - Province0780
+# 780 - Woostri
 
 # County Title
-title = c_province0780
+title = c_woostri
 
 # Settlements
 max_settlements = 3
-b_barony0780` = tribal
-b_barony0780a = temple
+b_woostri = tribal
 
 # Misc
 culture = uncultured_swine

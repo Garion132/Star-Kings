@@ -1,0 +1,9 @@
+1.1.1 = {
+	liege = d_senex_sector
+}
+959.1.1={
+	holder = 51760
+}
+987.1.1={
+	holder = 51761
+}

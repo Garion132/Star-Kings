@@ -1,12 +1,11 @@
-# 224 - Province0224
+# 224 - Elbara
 
 # County Title
-title = c_province0224
+title = c_elbara
 
 # Settlements
 max_settlements = 3
-b_barony0224` = tribal
-b_barony0224a = temple
+b_elbara = tribal
 
 # Misc
 culture = uncultured_swine

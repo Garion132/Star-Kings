@@ -1,12 +1,11 @@
-# 655 - Province0655
+# 655 - Calus
 
 # County Title
-title = c_province0655
+title = c_calus
 
 # Settlements
 max_settlements = 3
-b_barony0655` = tribal
-b_barony0655a = temple
+b_calus = tribal
 
 # Misc
 culture = uncultured_swine

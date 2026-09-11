@@ -1,12 +1,11 @@
-# 39 - Province0039
+# 39 - Cattamascar
 
 # County Title
-title = c_province0039
+title = c_cattamascar
 
 # Settlements
 max_settlements = 3
-b_barony0039` = tribal
-b_barony0039a = temple
+b_cattamascar = tribal
 
 # Misc
 culture = uncultured_swine

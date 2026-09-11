@@ -1,12 +1,11 @@
-# 519 - Province0519
+# 519 - Cyphar
 
 # County Title
-title = c_province0519
+title = c_cyphar
 
 # Settlements
 max_settlements = 1
-b_barony0519` = tribal
-b_barony0519a = temple
+b_cyphar = tribal
 
 # Misc
 culture = uncultured_swine

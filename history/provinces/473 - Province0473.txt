@@ -1,12 +1,11 @@
-# 473 - Province0473
+# 473 - Feenix
 
 # County Title
-title = c_province0473
+title = c_feenix
 
 # Settlements
 max_settlements = 1
-b_barony0473` = tribal
-b_barony0473a = temple
+b_feenix = tribal
 
 # Misc
 culture = uncultured_swine

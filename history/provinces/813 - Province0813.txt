@@ -1,12 +1,11 @@
-# 813 - Province0813
+# 813 - Alakatha
 
 # County Title
-title = c_province0813
+title = c_alakatha
 
 # Settlements
 max_settlements = 3
-b_barony0813` = tribal
-b_barony0813a = temple
+b_alakatha = tribal
 
 # Misc
 culture = uncultured_swine

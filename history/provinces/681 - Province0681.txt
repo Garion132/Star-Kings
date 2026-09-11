@@ -1,12 +1,11 @@
-# 681 - Province0681
+# 681 - Teyr
 
 # County Title
-title = c_province0681
+title = c_teyr
 
 # Settlements
 max_settlements = 3
-b_barony0681` = tribal
-b_barony0681a = temple
+b_teyr = tribal
 
 # Misc
 culture = uncultured_swine

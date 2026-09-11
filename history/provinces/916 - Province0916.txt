@@ -1,12 +1,11 @@
-# 916 - Province0916
+# 916 - Arat Fraca
 
 # County Title
-title = c_province0916
+title = c_arat_fraca
 
 # Settlements
 max_settlements = 3
-b_barony0916` = tribal
-b_barony0916a = temple
+b_arat_fraca = tribal
 
 # Misc
 culture = uncultured_swine

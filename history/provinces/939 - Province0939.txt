@@ -1,12 +1,11 @@
-# 939 - Province0939
+# 939 - Opiteihr
 
 # County Title
-title = c_province0939
+title = c_opiteihr
 
 # Settlements
 max_settlements = 3
-b_barony0939` = tribal
-b_barony0939a = temple
+b_opiteihr = tribal
 
 # Misc
 culture = uncultured_swine

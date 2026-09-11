@@ -1,12 +1,11 @@
-# 701 - Province0701
+# 701 - Renillis
 
 # County Title
-title = c_province0701
+title = c_renillis
 
 # Settlements
 max_settlements = 3
-b_barony0701` = tribal
-b_barony0701a = temple
+b_renillis = tribal
 
 # Misc
 culture = uncultured_swine

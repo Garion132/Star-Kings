@@ -1,12 +1,11 @@
-# 814 - Province0814
+# 814 - Lanthe
 
 # County Title
-title = c_province0814
+title = c_lanthe
 
 # Settlements
 max_settlements = 3
-b_barony0814` = tribal
-b_barony0814a = temple
+b_lanthe = tribal
 
 # Misc
 culture = uncultured_swine

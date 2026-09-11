@@ -1,12 +1,11 @@
-# 504 - Province0504
+# 504 - Reena
 
 # County Title
-title = c_province0504
+title = c_reena
 
 # Settlements
 max_settlements = 4
-b_barony0504` = tribal
-b_barony0504a = temple
+b_reena = tribal
 
 # Misc
 culture = uncultured_swine

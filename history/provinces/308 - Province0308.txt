@@ -1,15 +1,14 @@
-# 308 - Province0308
+# 308 - Kumru
 
 # County Title
-title = c_province0308
+title = c_kumru
 
 # Settlements
 max_settlements = 3
-b_barony0308` = tribal
-b_barony0308a = temple
+b_kumru = tribal
 
 # Misc
-culture = uncultured_swine
+culture = mugaari
 religion = pagan
 
 # History

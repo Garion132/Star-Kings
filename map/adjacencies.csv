@@ -331,7 +331,8 @@ From;To;Type;Through;-1;-1;-1;-1;Comment
 0511;0459;major_river;;-1;-1;-1;-1;Diamal to Abregado-rae
 0511;0544;major_river;;-1;-1;-1;-1;Diamal to Vindalia
 0500;0544;major_river;;-1;-1;-1;-1;Giju to Vindalia
-0563;0544;major_river;;-1;-1;-1;-1;Fondor to Vindalia
+0490;0544;major_river;;-1;-1;-1;-1;Tallaan to Vindalia
+0563;0490;major_river;;-1;-1;-1;-1;Fondor to Tallaan
 0563;0578;major_river;;-1;-1;-1;-1;Fondor to Mrlsst
 0646;0578;major_river;;-1;-1;-1;-1;Thyferra to Mrlsst
 0753;0681;major_river;;-1;-1;-1;-1;Foless to Teyr
@@ -619,13 +620,17 @@ From;To;Type;Through;-1;-1;-1;-1;Comment
 0899;0939;major_river;;-1;-1;-1;-1;Vogel to Opiteihr
 0899;0823;major_river;;-1;-1;-1;-1;Vogel to Vondarc
 0550;0587;major_river;;-1;-1;-1;-1;Dolla to Belsavis
-0550;0592;major_river;;-1;-1;-1;-1;Dolla to Karfeddion
-0587;0592;major_river;;-1;-1;-1;-1;Belsavis to Karfeddion
+0550;0540;major_river;;-1;-1;-1;-1;Dolla to Atron
+0587;0540;major_river;;-1;-1;-1;-1;Belsavis to Atron
 0550;0330;major_river;;-1;-1;-1;-1;Dolla to Nothoiin
 0550;0834;major_river;;-1;-1;-1;-1;Dolla to Eriadu
 0550;0545;major_river;;-1;-1;-1;-1;Dolla to Velga
-0592;0545;major_river;;-1;-1;-1;-1;Karfeddion to Velga
-0592;0521;major_river;;-1;-1;-1;-1;Karfeddion to Ogem
+0592;0540;major_river;;-1;-1;-1;-1;Karfeddion to Atron
+0592;0537;major_river;;-1;-1;-1;-1;Karfeddion to Juvex
+0537;0545;major_river;;-1;-1;-1;-1;Juvex to Velga
+0592;0539;major_river;;-1;-1;-1;-1;Karfeddion to Kassido
+0539;0521;major_river;;-1;-1;-1;-1;Kassido to Ogem
+0539;0545;major_river;;-1;-1;-1;-1;Kassido to Velga
 0521;0545;major_river;;-1;-1;-1;-1;Ogem to Velga
 0521;0519;major_river;;-1;-1;-1;-1;Ogem to Cyphar
 0473;0519;major_river;;-1;-1;-1;-1;Feenix to Cyphar
@@ -636,8 +641,10 @@ From;To;Type;Through;-1;-1;-1;-1;Comment
 0799;0630;major_river;;-1;-1;-1;-1;Dorvalla to Kelrodo-Ai
 0834;0799;major_river;;-1;-1;-1;-1;Eriadu to Dorvalla
 0834;0816;major_river;;-1;-1;-1;-1;Eriadu to Bortras
+0534;0816;major_river;;-1;-1;-1;-1;Neelanon to Bortras
 0694;0816;major_river;;-1;-1;-1;-1;Eiattu to Bortras
-0694;0592;major_river;;-1;-1;-1;-1;Eiattu to Karfeddion
+0694;0534;major_river;;-1;-1;-1;-1;Eiattu to Neelanon
+0534;0592;major_river;;-1;-1;-1;-1;Neelanon to Karfeddion
 1487;1435;major_river;;-1;-1;-1;-1;Socorro to Bahalian
 1428;1435;major_river;;-1;-1;-1;-1;Andalasa to Bahalian
 1428;1412;major_river;;-1;-1;-1;-1;Andalasa to Reuss
@@ -899,7 +906,8 @@ From;To;Type;Through;-1;-1;-1;-1;Comment
 0452;0468;major_river;;-1;-1;-1;-1;Ord Tessebok to Qiilura
 0477;0468;major_river;;-1;-1;-1;-1;Ord Mantell to Qiilura
 0694;0734;major_river;;-1;-1;-1;-1;Eiattu to Starforge Nebula
-0806;0734;major_river;;-1;-1;-1;-1;Indupar to Starforge Nebula
+0510;0734;major_river;;-1;-1;-1;-1;Ec Pand to Starforge Nebula
+0806;0510;major_river;;-1;-1;-1;-1;Indupar to Ec Pand
 0806;0837;major_river;;-1;-1;-1;-1;Indupar to Medth
 1441;1446;major_river;;-1;-1;-1;-1;Kashyyyk to Tholatin
 1453;1446;major_river;;-1;-1;-1;-1;Mytaranor to Tholatin
@@ -1573,6 +1581,7 @@ From;To;Type;Through;-1;-1;-1;-1;Comment
 1261;1278;sea;;-1;-1;-1;-1;Svivren to Maryx Minor
 1116;1149;sea;;-1;-1;-1;-1;Ma'ar Shaddam to Taroon 
 1447;1510;sea;;-1;-1;-1;-1;Skynara to Nedij 
+0507;1510;sea;;-1;-1;-1;-1;Sabrix to Nedij 
 0345;1435;sea;;-1;-1;-1;-1;Sperin to Bahalian
 0366;0382;major_river;;-1;-1;-1;-1;Orto Plutonia to Pantora 
 1389;0366;sea;;-1;-1;-1;-1;Alzoc to Plutonia
@@ -1703,4 +1712,134 @@ From;To;Type;Through;-1;-1;-1;-1;Comment
 0881;0853;sea;;-1;-1;-1;-1;Sluis Van to Bpfassh
 0883;0853;sea;;-1;-1;-1;-1;Praesitlyn to Bpfassh
 0839;0853;sea;;-1;-1;-1;-1;Denab to Bpfassh
-0839;0880;sea;;-1;-1;-1;-1;Denab to Dagobah
+0839;0880;sea;;-1;-1;-1;-1;Denab to Dagobah 
+0292;0323;sea;;-1;-1;-1;-1;Rrulinn to Dalisor
+0292;0249;sea;;-1;-1;-1;-1;Rrulinn to Quaensan Prime
+0332;0379;sea;;-1;-1;-1;-1;Kaal to Abraxas
+0859;0898;sea;;-1;-1;-1;-1;Affa to Hillindor
+0771;0776;sea;;-1;-1;-1;-1;Kelada to Devaron
+0500;0486;sea;;-1;-1;-1;-1;Giju to Cilpar
+0508;0486;sea;;-1;-1;-1;-1;Laakteen Depot to Cilpar
+0855;0916;sea;;-1;-1;-1;-1;Condular to Arat Fraca
+0797;0822;sea;;-1;-1;-1;-1;Belazura to Motexx
+0833;0822;sea;;-1;-1;-1;-1;Froswythe to Motexx
+0797;0757;sea;;-1;-1;-1;-1;Belazura to Sanjin
+0733;0757;sea;;-1;-1;-1;-1;Sestria to Sanjin
+0723;0757;sea;;-1;-1;-1;-1;Andara to Sanjin
+0563;0491;sea;;-1;-1;-1;-1;Fondor to Lamuir
+0492;0491;sea;;-1;-1;-1;-1;Procopia to Lamuir
+0492;0490;sea;;-1;-1;-1;-1;Procopia to Tallaan
+0492;0494;sea;;-1;-1;-1;-1;Procopia to Calipsa
+0492;0496;sea;;-1;-1;-1;-1;Procopia to Obulette
+0501;0496;sea;;-1;-1;-1;-1;Javis to Obulette
+0501;0504;sea;;-1;-1;-1;-1;Javis to Reena
+0488;0491;sea;;-1;-1;-1;-1;Aleron to Lamuir
+0578;0491;sea;;-1;-1;-1;-1;Mrlsst to Lamuir
+0490;0491;sea;;-1;-1;-1;-1;Tallaan to Lamuir
+0700;0730;sea;;-1;-1;-1;-1;Tomo-Reth to Bestine
+0700;0672;sea;;-1;-1;-1;-1;Tomo-Reth to Norah
+0646;0672;sea;;-1;-1;-1;-1;Thyferra to Norah
+0674;0586;sea;;-1;-1;-1;-1;Moorja to Ukatis
+0760;0794;sea;;-1;-1;-1;-1;Beltrix to Roundtree
+0760;0730;sea;;-1;-1;-1;-1;Beltrix to Bestine
+0862;0819;sea;;-1;-1;-1;-1;Kooriva to Las Lagon
+1757;1825;sea;;-1;-1;-1;-1;Ossus to Murkana
+1807;1825;sea;;-1;-1;-1;-1;Soruus to Murkana
+0902;0931;sea;;-1;-1;-1;-1;Kath to Haruun Kal
+0989;0931;sea;;-1;-1;-1;-1;Malastare to Haruun Kal
+0370;0393;sea;;-1;-1;-1;-1;Omar to Delphon
+0404;0398;sea;;-1;-1;-1;-1;Fwatna to Polis Massa
+0512;0398;sea;;-1;-1;-1;-1;Subterrel to Polis Massa
+0512;0404;sea;;-1;-1;-1;-1;Subterrel to Fwatna
+0512;0558;sea;;-1;-1;-1;-1;Subterrel to Shiva IV
+0319;0365;sea;;-1;-1;-1;-1;Terminius to Delrakkin
+0239;0207;sea;;-1;-1;-1;-1;Imynusoph to Zonju
+0305;0256;sea;;-1;-1;-1;-1;Manpha to Faldos
+0247;0256;sea;;-1;-1;-1;-1;Saijo to Faldos
+0247;0182;sea;;-1;-1;-1;-1;Saijo to Cantros
+0165;0182;sea;;-1;-1;-1;-1;Anoth to Cantros
+0182;0124;sea;;-1;-1;-1;-1;Cantros to Needan
+0076;0088;sea;;-1;-1;-1;-1;Red Nebula to Mephout
+0088;0099;sea;;-1;-1;-1;-1;Mephout to Skye
+0515;0099;sea;;-1;-1;-1;-1;Varada to Skye
+0515;0520;sea;;-1;-1;-1;-1;Varada to Rhamalai
+0117;0520;sea;;-1;-1;-1;-1;Thakwaa to Rhamalai
+0117;0515;sea;;-1;-1;-1;-1;Thakwaa to Varada
+0117;0132;sea;;-1;-1;-1;-1;Thakwaa to Absit
+0117;0524;sea;;-1;-1;-1;-1;Thakwaa to Veccacopia
+0117;0114;sea;;-1;-1;-1;-1;Thakwaa to Virgillia
+0524;0132;sea;;-1;-1;-1;-1;Veccacopia to Absit
+0524;0137;sea;;-1;-1;-1;-1;Veccacopia to Sump
+0294;0354;sea;;-1;-1;-1;-1;Sil'Lume to Barkhesh
+0171;0526;sea;;-1;-1;-1;-1;Keskin to Karra
+0222;0526;sea;;-1;-1;-1;-1;Dahvil to Karra
+0189;0526;sea;;-1;-1;-1;-1;Najarka to Karra
+0189;0528;sea;;-1;-1;-1;-1;Najarka to Salteract
+0294;0528;sea;;-1;-1;-1;-1;Sil'Lume to Salteract
+0222;0524;sea;;-1;-1;-1;-1;Dahvil to Veccacopia
+0222;0171;sea;;-1;-1;-1;-1;Dahvil to Keskin
+0222;0137;sea;;-1;-1;-1;-1;Dahvil to Sump
+0118;0127;sea;;-1;-1;-1;-1;Ryoone to Coveway
+0114;0127;sea;;-1;-1;-1;-1;Virgillia to Coveway
+0118;0110;sea;;-1;-1;-1;-1;Ryoone to Lanteeb
+0131;0110;sea;;-1;-1;-1;-1;Bastooine to Lanteeb
+0125;0110;sea;;-1;-1;-1;-1;Corbett Cluster to Lanteeb
+0125;0131;sea;;-1;-1;-1;-1;Corbett Cluster to Bastooine
+0125;0128;sea;;-1;-1;-1;-1;Corbett Cluster to Cheelit
+0102;0104;sea;;-1;-1;-1;-1;Abbaji to Trenwyth
+0183;0193;sea;;-1;-1;-1;-1;Iast to Porchello
+0165;0151;sea;;-1;-1;-1;-1;Anoth to Kinooine
+0411;0412;sea;;-1;-1;-1;-1;New Balosar to Copperline
+0411;0408;sea;;-1;-1;-1;-1;New Balosar to Gholondreine
+0374;0408;sea;;-1;-1;-1;-1;Solibus to Gholondreine
+0579;0586;sea;;-1;-1;-1;-1;Quesaya to Ukatis
+0608;0629;sea;;-1;-1;-1;-1;Borkyne to Rainos Cluster
+0686;0629;sea;;-1;-1;-1;-1;Ord Vaug to Rainos Cluster
+0686;0621;sea;;-1;-1;-1;-1;Ord Vaug to Nkllon
+0224;0193;sea;;-1;-1;-1;-1;Elbara to Porchello
+0089;0090;sea;;-1;-1;-1;-1;Firrerre to Houche
+0087;0090;sea;;-1;-1;-1;-1;Rattatak to Houche
+0084;0090;sea;;-1;-1;-1;-1;Bunduki to Houche
+0084;0532;sea;;-1;-1;-1;-1;Bunduki to Panatha
+0089;0078;sea;;-1;-1;-1;-1;Firrerre to Fusai
+0091;0078;sea;;-1;-1;-1;-1;Sanyassa to Fusai
+0087;0083;sea;;-1;-1;-1;-1;Rattatak to Gannaria
+0082;0083;sea;;-1;-1;-1;-1;Zaddja to Gannaria
+0092;0083;sea;;-1;-1;-1;-1;Codia to Gannaria
+0092;0082;sea;;-1;-1;-1;-1;Codia to Zaddja
+0070;0065;sea;;-1;-1;-1;-1;Bakura to Kammia
+0061;0065;sea;;-1;-1;-1;-1;B'knos to Kammia
+0061;0057;sea;;-1;-1;-1;-1;B'knos to G'rho
+0039;0057;sea;;-1;-1;-1;-1;Cattamascar to G'rho
+0039;0009;sea;;-1;-1;-1;-1;Cattamascar to Lwhekk
+0519;0557;sea;;-1;-1;-1;-1;Cyphar to Naalol
+0459;0457;sea;;-1;-1;-1;-1;Abregado-rae to Gerrard
+0459;0506;sea;;-1;-1;-1;-1;Abregado-rae to Eamus
+0459;0516;sea;;-1;-1;-1;-1;Abregado-rae to Plexis
+0567;0516;sea;;-1;-1;-1;-1;Frego to Plexis
+0567;0605;sea;;-1;-1;-1;-1;Frego to Iphigin
+0459;0426;sea;;-1;-1;-1;-1;Abregado-rae to Steelious
+0443;0426;sea;;-1;-1;-1;-1;Belgaroth to Steelious
+0443;0470;sea;;-1;-1;-1;-1;Belgaroth to Dentaal
+0393;0426;sea;;-1;-1;-1;-1;Delphon to Steelious
+0439;0457;sea;;-1;-1;-1;-1;Thracior to Gerrard
+0410;0457;sea;;-1;-1;-1;-1;Thebeon to Gerrard
+0511;0556;sea;;-1;-1;-1;-1;Diamal to Isht
+0516;0556;sea;;-1;-1;-1;-1;Plexis to Isht
+0605;0556;sea;;-1;-1;-1;-1;Iphigin to Isht
+0516;0506;sea;;-1;-1;-1;-1;Plexis to Eamus
+0457;0506;sea;;-1;-1;-1;-1;Gerrard to Eamus
+0439;0465;sea;;-1;-1;-1;-1;Thracior to Botor
+0439;0425;sea;;-1;-1;-1;-1;Thracior to Daupherm
+0425;0465;sea;;-1;-1;-1;-1;Daupherm to Botor
+0457;0541;sea;;-1;-1;-1;-1;Gerrard to Thomork
+0536;0541;sea;;-1;-1;-1;-1;Khomm to Thomork
+0536;0547;sea;;-1;-1;-1;-1;Khomm to Crystan
+0536;0480;sea;;-1;-1;-1;-1;Khomm to Dulvoyinn
+0444;0480;sea;;-1;-1;-1;-1;Constancia to Dulvoyinn
+0444;0438;sea;;-1;-1;-1;-1;Constancia to Lialic
+0448;0438;sea;;-1;-1;-1;-1;Zamael to Lialic
+0448;0446;sea;;-1;-1;-1;-1;Zamael to Kalist
+0242;0272;sea;;-1;-1;-1;-1;Dahrtag to Cuvacia
+0215;0226;sea;;-1;-1;-1;-1;Hjaff to Inysh
+0206;0225;sea;;-1;-1;-1;-1;Kitel Phard to Questal

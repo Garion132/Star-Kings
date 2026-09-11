@@ -1,12 +1,11 @@
-# 798 - Province0798
+# 798 - Daemen
 
 # County Title
-title = c_province0798
+title = c_daemen
 
 # Settlements
 max_settlements = 3
-b_barony0798` = tribal
-b_barony0798a = temple
+b_daemen = tribal
 
 # Misc
 culture = uncultured_swine

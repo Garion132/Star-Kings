@@ -1,12 +1,11 @@
-# 924 - Province0924
+# 924 - Heptalia
 
 # County Title
-title = c_province0924
+title = c_heptalia
 
 # Settlements
 max_settlements = 3
-b_barony0924` = tribal
-b_barony0924a = temple
+b_heptalia = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,15 +1,14 @@
-# 690 - Province0690
+# 690 - Yag'Dhul
 
 # County Title
-title = c_province0690
+title = c_yag_dhul
 
 # Settlements
 max_settlements = 3
-b_barony0690` = tribal
-b_barony0690a = temple
+b_yag_dhul = tribal
 
 # Misc
-culture = uncultured_swine
+culture = givin
 religion = pagan
 
 # History

@@ -1,15 +1,14 @@
-# 137 - Province0137
+# 137 - Sump
 
 # County Title
-title = c_province0137
+title = c_sump
 
 # Settlements
 max_settlements = 5
-b_barony0137` = tribal
-b_barony0137a = temple
+b_sump = tribal
 
 # Misc
-culture = uncultured_swine
+culture = nuknog
 religion = pagan
 
 # History

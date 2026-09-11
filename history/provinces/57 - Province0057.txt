@@ -1,12 +1,11 @@
-# 57 - Province0057
+# 57 - G'rho
 
 # County Title
-title = c_province0057
+title = c_g_rho
 
 # Settlements
 max_settlements = 3
-b_barony0057` = tribal
-b_barony0057a = temple
+b_g_rho = tribal
 
 # Misc
 culture = uncultured_swine

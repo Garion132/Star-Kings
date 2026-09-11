@@ -1,12 +1,11 @@
-# 674 - Province0674
+# 674 - Moorja
 
 # County Title
-title = c_province0674
+title = c_moorja
 
 # Settlements
 max_settlements = 3
-b_barony0674` = tribal
-b_barony0674a = temple
+b_moorja = tribal
 
 # Misc
 culture = uncultured_swine

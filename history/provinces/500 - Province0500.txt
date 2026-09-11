@@ -1,15 +1,14 @@
-# 500 - Province0500
+# 500 - Giju
 
 # County Title
-title = c_province0500
+title = c_giju
 
 # Settlements
 max_settlements = 1
-b_barony0500` = tribal
-b_barony0500a = temple
+b_giju = tribal
 
 # Misc
-culture = uncultured_swine
+culture = herglic
 religion = pagan
 
 # History

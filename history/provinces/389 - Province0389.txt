@@ -1,12 +1,11 @@
-# 389 - Province0389
+# 389 - Calonica
 
 # County Title
-title = c_province0389
+title = c_calonica
 
 # Settlements
 max_settlements = 4
-b_barony0389` = tribal
-b_barony0389a = temple
+b_calonica = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,12 +1,11 @@
-# 494 - Province0494
+# 494 - Calipsa
 
 # County Title
-title = c_province0494
+title = c_calipsa
 
 # Settlements
 max_settlements = 4
-b_barony0494` = tribal
-b_barony0494a = temple
+b_calipsa = tribal
 
 # Misc
 culture = uncultured_swine

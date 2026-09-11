@@ -1,12 +1,11 @@
-# 806 - Province0806
+# 806 - Indupar
 
 # County Title
-title = c_province0806
+title = c_indupar
 
 # Settlements
 max_settlements = 2
-b_barony0806` = tribal
-b_barony0806a = temple
+b_indupar = tribal
 
 # Misc
 culture = uncultured_swine

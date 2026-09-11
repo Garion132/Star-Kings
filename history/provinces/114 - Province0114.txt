@@ -1,12 +1,12 @@
-# 114 - Province0114
+# 114 - Virgillia
 
 # County Title
-title = c_province0114
+title = c_virgillia
 
 # Settlements
 max_settlements = 4
-b_barony0114` = tribal
-b_barony0114a = temple
+b_virgillia = tribal
+b_virgillia_7 = tribal
 
 # Misc
 culture = uncultured_swine

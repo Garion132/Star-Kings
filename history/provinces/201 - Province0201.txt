@@ -1,12 +1,11 @@
-# 201 - Province0201
+# 201 - Abridon
 
 # County Title
-title = c_province0201
+title = c_abridon
 
 # Settlements
 max_settlements = 3
-b_barony0201` = tribal
-b_barony0201a = temple
+b_abridon = tribal
 
 # Misc
 culture = uncultured_swine

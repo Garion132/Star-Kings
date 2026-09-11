@@ -1,12 +1,11 @@
-# 528 - Province0528
+# 528 - Salteract
 
 # County Title
-title = c_province0528
+title = c_salteract
 
 # Settlements
 max_settlements = 2
-b_barony0528` = tribal
-b_barony0528a = temple
+b_salteract = tribal
 
 # Misc
 culture = uncultured_swine

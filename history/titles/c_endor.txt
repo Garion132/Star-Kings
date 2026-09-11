@@ -1,0 +1,21 @@
+900.1.1 = {#Endor is set aside as a nature reserve
+	set_tribute_suzerain = {
+		who = e_gal_republic
+		type = permanent 
+	}
+}
+967.1.1 = {
+	holder = 60380
+}
+1000.6.1 = {
+	holder = 60381
+}
+1003.1.1={
+	liege = e_gal_republic
+}
+1004.1.1={
+	#liege = e_new_republic
+}
+1010.1.1 = {
+	holder = 60385
+}

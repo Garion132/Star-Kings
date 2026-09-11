@@ -1,12 +1,11 @@
-# 78 - Province0078
+# 78 - Fusai
 
 # County Title
-title = c_province0078
+title = c_fusai
 
 # Settlements
 max_settlements = 4
-b_barony0078` = tribal
-b_barony0078a = temple
+b_fusai = tribal
 
 # Misc
 culture = uncultured_swine

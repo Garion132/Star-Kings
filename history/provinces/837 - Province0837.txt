@@ -1,12 +1,11 @@
-# 837 - Province0837
+# 837 - Medth
 
 # County Title
-title = c_province0837
+title = c_medth
 
 # Settlements
 max_settlements = 3
-b_barony0837` = tribal
-b_barony0837a = temple
+b_medth = tribal
 
 # Misc
 culture = uncultured_swine

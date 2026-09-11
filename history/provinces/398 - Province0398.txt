@@ -1,15 +1,14 @@
-# 398 - Province0398
+# 398 - Polis Massa
 
 # County Title
-title = c_province0398
+title = c_polis_massa
 
 # Settlements
 max_settlements = 4
-b_barony0398` = tribal
-b_barony0398a = temple
+b_polis_massa = tribal
 
 # Misc
-culture = uncultured_swine
+culture = kallidahin
 religion = pagan
 
 # History

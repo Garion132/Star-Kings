@@ -1,12 +1,11 @@
-# 440 - Province0440
+# 440 - Miztoc
 
 # County Title
-title = c_province0440
+title = c_miztoc
 
 # Settlements
 max_settlements = 4
-b_barony0440` = tribal
-b_barony0440a = temple
+b_miztoc = tribal
 
 # Misc
 culture = uncultured_swine

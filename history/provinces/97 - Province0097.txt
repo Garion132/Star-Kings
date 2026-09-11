@@ -1,15 +1,14 @@
-# 97 - Province0097
+# 97 - Maya Kovel
 
 # County Title
-title = c_province0097
+title = c_maya_kovel
 
 # Settlements
 max_settlements = 1
-b_barony0097` = tribal
-b_barony0097a = temple
+b_maya_kovel = tribal
 
 # Misc
-culture = uncultured_swine
+culture = ayrou
 religion = pagan
 
 # History

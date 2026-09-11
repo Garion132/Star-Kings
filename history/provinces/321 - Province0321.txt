@@ -1,12 +1,11 @@
-# 321 - Province0321
+# 321 - Javin
 
 # County Title
-title = c_province0321
+title = c_javin
 
 # Settlements
 max_settlements = 2
-b_barony0321` = tribal
-b_barony0321a = temple
+b_javin = tribal
 
 # Misc
 culture = uncultured_swine

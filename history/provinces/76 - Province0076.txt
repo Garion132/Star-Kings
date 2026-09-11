@@ -1,12 +1,11 @@
-# 76 - Province0076
+# 76 - Red Nebula
 
 # County Title
-title = c_province0076
+title = c_red_nebula
 
 # Settlements
 max_settlements = 4
-b_barony0076` = tribal
-b_barony0076a = temple
+b_red_nebula = tribal
 
 # Misc
 culture = uncultured_swine

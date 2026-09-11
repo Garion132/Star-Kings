@@ -1,12 +1,11 @@
-# 557 - Province0557
+# 557 - Naalol
 
 # County Title
-title = c_province0557
+title = c_naalol
 
 # Settlements
 max_settlements = 5
-b_barony0557` = tribal
-b_barony0557a = temple
+b_naalol = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,12 +1,11 @@
-# 249 - Province0249
+# 249 - Quaensan Prime
 
 # County Title
-title = c_province0249
+title = c_quaensan_prime
 
 # Settlements
 max_settlements = 3
-b_barony0249` = tribal
-b_barony0249a = temple
+b_quaensan_prime = tribal
 
 # Misc
 culture = uncultured_swine

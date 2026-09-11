@@ -1,12 +1,11 @@
-# 899 - Province0899
+# 899 - Vogel
 
 # County Title
-title = c_province0899
+title = c_vogel
 
 # Settlements
 max_settlements = 3
-b_barony0899` = tribal
-b_barony0899a = temple
+b_vogel = tribal
 
 # Misc
 culture = uncultured_swine

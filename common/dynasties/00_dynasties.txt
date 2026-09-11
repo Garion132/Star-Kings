@@ -446,3 +446,127 @@
 	name="Do"
 	culture="core_worlder"
 }
+113={
+	name="Ulrahk"
+	culture="devaronian"
+}
+114={
+	name="Mecetti"
+	culture="core_worlder"
+}
+115={
+	name="Calipsa"
+	culture="core_worlder"
+}
+116={
+	name="Reena"
+	culture="core_worlder"
+}
+117={
+	name="Zar"
+	culture="core_worlder"
+}
+118={
+	name="Bel"
+	culture="core_worlder"
+}
+119={
+	name="Isard"
+	culture="core_worlder"
+}
+120={
+	name="Hirf"
+	culture="vratix"
+}
+121={
+	name="Arakyd"
+	culture="core_worlder"
+}
+122={
+	name="Sabrin"
+	culture="core_worlder"
+}
+123={
+	name="Scoritoles"
+	culture="givin"
+}
+124={
+	name="Gane"
+	culture="roonan"
+}
+125={
+	name="Setag"
+	culture="core_worlder"
+}
+126={
+	name="Argente"
+	culture="core_worlder"
+}
+127={
+	name="Indupar"
+	culture="core_worlder"
+}
+128={
+	name="Cartha"
+	culture="core_worlder"
+}
+129={
+	name="Tymb"
+	culture="sullustan"
+}
+130={
+	name="Parnell"
+	culture="core_worlder"
+}
+131={
+	name="Sirrom"
+	culture="core_worlder"
+}
+132={
+	name="Owen"
+	culture="core_worlder"
+}
+133={
+	name="Donte"
+	culture="advozse"
+}
+134={
+	name="a Jari Kintaka"
+	culture="ewok"
+}
+135={
+	name="Warrick"
+	culture="ewok"
+}
+136={
+	name="Ventress"
+	culture="dathomiri"
+}
+137={
+	name="Kirske"
+	culture="rattataki"
+}
+138={
+	name="Vandron"
+	culture="core_worlder"
+}
+139={
+	name="Sreethyn"
+	culture="core_worlder"
+}
+140={
+	name="Taneel"
+	culture="core_worlder"
+}
+141={
+	name="Kassido"
+	culture="core_worlder"
+}
+142={
+	name="Garonnin"
+	culture="core_worlder"
+}
+143={
+	name="Cadaman"
+	culture="core_worlder"
+}

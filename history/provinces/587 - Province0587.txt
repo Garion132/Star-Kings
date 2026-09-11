@@ -1,12 +1,12 @@
-# 587 - Province0587
+# 587 - Belsavis
 
 # County Title
-title = c_province0587
+title = c_belsavis
 
 # Settlements
 max_settlements = 5
-b_barony0587` = tribal
-b_barony0587a = temple
+b_belsavis = tribal
+
 
 # Misc
 culture = uncultured_swine

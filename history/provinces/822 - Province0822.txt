@@ -1,12 +1,11 @@
-# 822 - Province0822
+# 822 - Motexx
 
 # County Title
-title = c_province0822
+title = c_motexx
 
 # Settlements
 max_settlements = 3
-b_barony0822` = tribal
-b_barony0822a = temple
+b_motexx = tribal
 
 # Misc
 culture = uncultured_swine

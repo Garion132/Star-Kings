@@ -1,12 +1,11 @@
-# 819 - Province0819
+# 819 - Las Lagon
 
 # County Title
-title = c_province0819
+title = c_las_lagon
 
 # Settlements
 max_settlements = 1
-b_barony0819` = tribal
-b_barony0819a = temple
+b_las_lagon = tribal
 
 # Misc
 culture = uncultured_swine

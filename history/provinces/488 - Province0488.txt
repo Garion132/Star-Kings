@@ -1,12 +1,11 @@
-# 488 - Province0488
+# 488 - Aleron
 
 # County Title
-title = c_province0488
+title = c_aleron
 
 # Settlements
 max_settlements = 3
-b_barony0488` = tribal
-b_barony0488a = temple
+b_aleron = tribal
 
 # Misc
 culture = uncultured_swine

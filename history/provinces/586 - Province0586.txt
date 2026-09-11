@@ -1,12 +1,11 @@
-# 586 - Province0586
+# 586 - Ukatis
 
 # County Title
-title = c_province0586
+title = c_ukatis
 
 # Settlements
 max_settlements = 5
-b_barony0586` = tribal
-b_barony0586a = temple
+b_ukatis = tribal
 
 # Misc
 culture = uncultured_swine

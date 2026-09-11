@@ -1,12 +1,11 @@
-# 540 - Province0540
+# 540 - Atron
 
 # County Title
-title = c_province0540
+title = c_atron
 
 # Settlements
 max_settlements = 5
-b_barony0540` = tribal
-b_barony0540a = temple
+b_atron = tribal
 
 # Misc
 culture = uncultured_swine

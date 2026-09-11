@@ -1,12 +1,11 @@
-# 743 - Province0743
+# 743 - Droecil
 
 # County Title
-title = c_province0743
+title = c_droecil
 
 # Settlements
 max_settlements = 3
-b_barony0743` = tribal
-b_barony0743a = temple
+b_droecil = tribal
 
 # Misc
 culture = uncultured_swine

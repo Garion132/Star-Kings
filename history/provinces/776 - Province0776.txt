@@ -1,15 +1,14 @@
-# 776 - Province0776
+# 776 - Devaron
 
 # County Title
-title = c_province0776
+title = c_devaron
 
 # Settlements
 max_settlements = 2
-b_barony0776` = tribal
-b_barony0776a = temple
+b_devaron = tribal
 
 # Misc
-culture = uncultured_swine
+culture = devaronian
 religion = pagan
 
 # History

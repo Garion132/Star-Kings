@@ -1,15 +1,14 @@
-# 182 - Province0182
+# 182 - Cantros
 
 # County Title
-title = c_province0182
+title = c_cantros
 
 # Settlements
 max_settlements = 3
-b_barony0182` = tribal
-b_barony0182a = temple
+b_cantros = tribal
 
 # Misc
-culture = uncultured_swine
+culture = cantrosian
 religion = pagan
 
 # History

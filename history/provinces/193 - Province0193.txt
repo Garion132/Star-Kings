@@ -1,12 +1,11 @@
-# 193 - Province0193
+# 193 - Porchello
 
 # County Title
-title = c_province0193
+title = c_porchello
 
 # Settlements
 max_settlements = 3
-b_barony0193` = tribal
-b_barony0193a = temple
+b_porchello = tribal
 
 # Misc
 culture = uncultured_swine

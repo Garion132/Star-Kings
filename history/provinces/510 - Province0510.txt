@@ -1,12 +1,11 @@
-# 510 - Province0510
+# 510 -Ec Pand
 
 # County Title
-title = c_province0510
+title = c_ec_pand
 
 # Settlements
 max_settlements = 4
-b_barony0510` = tribal
-b_barony0510a = temple
+b_ec_pand = tribal
 
 # Misc
 culture = uncultured_swine

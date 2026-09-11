@@ -1,12 +1,11 @@
-# 75 - Province0075
+# 75 - Timora
 
 # County Title
-title = c_province0075
+title = c_timora
 
 # Settlements
 max_settlements = 4
-b_barony0075` = tribal
-b_barony0075a = temple
+b_timora = tribal
 
 # Misc
 culture = uncultured_swine

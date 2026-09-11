@@ -1,15 +1,14 @@
-# 210 - Province0210
+# 210 - Hirsi
 
 # County Title
-title = c_province0210
+title = c_hirsi
 
 # Settlements
 max_settlements = 3
-b_barony0210` = tribal
-b_barony0210a = temple
+b_hirsi = tribal
 
 # Misc
-culture = uncultured_swine
+culture = qwohog
 religion = pagan
 
 # History

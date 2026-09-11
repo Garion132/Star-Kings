@@ -1,12 +1,11 @@
-# 65 - Province0065
+# 65 - Kammia
 
 # County Title
-title = c_province0065
+title = c_kammia
 
 # Settlements
 max_settlements = 3
-b_barony0065` = tribal
-b_barony0065a = temple
+b_kammia = tribal
 
 # Misc
 culture = uncultured_swine

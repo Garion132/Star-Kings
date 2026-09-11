@@ -1,0 +1,9 @@
+1.1.1 = {
+	liege = d_rayter_sector
+}
+960.1.1={
+	holder = 51710
+}
+981.1.1={
+	holder = 51712
+}

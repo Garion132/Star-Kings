@@ -1,12 +1,11 @@
-# 496 - Province0496
+# 496 - Obulette
 
 # County Title
-title = c_province0496
+title = c_obulette
 
 # Settlements
 max_settlements = 1
-b_barony0496` = tribal
-b_barony0496a = temple
+b_obulette = tribal
 
 # Misc
 culture = uncultured_swine

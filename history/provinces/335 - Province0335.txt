@@ -1,12 +1,11 @@
-# 335 - Province0335
+# 335 - D'rinba
 
 # County Title
-title = c_province0335
+title = c_d_rinba
 
 # Settlements
 max_settlements = 4
-b_barony0335` = tribal
-b_barony0335a = temple
+b_d_rinba = tribal
 
 # Misc
 culture = uncultured_swine

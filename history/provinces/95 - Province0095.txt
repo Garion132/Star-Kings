@@ -1,15 +1,14 @@
-# 95 - Province0095
+# 95 - Annaj
 
 # County Title
-title = c_province0095
+title = c_annaj
 
 # Settlements
 max_settlements = 4
-b_barony0095` = tribal
-b_barony0095a = temple
+b_annaj = tribal
 
 # Misc
-culture = uncultured_swine
+culture = ayrou
 religion = pagan
 
 # History

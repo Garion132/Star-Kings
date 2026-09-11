@@ -1,12 +1,11 @@
-# 89 - Province0089
+# 89 - Firrerre
 
 # County Title
-title = c_province0089
+title = c_firrerre
 
 # Settlements
 max_settlements = 4
-b_barony0089` = tribal
-b_barony0089a = temple
+b_firrerre = tribal
 
 # Misc
 culture = uncultured_swine

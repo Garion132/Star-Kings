@@ -1,12 +1,11 @@
-# 771 - Province0771
+# 771 - Kelada
 
 # County Title
-title = c_province0771
+title = c_kelada
 
 # Settlements
 max_settlements = 2
-b_barony0771` = tribal
-b_barony0771a = temple
+b_kelada = tribal
 
 # Misc
 culture = uncultured_swine

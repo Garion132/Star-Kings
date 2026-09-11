@@ -1,15 +1,14 @@
-# 707 - Province0707
+# 707 - Sukkult
 
 # County Title
-title = c_province0707
+title = c_sukkult
 
 # Settlements
 max_settlements = 3
-b_barony0707` = tribal
-b_barony0707a = temple
+b_sukkult = tribal
 
 # Misc
-culture = uncultured_swine
+culture = herglic
 religion = pagan
 
 # History

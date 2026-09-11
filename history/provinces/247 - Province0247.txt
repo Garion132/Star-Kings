@@ -1,12 +1,11 @@
-# 247 - Province0247
+# 247 - Saijo
 
 # County Title
-title = c_province0247
+title = c_saijo
 
 # Settlements
 max_settlements = 3
-b_barony0247` = tribal
-b_barony0247a = temple
+b_saijo = tribal
 
 # Misc
 culture = uncultured_swine

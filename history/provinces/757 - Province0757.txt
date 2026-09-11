@@ -1,12 +1,11 @@
-# 757 - Province0757
+# 757 - Sanjin
 
 # County Title
-title = c_province0757
+title = c_sanjin
 
 # Settlements
 max_settlements = 3
-b_barony0757` = tribal
-b_barony0757a = temple
+b_sanjin = tribal
 
 # Misc
 culture = uncultured_swine

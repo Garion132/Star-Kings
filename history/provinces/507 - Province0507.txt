@@ -1,12 +1,11 @@
-# 507 - Province0507
+# 507 - Sabrix
 
 # County Title
-title = c_province0507
+title = c_sabrix
 
 # Settlements
 max_settlements = 4
-b_barony0507` = tribal
-b_barony0507a = temple
+b_sabrix = tribal
 
 # Misc
 culture = uncultured_swine

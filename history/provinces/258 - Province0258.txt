@@ -1,11 +1,11 @@
-# 258 - Province0258
+# 258 - Anoat
 
 # County Title
-title = c_province0258
+title = c_anoat
 
 # Settlements
 max_settlements = 1
-b_barony0258` = tribal
+b_anoat = tribal
 
 # Misc
 culture = uncultured_swine

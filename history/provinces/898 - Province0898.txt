@@ -1,12 +1,11 @@
-# 898 - Province0898
+# 898 - Hillindor
 
 # County Title
-title = c_province0898
+title = c_hillindor
 
 # Settlements
 max_settlements = 3
-b_barony0898` = tribal
-b_barony0898a = temple
+b_hillindor = tribal
 
 # Misc
 culture = uncultured_swine

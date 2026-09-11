@@ -1,12 +1,11 @@
-# 259 - Province0259
+# 259 - Hoth
 
 # County Title
-title = c_province0259
+title = c_hoth
 
 # Settlements
 max_settlements = 3
-b_barony0259` = tribal
-b_barony0259a = temple
+b_hoth = tribal
 
 # Misc
 culture = uncultured_swine

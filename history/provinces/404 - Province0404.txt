@@ -1,12 +1,11 @@
-# 404 - Province0404
+# 404 - Fwatna
 
 # County Title
-title = c_province0404
+title = c_fwatna
 
 # Settlements
 max_settlements = 4
-b_barony0404` = tribal
-b_barony0404a = temple
+b_fwatna = tribal
 
 # Misc
 culture = uncultured_swine

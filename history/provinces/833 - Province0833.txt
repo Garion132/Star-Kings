@@ -1,12 +1,11 @@
-# 833 - Province0833
+# 833 - Froswythe
 
 # County Title
-title = c_province0833
+title = c_froswythe
 
 # Settlements
 max_settlements = 3
-b_barony0833` = tribal
-b_barony0833a = temple
+b_froswythe = tribal
 
 # Misc
 culture = uncultured_swine

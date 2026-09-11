@@ -1,12 +1,11 @@
-# 82 - Province0082
+# 82 - Zaddja
 
 # County Title
-title = c_province0082
+title = c_zaddja
 
 # Settlements
 max_settlements = 4
-b_barony0082` = tribal
-b_barony0082a = temple
+b_zaddja = tribal
 
 # Misc
 culture = uncultured_swine

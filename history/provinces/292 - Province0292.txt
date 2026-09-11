@@ -1,12 +1,11 @@
-# 292 - Province0292
+# 292 - Rrulinn
 
 # County Title
-title = c_province0292
+title = c_rrulinn
 
 # Settlements
 max_settlements = 3
-b_barony0292` = tribal
-b_barony0292a = temple
+b_rrulinn = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,12 +1,11 @@
-# 665 - Province0665
+# 665 - Tauber
 
 # County Title
-title = c_province0665
+title = c_tauber
 
 # Settlements
 max_settlements = 1
-b_barony0665` = tribal
-b_barony0665a = temple
+b_tauber = tribal
 
 # Misc
 culture = uncultured_swine

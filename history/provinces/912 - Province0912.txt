@@ -1,15 +1,14 @@
-# 912 - Province0912
+# 912 - Borao
 
 # County Title
-title = c_province0912
+title = c_borao
 
 # Settlements
 max_settlements = 3
-b_barony0912` = tribal
-b_barony0912a = temple
+b_borao = tribal
 
 # Misc
-culture = uncultured_swine
+culture = ithorian
 religion = pagan
 
 # History

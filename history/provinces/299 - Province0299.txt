@@ -1,12 +1,11 @@
-# 299 - Province0299
+# 299 - Ione
 
 # County Title
-title = c_province0299
+title = c_ione
 
 # Settlements
 max_settlements = 3
-b_barony0299` = tribal
-b_barony0299a = temple
+b_ione = tribal
 
 # Misc
 culture = uncultured_swine

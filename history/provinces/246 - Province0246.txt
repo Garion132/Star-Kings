@@ -1,15 +1,14 @@
-# 246 - Province0246
+# 246 - Lorta
 
 # County Title
-title = c_province0246
+title = c_lorta
 
 # Settlements
 max_settlements = 3
-b_barony0246` = tribal
-b_barony0246a = temple
+b_lorta = tribal
 
 # Misc
-culture = uncultured_swine
+culture = lortan
 religion = pagan
 
 # History

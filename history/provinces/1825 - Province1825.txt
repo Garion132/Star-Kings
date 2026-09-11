@@ -1,15 +1,14 @@
-# 1825 - Province1825
+# 1825 - Murkana
 
 # County Title
-title = c_province1825
+title = c_murkana
 
 # Settlements
 max_settlements = 3
-b_barony1825` = tribal
-b_barony1825a = temple
+b_murkana = tribal
 
 # Misc
-culture = uncultured_swine
+culture = koorivar
 religion = pagan
 
 # History

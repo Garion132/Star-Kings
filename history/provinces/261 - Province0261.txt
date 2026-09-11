@@ -1,15 +1,14 @@
-# 261 - Province0261
+# 261 - Mijos
 
 # County Title
-title = c_province0261
+title = c_mijos
 
 # Settlements
 max_settlements = 3
-b_barony0261` = tribal
-b_barony0261a = temple
+b_mijos = tribal
 
 # Misc
-culture = uncultured_swine
+culture = lutrillian
 religion = pagan
 
 # History

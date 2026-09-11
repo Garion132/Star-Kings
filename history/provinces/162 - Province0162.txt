@@ -1,15 +1,14 @@
-# 162 - Province0162
+# 162 - Riflor
 
 # County Title
-title = c_province0162
+title = c_riflor
 
 # Settlements
 max_settlements = 5
-b_barony0162` = tribal
-b_barony0162a = temple
+b_riflor = tribal
 
 # Misc
-culture = uncultured_swine
+culture = advozse
 religion = pagan
 
 # History

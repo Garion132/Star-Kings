@@ -1,15 +1,14 @@
-# 365 - Province0365
+# 365 - Delrakkin
 
 # County Title
-title = c_province0365
+title = c_delrakkin
 
 # Settlements
 max_settlements = 4
-b_barony0365` = tribal
-b_barony0365a = temple
+b_delrakkin = tribal
 
 # Misc
-culture = uncultured_swine
+culture = delrakkin
 religion = pagan
 
 # History

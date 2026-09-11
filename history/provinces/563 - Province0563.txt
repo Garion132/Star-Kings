@@ -1,12 +1,11 @@
-# 563 - Province0563
+# 563 - Fondor
 
 # County Title
-title = c_province0563
+title = c_fondor
 
 # Settlements
 max_settlements = 5
-b_barony0563` = tribal
-b_barony0563a = temple
+b_fondor = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,15 +1,14 @@
-# 520 - Province0520
+# 520 - Rhamalai
 
 # County Title
-title = c_province0520
+title = c_rhamalai
 
 # Settlements
 max_settlements = 3
-b_barony0520` = tribal
-b_barony0520a = temple
+b_rhamalai = tribal
 
 # Misc
 culture = uncultured_swine
-religion = pagan
+religion = pagan #Cherishite
 
 # History

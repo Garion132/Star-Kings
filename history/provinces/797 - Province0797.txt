@@ -1,12 +1,11 @@
-# 797 - Province0797
+# 797 - Belazura
 
 # County Title
-title = c_province0797
+title = c_belazura
 
 # Settlements
 max_settlements = 3
-b_barony0797` = tribal
-b_barony0797a = temple
+b_belazura = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,12 +1,11 @@
-# 354 - Province0354
+# 354 - Barkhesh
 
 # County Title
-title = c_province0354
+title = c_barkhesh
 
 # Settlements
 max_settlements = 2
-b_barony0354` = tribal
-b_barony0354a = temple
+b_barkhesh = tribal
 
 # Misc
 culture = uncultured_swine

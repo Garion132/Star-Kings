@@ -1,15 +1,14 @@
-# 240 - Province0240
+# 240 - Lutrillia
 
 # County Title
-title = c_province0240
+title = c_lutrillia
 
 # Settlements
 max_settlements = 3
-b_barony0240` = tribal
-b_barony0240a = temple
+b_lutrillia = tribal
 
 # Misc
-culture = uncultured_swine
+culture = lutrillian
 religion = pagan
 
 # History

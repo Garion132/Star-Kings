@@ -1,15 +1,15 @@
-# 646 - Province0646
+# 646 - Thyferra
 
 # County Title
-title = c_province0646
+title = c_thyferra
 
 # Settlements
 max_settlements = 3
-b_barony0646` = tribal
-b_barony0646a = temple
+b_thyferra = tribal
+b_zalxuc_city = tribal
 
 # Misc
-culture = uncultured_swine
+culture = vratix
 religion = pagan
 
 # History

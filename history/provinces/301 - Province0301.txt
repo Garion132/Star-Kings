@@ -1,12 +1,11 @@
-# 301 - Province0301
+# 301 - Gerrenthum
 
 # County Title
-title = c_province0301
+title = c_gerrenthum
 
 # Settlements
 max_settlements = 3
-b_barony0301` = tribal
-b_barony0301a = temple
+b_gerrenthum = tribal
 
 # Misc
 culture = uncultured_swine

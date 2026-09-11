@@ -1,12 +1,11 @@
-# 189 - Province0189
+# 189 - Najarka
 
 # County Title
-title = c_province0189
+title = c_najarka
 
 # Settlements
 max_settlements = 3
-b_barony0189` = tribal
-b_barony0189a = temple
+b_najarka = tribal
 
 # Misc
 culture = uncultured_swine

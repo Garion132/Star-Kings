@@ -1,12 +1,11 @@
-# 666 - Province0666
+# 666 - Vulvarch
 
 # County Title
-title = c_province0666
+title = c_vulvarch
 
 # Settlements
 max_settlements = 3
-b_barony0666` = tribal
-b_barony0666a = temple
+b_vulvarch = tribal
 
 # Misc
 culture = uncultured_swine

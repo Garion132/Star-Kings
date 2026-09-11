@@ -473,3 +473,155 @@
 		death=yes
 	}
 }
+2160 = {
+	name = "Weston Warsheld"
+	dynasty = 115 #Calipsa
+	religion = pagan
+	culture = core_worlder
+	895.1.1={
+		birth=yes
+	}
+	1008.1.1={
+		death=yes
+	}
+}
+2170 = {
+	name = "Bodé Leobund" #X
+	dynasty = 114 #Mecetti
+	religion = pagan
+	culture = core_worlder
+	931.1.1={
+		birth=yes
+	}
+	979.1.1={
+		death=yes
+	}
+}
+2171 = {
+	name = "Bodé Leobund" #XI
+	dynasty = 114 #Mecetti
+	religion = pagan
+	culture = core_worlder
+	father = 2170
+	959.1.1={
+		birth=yes
+	}
+	1031.1.1={
+		death=yes
+	}
+}
+2180 = {
+	name = "Galen Panos"
+	dynasty = 116 #Reena
+	religion = pagan
+	culture = core_worlder
+	947.1.1={
+		birth=yes
+	}
+	1021.1.1={
+		death=yes
+	}
+}
+2190 = {
+	name = "Fang"
+	dynasty = 117 #Zar
+	religion = pagan
+	culture = core_worlder
+	947.1.1={
+		birth=yes
+	}
+	998.1.1={
+		death=yes
+	}
+}
+2200 = {
+	name = "Adol"
+	dynasty = 118 #Bel
+	religion = pagan
+	culture = core_worlder
+	931.1.1={
+		birth=yes
+	}
+	1003.1.1={
+		death=yes
+	}
+}
+2210 = {
+	name = "Armand"
+	dynasty = 119 #Isard
+	religion = pagan
+	culture = core_worlder
+	intrigue=9
+	939.1.1={
+		birth=yes
+	}
+	1000.1.1={
+		death=yes
+	}
+}
+2211 = {
+	name = "Ysanne"
+	dynasty = 119 #Isard
+	father = 2210
+	religion = pagan
+	culture = core_worlder
+	intrigue=10
+	female = yes
+	970.1.1={
+		birth=yes
+	}
+	1009.1.1={
+		death=yes
+	}
+}
+2220 = {
+	name = "Veltzz"
+	dynasty = 121 #Arakyd
+	religion = pagan
+	culture = core_worlder
+	add_trait = immortal
+	900.1.1={#9000BBY???
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+2230 = {
+	name = "Miletta"
+	dynasty = 122 #Sabrin
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	964.1.1={#
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+2231 = {
+	name = "Sallast"
+	dynasty = 122 #Sabrin
+	religion = pagan
+	culture = core_worlder
+	989.1.1={#
+		birth=yes
+	}
+	1004.1.1={
+		death=yes
+	}
+}
+
+2240 = {
+	name = "Illia"
+	dynasty = 125 #Setag
+	religion = pagan
+	culture = core_worlder
+	943.1.1={#
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}

@@ -1,12 +1,11 @@
-# 539 - Province0539
+# 539 - Kassido
 
 # County Title
-title = c_province0539
+title = c_kassido
 
 # Settlements
 max_settlements = 5
-b_barony0539` = tribal
-b_barony0539a = temple
+b_kassido = tribal
 
 # Misc
 culture = uncultured_swine

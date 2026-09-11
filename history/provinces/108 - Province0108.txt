@@ -1,12 +1,11 @@
-# 108 - Province0108
+# 108 - Lipsec
 
 # County Title
-title = c_province0108
+title = c_lipsec
 
 # Settlements
 max_settlements = 4
-b_barony0108` = tribal
-b_barony0108a = temple
+b_lipsec = tribal
 
 # Misc
 culture = uncultured_swine

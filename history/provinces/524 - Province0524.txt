@@ -1,15 +1,14 @@
-# 524 - Province0524
+# 524 - Veccacopia
 
 # County Title
-title = c_province0524
+title = c_veccacopia
 
 # Settlements
 max_settlements = 2
-b_barony0524` = tribal
-b_barony0524a = temple
+b_veccacopia = tribal
 
 # Misc
-culture = uncultured_swine
+culture = cacops
 religion = pagan
 
 # History

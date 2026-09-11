@@ -1,11 +1,11 @@
-# 863 - Province0863
+# 863 - Lohopa
 
 # County Title
-title = c_province0863
+title = c_lohopa
 
 # Settlements
 max_settlements = 1
-b_barony0863` = tribal
+b_lohopa = tribal
 
 # Misc
 culture = uncultured_swine

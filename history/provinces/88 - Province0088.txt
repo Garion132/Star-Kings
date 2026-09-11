@@ -1,15 +1,14 @@
-# 88 - Province0088
+# 88 - Mephout
 
 # County Title
-title = c_province0088
+title = c_mephout
 
 # Settlements
 max_settlements = 4
-b_barony0088` = tribal
-b_barony0088a = temple
+b_mephout = tribal
 
 # Misc
-culture = uncultured_swine
+culture = mephout
 religion = pagan
 
 # History

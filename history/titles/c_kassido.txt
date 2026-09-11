@@ -1,0 +1,6 @@
+1.1.1 = {
+	liege = d_juvex_sector
+}
+959.1.1={
+	holder = 51750
+}

@@ -1,12 +1,11 @@
-# 501 - Province0501
+# 501 - Javis
 
 # County Title
-title = c_province0501
+title = c_javis
 
 # Settlements
 max_settlements = 4
-b_barony0501` = tribal
-b_barony0501a = temple
+b_javis = tribal
 
 # Misc
 culture = uncultured_swine

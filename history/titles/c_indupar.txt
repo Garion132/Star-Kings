@@ -1,0 +1,6 @@
+1.1.1 = {
+	liege = d_induparan_crown_worlds
+}
+965.1.1={
+	holder = 51680
+}

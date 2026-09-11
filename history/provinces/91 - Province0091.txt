@@ -1,15 +1,14 @@
-# 91 - Province0091
+# 91 - Sanyassa
 
 # County Title
-title = c_province0091
+title = c_sanyassa
 
 # Settlements
 max_settlements = 4
-b_barony0091` = tribal
-b_barony0091a = temple
+b_sanyassa = tribal
 
 # Misc
-culture = uncultured_swine
+culture = sanyassan
 religion = pagan
 
 # History

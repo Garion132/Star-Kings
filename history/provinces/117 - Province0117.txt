@@ -1,15 +1,14 @@
-# 117 - Province0117
+# 117 - Thakwaa
 
 # County Title
-title = c_province0117
+title = c_thakwaa
 
 # Settlements
 max_settlements = 4
-b_barony0117` = tribal
-b_barony0117a = temple
+b_thakwaa = tribal
 
 # Misc
-culture = uncultured_swine
+culture = thakwaash
 religion = pagan
 
 # History

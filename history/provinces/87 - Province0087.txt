@@ -1,15 +1,14 @@
-# 87 - Province0087
+# 87 - Rattatak
 
 # County Title
-title = c_province0087
+title = c_rattatak
 
 # Settlements
 max_settlements = 4
-b_barony0087` = tribal
-b_barony0087a = temple
+b_rattatak = tribal
 
 # Misc
-culture = uncultured_swine
+culture = rattataki
 religion = pagan
 
 # History

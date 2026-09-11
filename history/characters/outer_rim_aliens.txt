@@ -545,7 +545,7 @@
 	name= "Beolars"
 	dynasty = 96 # Bribbs
 	religion = pagan
-	culture = bith
+	culture = sullustan
 	931.1.1={
 		birth=yes
 	}
@@ -557,7 +557,7 @@
 	name= "Siin"
 	dynasty = 97 # Suub
 	religion = pagan
-	culture = bith
+	culture = sullustan
 	931.1.1={
 		birth=yes
 	}
@@ -569,7 +569,7 @@
 	name= "Sian"
 	dynasty = 98 # Tevv
 	religion = pagan
-	culture = bith
+	culture = sullustan
 	961.1.1={
 		birth=yes
 	}
@@ -710,6 +710,358 @@
 		birth=yes
 	}
 	1020.1.1={
+		death=yes
+	}
+}
+60300 = {
+	name= "Daggibus" 
+	dynasty = 123 #Scoritoles
+	religion = pagan
+	culture = givin
+	933.1.1={
+		birth=yes
+	}
+	1020.1.1={
+		death=yes
+	}
+}
+60310 = {
+	name= "Edcel Bar" 
+	dynasty = 124 #Gane
+	religion = pagan
+	culture = roonan
+	933.1.1={
+		birth=yes
+	}
+	1020.1.1={
+		death=yes
+	}
+}
+60320 = {
+	name= "Passel" 
+	dynasty = 126 #Argente
+	religion = pagan
+	culture = koorivar
+	933.1.1={
+		birth=yes
+	}
+	1020.1.1={
+		death=yes
+	}
+}
+60330 = {
+	name= "Klarymére" 
+	#dynasty = 
+	religion = pagan
+	culture = s_kytri
+	933.1.1={
+		birth=yes
+	}
+	978.1.1={
+		death=yes
+	}
+}
+60331 = {
+	name= "Kharys" 
+	#dynasty =
+	religion = pagan
+	culture = s_kytri
+	female = yes
+	father = 60330
+	966.1.1={
+		birth=yes
+	}
+	1000.1.1={
+		death=yes
+	}
+}
+60332 = {
+	name= "Aragh" 
+	#dynasty = 
+	religion = pagan
+	culture = s_kytri
+	955.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+60340 = {
+	name= "Tyanna" 
+	dynasty = 129 #Tymb
+	religion = pagan
+	culture = sullustan
+	female = yes
+	968.1.1={
+		birth=yes
+	}
+	1020.1.1={
+		death=yes
+	}
+}
+60350 = {
+	name= "Silvu" 
+	dynasty = 133 #Donte
+	religion = pagan
+	culture = advozse
+	943.1.1={
+		birth=yes
+	}
+	1014.1.1={
+		death=yes
+	}
+}
+60360 = {
+	name= "Dhol" 
+	#dynasty = 
+	religion = pagan
+	culture = j_feh
+	female = yes
+	939.1.1={
+		birth=yes
+	}
+	993.1.1={
+		death=yes
+	}
+}
+60370 = {
+	name= "Nar-Somo-Dali" 
+	#dynasty = 
+	religion = pagan
+	culture = cerean
+	912.1.1={
+		birth=yes
+	}
+	993.1.1={
+		death=yes
+	}
+}
+60380 = {
+	name= "Buzza" 
+	dynasty = 134 #a Jari Kintaka
+	religion = pagan
+	culture = ewok
+	943.1.1={
+		birth=yes
+	}
+	1000.6.1={
+		death=yes
+	}
+}
+60381 = {
+	name= "Chirpa" 
+	dynasty = 134 #a Jari Kintaka
+	religion = pagan
+	culture = ewok
+	father = 60380
+	962.1.1={
+		birth=yes
+	}
+	982.1.1={
+		add_spouse = 60383
+	}
+	1010.1.1={
+		death=yes
+	}
+}
+60382 = {
+	name= "Bozzie" 
+	dynasty = 134 #a Jari Kintaka
+	religion = pagan
+	culture = ewok
+	father = 60380
+	female = yes
+	963.1.1={
+		birth=yes
+	}
+	1020.1.1={
+		death=yes
+	}
+}
+60383 = {
+	name= "Ra-Lee" 
+	religion = pagan
+	culture = ewok
+	female = yes
+	964.1.1={
+		birth=yes
+	}
+	1001.6.1={
+		death=yes
+	}
+}
+60384 = {
+	name= "Asha" 
+	religion = pagan
+	dynasty = 134 #a Jari Kintaka
+	culture = ewok
+	female = yes
+	father = 60381
+	mother = 60383
+	983.1.1={
+		birth=yes
+	}
+	1001.6.1={
+		death=yes
+	}
+}
+60385 = {
+	name= "Kneesaa" 
+	religion = pagan
+	dynasty = 134 #a Jari Kintaka
+	culture = ewok
+	female = yes
+	father = 60381
+	mother = 60383
+	990.1.1={
+		birth=yes
+	}
+	1040.1.1={
+		death=yes
+	}
+}
+60386 = {
+	name= "Paploo" 
+	religion = pagan
+	culture = ewok
+	mother = 60382
+	990.1.1={
+		birth=yes
+	}
+	1040.1.1={
+		death=yes
+	}
+}
+60387 = {
+	name= "Erpham" 
+	dynasty = 135 #Warrick
+	religion = pagan
+	culture = ewok
+	932.1.1={
+		birth=yes
+	}
+	981.1.1={
+		death=yes
+	}
+}
+60388 = {
+	name= "" 
+	dynasty = 135 #Warrick
+	religion = pagan
+	culture = ewok
+	951.1.1={
+		birth=yes
+	}
+	997.1.1={
+		death=yes
+	}
+}
+60389 = {
+	name= "Deej" 
+	dynasty = 135 #Warrick
+	religion = pagan
+	culture = ewok
+	971.1.1={
+		birth=yes
+	}
+	1020.1.1={
+		death=yes
+	}
+}
+60390 = {
+	name= "Shodu" 
+	religion = pagan
+	culture = ewok
+	female = yes
+	970.1.1={
+		birth=yes
+	}
+	1020.1.1={
+		death=yes
+	}
+}
+60391 = {
+	name= "Weechee" 
+	dynasty = 135 #Warrick
+	religion = pagan
+	culture = ewok
+	father = 60389
+	mother = 60390
+	989.1.1={
+		birth=yes
+	}
+	1040.1.1={
+		death=yes
+	}
+}
+60392 = {
+	name= "Widdle" 
+	dynasty = 135 #Warrick
+	religion = pagan
+	culture = ewok
+	father = 60389
+	mother = 60390
+	990.1.1={
+		birth=yes
+	}
+	1040.1.1={
+		death=yes
+	}
+}
+60393 = {
+	name= "Wicket Wystri" 
+	dynasty = 135 #Warrick
+	religion = pagan
+	culture = ewok
+	father = 60389
+	mother = 60390
+	992.1.1={
+		birth=yes
+	}
+	1010.1.1={
+		add_spouse = 60385
+	}
+	1040.1.1={
+		death=yes
+	}
+}
+60394 = {
+	name= "Winda" 
+	dynasty = 135 #Warrick
+	religion = pagan
+	culture = ewok
+	father = 60389
+	mother = 60390
+	996.1.1={
+		birth=yes
+	}
+	1040.1.1={
+		death=yes
+	}
+}
+60400 = {
+	name= "Asajj" 
+	dynasty = 136 #Ventress
+	religion = pagan
+	culture = dathomiri
+	female = yes
+	957.1.1={
+		birth=yes
+	}
+	1000.6.1={
+		death=yes
+	}
+}
+60410 = {
+	name= "Osika" 
+	dynasty = 137 #Kirske
+	religion = pagan
+	culture = rattataki #supposed to be Vollick, but its close enough to say Rattataki as i'm not adding a new culture for one character
+	927.1.1={
+		birth=yes
+	}
+	978.6.1={
 		death=yes
 	}
 }

@@ -1,12 +1,11 @@
-# 949 - Province0949
+# 949 - Jurzan
 
 # County Title
-title = c_province0949
+title = c_jurzan
 
 # Settlements
 max_settlements = 3
-b_barony0949` = tribal
-b_barony0949a = temple
+b_jurzan = tribal
 
 # Misc
 culture = uncultured_swine

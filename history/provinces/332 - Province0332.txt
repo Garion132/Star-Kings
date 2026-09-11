@@ -1,12 +1,11 @@
-# 332 - Province0332
+# 332 - Kaal
 
 # County Title
-title = c_province0332
+title = c_kaal
 
 # Settlements
 max_settlements = 1
-b_barony0332` = tribal
-b_barony0332a = temple
+b_kaal = tribal
 
 # Misc
 culture = uncultured_swine

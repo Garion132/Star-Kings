@@ -1,15 +1,14 @@
-# 305 - Province0305
+# 305 - Manpha
 
 # County Title
-title = c_province0305
+title = c_manpha
 
 # Settlements
 max_settlements = 3
-b_barony0305` = tribal
-b_barony0305a = temple
+b_manpha = tribal
 
 # Misc
-culture = uncultured_swine
+culture = shawda_ubb
 religion = pagan
 
 # History

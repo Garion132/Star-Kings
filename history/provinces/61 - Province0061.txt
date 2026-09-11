@@ -1,12 +1,11 @@
-# 61 - Province0061
+# 61 - B'knos
 
 # County Title
-title = c_province0061
+title = c_b_knos
 
 # Settlements
 max_settlements = 3
-b_barony0061` = tribal
-b_barony0061a = temple
+b_b_knos = tribal
 
 # Misc
 culture = uncultured_swine

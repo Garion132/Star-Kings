@@ -1,12 +1,11 @@
-# 90 - Province0090
+# 90 - Houche
 
 # County Title
-title = c_province0090
+title = c_houche
 
 # Settlements
 max_settlements = 4
-b_barony0090` = tribal
-b_barony0090a = temple
+b_houche = tribal
 
 # Misc
 culture = uncultured_swine

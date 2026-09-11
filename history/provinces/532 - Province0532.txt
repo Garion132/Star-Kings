@@ -1,15 +1,14 @@
-# 532 - Province0532
+# 532 - Panatha
 
 # County Title
-title = c_province0532
+title = c_panatha
 
 # Settlements
 max_settlements = 2
-b_barony0532` = tribal
-b_barony0532a = temple
+b_panatha = tribal
 
 # Misc
-culture = uncultured_swine
+culture = epicanthix
 religion = pagan
 
 # History

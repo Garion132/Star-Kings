@@ -1,12 +1,11 @@
-# 635 - Province0635
+# 635 - Epica
 
 # County Title
-title = c_province0635
+title = c_epica
 
 # Settlements
 max_settlements = 3
-b_barony0635` = tribal
-b_barony0635a = temple
+b_epica = tribal
 
 # Misc
 culture = uncultured_swine

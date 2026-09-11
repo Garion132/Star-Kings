@@ -1,12 +1,11 @@
-# 359 - Province0359
+# 359 - Kriselist
 
 # County Title
-title = c_province0359
+title = c_kriselist
 
 # Settlements
 max_settlements = 1
-b_barony0359` = tribal
-b_barony0359a = temple
+b_kriselist = tribal
 
 # Misc
 culture = uncultured_swine

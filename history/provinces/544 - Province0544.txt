@@ -1,12 +1,11 @@
-# 544 - Province0544
+# 544 - Vindalia
 
 # County Title
-title = c_province0544
+title = c_vindalia
 
 # Settlements
 max_settlements = 5
-b_barony0544` = tribal
-b_barony0544a = temple
+b_vindalia = tribal
 
 # Misc
 culture = uncultured_swine

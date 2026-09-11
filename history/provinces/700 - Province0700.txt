@@ -1,12 +1,11 @@
-# 700 - Province0700
+# 700 - Tomo-Reth
 
 # County Title
-title = c_province0700
+title = c_tomo_reth
 
 # Settlements
 max_settlements = 3
-b_barony0700` = tribal
-b_barony0700a = temple
+b_tomo_reth = tribal
 
 # Misc
 culture = uncultured_swine

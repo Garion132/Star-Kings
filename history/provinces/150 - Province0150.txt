@@ -1,12 +1,11 @@
-# 150 - Province0150
+# 150 - Koba
 
 # County Title
-title = c_province0150
+title = c_koba
 
 # Settlements
 max_settlements = 5
-b_barony0150` = tribal
-b_barony0150a = temple
+b_koba = tribal
 
 # Misc
 culture = uncultured_swine

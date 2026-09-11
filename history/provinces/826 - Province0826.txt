@@ -1,12 +1,11 @@
-# 826 - Province0826
+# 826 - Gandeal
 
 # County Title
-title = c_province0826
+title = c_gandeal
 
 # Settlements
 max_settlements = 2
-b_barony0826` = tribal
-b_barony0826a = temple
+b_gandeal = tribal
 
 # Misc
 culture = uncultured_swine

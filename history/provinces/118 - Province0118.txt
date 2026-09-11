@@ -1,15 +1,14 @@
-# 118 - Province0118
+# 118 - Ryoone
 
 # County Title
-title = c_province0118
+title = c_ryoone
 
 # Settlements
 max_settlements = 4
-b_barony0118` = tribal
-b_barony0118a = temple
+b_ryoone = tribal
 
 # Misc
-culture = uncultured_swine
+culture = lyunesi
 religion = pagan
 
 # History

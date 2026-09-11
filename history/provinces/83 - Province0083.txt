@@ -1,12 +1,11 @@
-# 83 - Province0083
+# 83 - Gannaria
 
 # County Title
-title = c_province0083
+title = c_gannaria
 
 # Settlements
 max_settlements = 4
-b_barony0083` = tribal
-b_barony0083a = temple
+b_gannaria = tribal
 
 # Misc
 culture = uncultured_swine

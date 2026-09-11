@@ -1,12 +1,11 @@
-# 399 - Province0399
+# 399 - Tar Morden
 
 # County Title
-title = c_province0399
+title = c_tar_morden
 
 # Settlements
 max_settlements = 4
-b_barony0399` = tribal
-b_barony0399a = temple
+b_tar_morden = tribal
 
 # Misc
 culture = uncultured_swine

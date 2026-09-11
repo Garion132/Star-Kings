@@ -1,12 +1,11 @@
-# 379 - Province0379
+# 379 - Abraxas
 
 # County Title
-title = c_province0379
+title = c_abraxas
 
 # Settlements
 max_settlements = 4
-b_barony0379` = tribal
-b_barony0379a = temple
+b_abraxas = tribal
 
 # Misc
 culture = uncultured_swine

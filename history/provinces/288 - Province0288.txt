@@ -1,12 +1,11 @@
-# 288 - Province0288
+# 288 - Darlyn Boda
 
 # County Title
-title = c_province0288
+title = c_darlyn_boda
 
 # Settlements
 max_settlements = 3
-b_barony0288` = tribal
-b_barony0288a = temple
+b_darlyn_boda = tribal
 
 # Misc
 culture = uncultured_swine

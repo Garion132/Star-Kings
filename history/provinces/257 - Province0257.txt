@@ -1,12 +1,11 @@
-# 257 - Province0257
+# 257 - Bespin
 
 # County Title
-title = c_province0257
+title = c_bespin
 
 # Settlements
 max_settlements = 3
-b_barony0257` = tribal
-b_barony0257a = temple
+b_bespin = tribal
 
 # Misc
 culture = uncultured_swine

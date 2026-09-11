@@ -1,12 +1,11 @@
-# 638 - Province0638
+# 638 - Bassadro
 
 # County Title
-title = c_province0638
+title = c_bassadro
 
 # Settlements
 max_settlements = 3
-b_barony0638` = tribal
-b_barony0638a = temple
+b_bassadro = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,12 +1,11 @@
-# 823 - Province0823
+# 823 - Vondarc
 
 # County Title
-title = c_province0823
+title = c_vondarc
 
 # Settlements
 max_settlements = 1
-b_barony0823` = tribal
-b_barony0823a = temple
+b_vondarc = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,12 +1,11 @@
-# 515 - Province0515
+# 515 - Varada
 
 # County Title
-title = c_province0515
+title = c_varada
 
 # Settlements
 max_settlements = 1
-b_barony0515` = tribal
-b_barony0515a = temple
+b_varada = tribal
 
 # Misc
 culture = uncultured_swine

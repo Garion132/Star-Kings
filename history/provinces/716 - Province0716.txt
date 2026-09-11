@@ -1,15 +1,14 @@
-# 716 - Province0716
+# 716 - Wroona
 
 # County Title
-title = c_province0716
+title = c_wroona
 
 # Settlements
 max_settlements = 2
-b_barony0716` = tribal
-b_barony0716a = temple
+b_wroona = tribal
 
 # Misc
-culture = uncultured_swine
+culture = wroonian
 religion = pagan
 
 # History

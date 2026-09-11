@@ -1,12 +1,11 @@
-# 521 - Province0521
+# 521 - Ogem
 
 # County Title
-title = c_province0521
+title = c_ogem
 
 # Settlements
 max_settlements = 4
-b_barony0521` = tribal
-b_barony0521a = temple
+b_ogem = tribal
 
 # Misc
 culture = uncultured_swine

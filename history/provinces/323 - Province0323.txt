@@ -1,12 +1,11 @@
-# 323 - Province0323
+# 323 - Dalisor
 
 # County Title
-title = c_province0323
+title = c_dalisor
 
 # Settlements
 max_settlements = 3
-b_barony0323` = tribal
-b_barony0323a = temple
+b_dalisor = tribal
 
 # Misc
 culture = uncultured_swine

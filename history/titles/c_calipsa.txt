@@ -1,0 +1,6 @@
+900.1.1={
+	liege = d_tapani_sector
+}
+916.1.1={
+	holder = 2160
+}

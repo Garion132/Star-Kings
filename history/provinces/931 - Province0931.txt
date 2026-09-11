@@ -1,12 +1,11 @@
-# 931 - Province0931
+# 931 - Haruun Kal
 
 # County Title
-title = c_province0931
+title = c_haruun_kal
 
 # Settlements
 max_settlements = 1
-b_barony0931` = tribal
-b_barony0931a = temple
+b_haruun_kal = tribal
 
 # Misc
 culture = uncultured_swine

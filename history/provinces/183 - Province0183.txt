@@ -1,12 +1,11 @@
-# 183 - Province0183
+# 183 - Iast
 
 # County Title
-title = c_province0183
+title = c_iast
 
 # Settlements
 max_settlements = 3
-b_barony0183` = tribal
-b_barony0183a = temple
+b_iast = tribal
 
 # Misc
 culture = uncultured_swine

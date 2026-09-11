@@ -1,15 +1,14 @@
-# 120 - Province0120
+# 120 - Cerea
 
 # County Title
-title = c_province0120
+title = c_cerea
 
 # Settlements
 max_settlements = 4
-b_barony0120` = tribal
-b_barony0120a = temple
+b_cerea = tribal
 
 # Misc
-culture = uncultured_swine
+culture = cerean
 religion = pagan
 
 # History

@@ -1,15 +1,14 @@
-# 128 - Province0128
+# 128 - Cheelit
 
 # County Title
-title = c_province0128
+title = c_cheelit
 
 # Settlements
 max_settlements = 4
-b_barony0128` = tribal
-b_barony0128a = temple
+b_cheelit = tribal
 
 # Misc
-culture = uncultured_swine
+culture = j_feh
 religion = pagan
 
 # History

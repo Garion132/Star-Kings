@@ -1,12 +1,11 @@
-# 450 - Province0450
+# 450 - Pendari
 
 # County Title
-title = c_province0450
+title = c_pendari
 
 # Settlements
 max_settlements = 1
-b_barony0450` = tribal
-b_barony0450a = temple
+b_pendari = tribal
 
 # Misc
 culture = uncultured_swine

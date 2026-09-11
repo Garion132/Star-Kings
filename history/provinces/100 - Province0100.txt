@@ -1,15 +1,14 @@
-# 100 - Province0100
+# 100 - Ovise
 
 # County Title
-title = c_province0100
+title = c_ovise
 
 # Settlements
 max_settlements = 4
-b_barony0100` = tribal
-b_barony0100a = temple
+b_ovise = tribal
 
 # Misc
-culture = uncultured_swine
+culture = ayrou
 religion = pagan
 
 # History

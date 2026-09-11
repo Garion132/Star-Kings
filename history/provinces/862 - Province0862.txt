@@ -1,15 +1,14 @@
-# 862 - Province0862
+# 862 - Kooriva
 
 # County Title
-title = c_province0862
+title = c_kooriva
 
 # Settlements
 max_settlements = 1
-b_barony0862` = tribal
-b_barony0862a = temple
+b_kooriva = tribal
 
 # Misc
-culture = uncultured_swine
+culture = koorivar
 religion = pagan
 
 # History

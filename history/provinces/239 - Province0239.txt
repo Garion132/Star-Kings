@@ -1,15 +1,14 @@
-# 239 - Province0239
+# 239 - Imynusoph
 
 # County Title
-title = c_province0239
+title = c_imynusoph
 
 # Settlements
 max_settlements = 3
-b_barony0239` = tribal
-b_barony0239a = temple
+b_imynusoph = tribal
 
 # Misc
-culture = uncultured_swine
+culture = imyni
 religion = pagan
 
 # History

@@ -1,12 +1,11 @@
-# 102 - Province0102
+# 102 - Abbaji
 
 # County Title
-title = c_province0102
+title = c_abbaji
 
 # Settlements
 max_settlements = 4
-b_barony0102` = tribal
-b_barony0102a = temple
+b_abbaji = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,12 +1,11 @@
-# 672 - Province0672
+# 672 - Norah
 
 # County Title
-title = c_province0672
+title = c_norah
 
 # Settlements
 max_settlements = 1
-b_barony0672` = tribal
-b_barony0672a = temple
+b_norah = tribal
 
 # Misc
 culture = uncultured_swine

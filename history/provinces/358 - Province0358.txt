@@ -1,15 +1,14 @@
-# 358 - Province0358
+# 358 - Bomis Koori
 
 # County Title
-title = c_province0358
+title = c_bomis_koori
 
 # Settlements
 max_settlements = 2
-b_barony0358` = tribal
-b_barony0358a = temple
+b_bomis_koori = tribal
 
 # Misc
-culture = uncultured_swine
+culture = koorivar
 religion = pagan
 
 # History

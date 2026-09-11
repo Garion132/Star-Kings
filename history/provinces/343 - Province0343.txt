@@ -1,11 +1,11 @@
-# 343 - Dachat
+# 343 - Chibias
 
 # County Title
-title = c_dachat
+title = c_chibias
 
 # Settlements
 max_settlements = 4
-b_dachat = tribal
+b_chibias = tribal
 
 # Misc
 culture = uncultured_swine

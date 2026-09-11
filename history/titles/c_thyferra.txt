@@ -1,0 +1,19 @@
+1.1.1={
+	liege = d_xucphra_corporation
+}
+954.1.1={
+	holder = 10100
+}
+969.1.1={
+	liege = e_gal_republic
+}
+979.1.1={
+	liege = d_xucphra_corporation
+}
+1003.1.1={
+	holder = 2211
+}
+1009.1.1={
+	holder = 10100
+	#liege = e_new_republic
+}

@@ -1,12 +1,11 @@
-# 734 - Province0734
+# 734 - Starforge Nebula
 
 # County Title
-title = c_province0734
+title = c_starforge_nebula
 
 # Settlements
 max_settlements = 1
-b_barony0734` = tribal
-b_barony0734a = temple
+b_starforge_nebula = tribal
 
 # Misc
 culture = uncultured_swine

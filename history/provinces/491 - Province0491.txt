@@ -1,12 +1,11 @@
-# 491 - Province0491
+# 491 - Lamuir
 
 # County Title
-title = c_province0491
+title = c_lamuir
 
 # Settlements
 max_settlements = 3
-b_barony0491` = tribal
-b_barony0491a = temple
+b_lamuir = tribal
 
 # Misc
 culture = uncultured_swine
