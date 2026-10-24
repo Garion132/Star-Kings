@@ -1,15 +1,14 @@
-# 572 - Province0572
+# 572 - Bardotta
 
 # County Title
-title = c_province0572
+title = c_bardotta
 
 # Settlements
 max_settlements = 5
-b_barony0572` = tribal
-b_barony0572a = temple
+b_bardotta = tribal
 
 # Misc
-culture = uncultured_swine
+culture = bardottan
 religion = pagan
 
 # History

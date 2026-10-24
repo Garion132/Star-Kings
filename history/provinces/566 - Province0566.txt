@@ -1,12 +1,11 @@
-# 566 - Province0566
+# 566 - Kiliea
 
 # County Title
-title = c_province0566
+title = c_kiliea
 
 # Settlements
 max_settlements = 5
-b_barony0566` = tribal
-b_barony0566a = temple
+b_kiliea = tribal
 
 # Misc
 culture = uncultured_swine

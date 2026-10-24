@@ -1,12 +1,11 @@
-# 233 - Province0233
+# 233 - Har Binande
 
 # County Title
-title = c_province0233
+title = c_har_binande
 
 # Settlements
 max_settlements = 3
-b_barony0233` = tribal
-b_barony0233a = temple
+b_har_binande = tribal
 
 # Misc
 culture = uncultured_swine

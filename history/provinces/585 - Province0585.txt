@@ -1,12 +1,11 @@
-# 585 - Province0585
+# 585 - Jardeen
 
 # County Title
-title = c_province0585
+title = c_jardeen
 
 # Settlements
 max_settlements = 5
-b_barony0585` = tribal
-b_barony0585a = temple
+b_jardeen = tribal
 
 # Misc
 culture = uncultured_swine

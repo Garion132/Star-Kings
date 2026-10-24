@@ -1,12 +1,11 @@
-# 581 - Province0581
+# 581 - Ponemah
 
 # County Title
-title = c_province0581
+title = c_ponemah
 
 # Settlements
 max_settlements = 1
-b_barony0581` = tribal
-b_barony0581a = temple
+b_ponemah = tribal
 
 # Misc
 culture = uncultured_swine

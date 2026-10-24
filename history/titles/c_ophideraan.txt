@@ -1,0 +1,4 @@
+967.1.1 = {
+	holder = 2280
+	liege = d_serpent_masters
+}

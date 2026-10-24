@@ -1,12 +1,11 @@
-# 272 - Province0272
+# 272 - Cuvacia
 
 # County Title
-title = c_province0272
+title = c_cuvacia
 
 # Settlements
 max_settlements = 3
-b_barony0272` = tribal
-b_barony0272a = temple
+b_cuvacia = tribal
 
 # Misc
 culture = uncultured_swine

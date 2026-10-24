@@ -1,12 +1,11 @@
-# 142 - Province0142
+# 142 - Kayri
 
 # County Title
-title = c_province0142
+title = c_kayri
 
 # Settlements
 max_settlements = 1
-b_barony0142` = tribal
-b_barony0142a = temple
+b_kayri = tribal
 
 # Misc
 culture = uncultured_swine

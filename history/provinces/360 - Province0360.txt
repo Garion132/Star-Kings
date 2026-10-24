@@ -1,12 +1,11 @@
-# 360 - Province0360
+# 360 - Venestria
 
 # County Title
-title = c_province0360
+title = c_venestria
 
 # Settlements
 max_settlements = 4
-b_barony0360` = tribal
-b_barony0360a = temple
+b_venestria = tribal
 
 # Misc
 culture = uncultured_swine

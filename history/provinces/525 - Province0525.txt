@@ -1,12 +1,11 @@
-# 525 - Province0525
+# 525 - Ord Trasi
 
 # County Title
-title = c_province0525
+title = c_ord_trasi
 
 # Settlements
 max_settlements = 1
-b_barony0525` = tribal
-b_barony0525a = temple
+b_ord_trasi = tribal
 
 # Misc
 culture = uncultured_swine

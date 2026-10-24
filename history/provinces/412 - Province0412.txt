@@ -1,12 +1,11 @@
-# 412 - Province0412
+# 412 - Copperline
 
 # County Title
-title = c_province0412
+title = c_copperline
 
 # Settlements
 max_settlements = 4
-b_barony0412` = tribal
-b_barony0412a = temple
+b_copperline = tribal
 
 # Misc
 culture = uncultured_swine

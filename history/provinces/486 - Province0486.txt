@@ -1,15 +1,14 @@
-# 486 - Province0486
+# 486 - Cilpar
 
 # County Title
-title = c_province0486
+title = c_cilpar
 
 # Settlements
 max_settlements = 1
-b_barony0486` = tribal
-b_barony0486a = temple
+b_cilpar = tribal
 
 # Misc
-culture = uncultured_swine
+culture = trandoshan
 religion = pagan
 
 # History

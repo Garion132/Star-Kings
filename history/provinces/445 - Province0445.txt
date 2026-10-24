@@ -1,12 +1,11 @@
-# 445 - Province0445
+# 445 - Ophideraan
 
 # County Title
-title = c_province0445
+title = c_ophideraan
 
 # Settlements
 max_settlements = 4
-b_barony0445` = tribal
-b_barony0445a = temple
+b_ophideraan = tribal
 
 # Misc
 culture = uncultured_swine

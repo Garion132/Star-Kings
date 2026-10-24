@@ -1,15 +1,14 @@
-# 560 - Province0560
+# 560 - Kerensik
 
 # County Title
-title = c_province0560
+title = c_kerensik
 
 # Settlements
 max_settlements = 1
-b_barony0560` = tribal
-b_barony0560a = temple
+b_kerensik = tribal
 
 # Misc
-culture = uncultured_swine
+culture = botori
 religion = pagan
 
 # History

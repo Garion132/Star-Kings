@@ -1,12 +1,11 @@
-# 109 - Province0109
+# 109 - Marzoon
 
 # County Title
-title = c_province0109
+title = c_marzoon
 
 # Settlements
 max_settlements = 4
-b_barony0109` = tribal
-b_barony0109a = temple
+b_marzoon = tribal
 
 # Misc
 culture = uncultured_swine

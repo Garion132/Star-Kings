@@ -1,12 +1,11 @@
-# 1707 - Province1707
+# 1707 - Cirus
 
 # County Title
-title = c_province1707
+title = c_cirus
 
 # Settlements
 max_settlements = 1
-b_barony1707` = tribal
-b_barony1707a = temple
+b_cirus = tribal
 
 # Misc
 culture = uncultured_swine

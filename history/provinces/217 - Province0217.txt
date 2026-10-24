@@ -1,12 +1,11 @@
-# 217 - Province0217
+# 217 - Jandur
 
 # County Title
-title = c_province0217
+title = c_jandur
 
 # Settlements
 max_settlements = 3
-b_barony0217` = tribal
-b_barony0217a = temple
+b_jandur = tribal
 
 # Misc
 culture = uncultured_swine

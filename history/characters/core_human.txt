@@ -625,3 +625,171 @@
 		death=yes
 	}
 }
+2250 = {
+	name = "Bandor"
+	#dynasty = 
+	religion = pagan
+	culture = core_worlder
+	959.1.1={#
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+2260 = {
+	name = "Doman"
+	dynasty = 144 # Beruss
+	religion = pagan
+	culture = core_worlder
+	917.1.1={#
+		birth=yes
+	}
+	973.1.1={
+		death=yes
+	}
+}
+2261 = {
+	name = "Doman"
+	dynasty = 144 # Beruss
+	religion = pagan
+	culture = core_worlder
+	father = 2260
+	female = yes
+	946.1.1={#
+		birth=yes
+	}
+	1020.1.1={
+		death=yes
+	}
+}
+2262 = {
+	name = ""
+	dynasty = 144 # Beruss
+	religion = pagan
+	culture = core_worlder
+	father = 2260
+	939.1.1={#
+		birth=yes
+	}
+	992.1.1={
+		death=yes
+	}
+}
+2263 = {
+	name = "Doman"
+	dynasty = 144 # Beruss
+	religion = pagan
+	culture = core_worlder
+	father = 2262
+	963.1.1={#
+		birth=yes
+	}
+	983.1.1={
+		add_friend = 2060
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+2264 = {
+	name = "Avan"
+	dynasty = 144 # Beruss
+	religion = pagan
+	culture = core_worlder
+	father = 2263
+	982.1.1={#
+		birth=yes
+	}
+	1050.1.1={
+		death=yes
+	}
+}
+2270 = {
+	name = "Qua"
+	#dynasty = 
+	religion = pagan
+	culture = core_worlder
+	946.1.1={#
+		birth=yes
+	}
+	1021.1.1={
+		death=yes
+	}
+}
+2280 = {
+	name = "Tyrann"
+	#dynasty = 
+	religion = pagan
+	culture = core_worlder
+	941.1.1={#
+		birth=yes
+	}
+	1000.1.1={
+		death=yes
+	}
+}
+2290 = {
+	name = "James Ortell"
+	dynasty = 146 #Donovan
+	religion = pagan
+	culture = core_worlder
+	942.1.1={#
+		birth=yes
+	}
+	1000.1.1={
+		death=yes
+	}
+}
+2291 = {
+	name = "Jericho"
+	dynasty = 146 #Donovan
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	father = 2290
+	960.1.1={#
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+2292 = {
+	name = "Josephine"
+	dynasty = 146 #Donovan
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	father = 2290
+	963.1.1={#
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+2300 = {
+	name = "Tig"
+	dynasty = 147 #Peramis
+	religion = pagan
+	culture = core_worlder
+	952.1.1={#
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+2310 = {
+	name = "Gabrial"
+	dynasty = 152 #Atanna
+	religion = pagan
+	culture = core_worlder
+	952.1.1={#
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}

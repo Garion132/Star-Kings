@@ -1,12 +1,11 @@
-# 225 - Province0225
+# 225 - Questal
 
 # County Title
-title = c_province0225
+title = c_questal
 
 # Settlements
 max_settlements = 3
-b_barony0225` = tribal
-b_barony0225a = temple
+b_questal = tribal
 
 # Misc
 culture = uncultured_swine

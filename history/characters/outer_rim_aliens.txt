@@ -1065,3 +1065,54 @@
 		death=yes
 	}
 }
+60420 = {
+	name= "Uopled" 
+	#dynasty = 
+	religion = pagan
+	culture = rodian
+	931.1.1={
+		birth=yes
+	}
+	1020.6.1={
+		death=yes
+	}
+}
+60430 = {
+	name= "Hego" 
+	dynasty = 150 # Damask
+	religion = pagan
+	culture = muun
+	631.1.1={
+		birth=yes
+	}
+	801.6.1={
+		death=yes
+	}
+}
+60431 = {
+	name= "Caar" 
+	dynasty = 150 # Damask
+	religion = pagan
+	culture = muun
+	father = 60430
+	787.1.1={
+		birth=yes
+	}
+	941.6.1={
+		death=yes
+	}
+}
+60432 = {
+	name= "Hego" #THE Hego Damask
+	dynasty = 150 # Damask
+	religion = pagan
+	culture = muun
+	father = 60431
+	853.1.1={
+		birth=yes
+	}
+	968.12.1={
+		death=yes
+	}
+}
+

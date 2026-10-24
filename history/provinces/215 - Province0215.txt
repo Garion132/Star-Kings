@@ -1,15 +1,14 @@
-# 215 - Province0215
+# 215 - Hjaff
 
 # County Title
-title = c_province0215
+title = c_hjaff
 
 # Settlements
 max_settlements = 3
-b_barony0215` = tribal
-b_barony0215a = temple
+b_hjaff = tribal
 
 # Misc
-culture = uncultured_swine
+culture = tarc
 religion = pagan
 
 # History

@@ -1,12 +1,11 @@
-# 1683 - Province1683
+# 1683 - Grakouine
 
 # County Title
-title = c_province1683
+title = c_grakouine
 
 # Settlements
 max_settlements = 5
-b_barony1683` = tribal
-b_barony1683a = temple
+b_grakouine = tribal
 
 # Misc
 culture = uncultured_swine

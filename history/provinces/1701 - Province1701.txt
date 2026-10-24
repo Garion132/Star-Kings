@@ -1,12 +1,11 @@
-# 1701 - Province1701
+# 1701 - Vactooine
 
 # County Title
-title = c_province1701
+title = c_vactooine
 
 # Settlements
 max_settlements = 5
-b_barony1701` = tribal
-b_barony1701a = temple
+b_vactooine = tribal
 
 # Misc
 culture = uncultured_swine

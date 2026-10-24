@@ -1,12 +1,11 @@
-# 374 - Province0374
+# 374 - Solibus
 
 # County Title
-title = c_province0374
+title = c_solibus
 
 # Settlements
 max_settlements = 4
-b_barony0374` = tribal
-b_barony0374a = temple
+b_solibus = tribal
 
 # Misc
 culture = uncultured_swine

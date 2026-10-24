@@ -1,12 +1,11 @@
-# 564 - Province0564
+# 564 - Frisal
 
 # County Title
-title = c_province0564
+title = c_frisal
 
 # Settlements
 max_settlements = 5
-b_barony0564` = tribal
-b_barony0564a = temple
+b_frisal = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,15 +1,14 @@
-# 574 - Province0574
+# 574 - Stennaros
 
 # County Title
-title = c_province0574
+title = c_stennaros
 
 # Settlements
 max_settlements = 2
-b_barony0574` = tribal
-b_barony0574a = temple
+b_stennaros = tribal
 
 # Misc
-culture = uncultured_swine
+culture = stennes
 religion = pagan
 
 # History

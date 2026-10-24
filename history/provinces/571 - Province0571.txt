@@ -1,12 +1,11 @@
-# 571 - Province0571
+# 571 - Sarpazia
 
 # County Title
-title = c_province0571
+title = c_sarpazia
 
 # Settlements
 max_settlements = 5
-b_barony0571` = tribal
-b_barony0571a = temple
+b_sarpazia = tribal
 
 # Misc
 culture = uncultured_swine

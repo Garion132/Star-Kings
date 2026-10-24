@@ -1,12 +1,11 @@
-# 918 - Province0918
+# 918 - Eliad
 
 # County Title
-title = c_province0918
+title = c_eliad
 
 # Settlements
 max_settlements = 1
-b_barony0918` = tribal
-b_barony0918a = temple
+b_eliad = tribal
 
 # Misc
 culture = uncultured_swine

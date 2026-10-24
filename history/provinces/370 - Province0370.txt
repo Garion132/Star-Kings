@@ -1,12 +1,11 @@
-# 370 - Province0370
+# 370 - Omar
 
 # County Title
-title = c_province0370
+title = c_omar
 
 # Settlements
 max_settlements = 4
-b_barony0370` = tribal
-b_barony0370a = temple
+b_omar = tribal
 
 # Misc
 culture = uncultured_swine

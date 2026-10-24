@@ -1,12 +1,11 @@
-# 508 - Province0508
+# 508 - Laakteen
 
 # County Title
-title = c_province0508
+title = c_laakteen
 
 # Settlements
 max_settlements = 4
-b_barony0508` = tribal
-b_barony0508a = temple
+b_laakteen = tribal
 
 # Misc
 culture = uncultured_swine

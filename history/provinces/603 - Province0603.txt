@@ -1,12 +1,11 @@
-# 603 - Province0603
+# 603 - Garen
 
 # County Title
-title = c_province0603
+title = c_garen
 
 # Settlements
 max_settlements = 5
-b_barony0603` = tribal
-b_barony0603a = temple
+b_garen = tribal
 
 # Misc
 culture = uncultured_swine

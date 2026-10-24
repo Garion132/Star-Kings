@@ -1,7 +1,7 @@
 bm_naboo_crisis = {
 	name = "BM_NABOO_CRISIS_ERA"
 	desc = "BM_NABOO_CRISIS_ERA_INFO"
-	date = 968.12.13
+	date = 968.8.13
 	
 	era = yes						## Will be shown on Era screen.
 	picture = GFX_pick_era_image_1

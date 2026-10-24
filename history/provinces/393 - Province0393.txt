@@ -1,12 +1,11 @@
-# 393 - Province0393
+# 393 - Delphon
 
 # County Title
-title = c_province0393
+title = c_delphon
 
 # Settlements
 max_settlements = 4
-b_barony0393` = tribal
-b_barony0393a = temple
+b_delphon = tribal
 
 # Misc
 culture = uncultured_swine

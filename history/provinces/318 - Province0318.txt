@@ -1,15 +1,14 @@
-# 318 - Province0318
+# 318 - Noe'ha'on
 
 # County Title
-title = c_province0318
+title = c_noe_ha_on
 
 # Settlements
 max_settlements = 3
-b_barony0318` = tribal
-b_barony0318a = temple
+b_noe_ha_on = tribal
 
 # Misc
-culture = uncultured_swine
+culture = noehon
 religion = pagan
 
 # History

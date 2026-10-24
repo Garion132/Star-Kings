@@ -1,12 +1,11 @@
-# 425 - Province0425
+# 425 - Daupherm
 
 # County Title
-title = c_province0425
+title = c_daupherm
 
 # Settlements
 max_settlements = 2
-b_barony0425` = tribal
-b_barony0425a = temple
+b_daupherm = tribal
 
 # Misc
 culture = uncultured_swine

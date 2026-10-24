@@ -1,15 +1,14 @@
-# 188 - Province0188
+# 188 - Lahag Erli
 
 # County Title
-title = c_province0188
+title = c_lahag_erli
 
 # Settlements
 max_settlements = 3
-b_barony0188` = tribal
-b_barony0188a = temple
+b_lahag_erli = tribal
 
 # Misc
-culture = uncultured_swine
+culture = lahag_erli
 religion = pagan
 
 # History

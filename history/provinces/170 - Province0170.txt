@@ -1,15 +1,14 @@
-# 170 - Province0170
+# 170 - Halm
 
 # County Title
-title = c_province0170
+title = c_halm
 
 # Settlements
 max_settlements = 6
-b_barony0170` = tribal
-b_barony0170a = temple
+b_halm = tribal
 
 # Misc
-culture = uncultured_swine
+culture = gran
 religion = pagan
 
 # History

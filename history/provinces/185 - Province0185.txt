@@ -1,15 +1,14 @@
-# 185 - Province0185
+# 185 - Donadus
 
 # County Title
-title = c_province0185
+title = c_donadus
 
 # Settlements
 max_settlements = 3
-b_barony0185` = tribal
-b_barony0185a = temple
+b_donadus = tribal
 
 # Misc
-culture = uncultured_swine
+culture = donadi
 religion = pagan
 
 # History

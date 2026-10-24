@@ -28,10 +28,23 @@
 	dynasty = 7 #Hill
 	religion = pagan
 	culture = muun
+	father = 10011
 	903.1.1={
 		birth=yes
 	}
 	981.1.1={
+		death=yes
+	}
+}
+10011 = {
+	name= "Larsh" # 
+	dynasty = 7 #Hill
+	religion = pagan
+	culture = muun
+	813.1.1={
+		birth=yes
+	}
+	948.1.1={
 		death=yes
 	}
 }
@@ -113,7 +126,7 @@
 	name= "Hadocrassk" #
 	#dynasty = 54 #Grakchawwaa
 	religion = pagan
-	culture = trandosian
+	culture = trandoshan
 	941.1.1={
 		birth=yes
 	}
@@ -152,6 +165,43 @@
 	religion = pagan
 	culture = vratix
 	954.1.1={
+		birth=yes
+	}
+	1020.1.1={
+		death=yes
+	}
+}
+10110 = {
+	name= "Visacc" #
+	#dynasty = 
+	religion = pagan
+	culture = tarc
+	944.1.1={
+		birth=yes
+	}
+	1020.1.1={
+		death=yes
+	}
+}
+10120 = {
+	name= "Julia" #
+	#dynasty = 
+	religion = pagan
+	culture = bardottan
+	female = yes
+	944.1.1={
+		birth=yes
+	}
+	1020.1.1={
+		death=yes
+	}
+}
+10130 = {
+	name= "Belgoa" #
+	#dynasty = 
+	religion = pagan
+	culture = trunsk
+	944.1.1={
 		birth=yes
 	}
 	1020.1.1={

@@ -1,0 +1,65 @@
+#great Hyperspace Routes = {
+	wealth = 1097			# Total base wealth of silk route
+	trade_post_display_trigger = {
+		OR = {
+			province_id = 885
+			province_id = 1025
+		}
+	}
+
+	modifier = {			# How the trade route modifies the provinces it passes
+		castle_tax_modifier = 0.10
+		city_tax_modifier = 0.10
+		temple_tax_modifier = 0.10
+		tribal_tax_modifier = 0.10
+		trade_route_value = 15
+		local_movement_speed = 1.00
+		tech_growth_modifier = 0.20
+		icon = 4
+	}
+
+	start = {				# Start provinces of trade route
+		485 # Coruscant
+		459 # Abregado-Rae
+	}
+	#Corellian Run
+	path = {	#Coruscant to Corella
+		485 590 625 664 696 758 787 801 815 832 845 873 885
+	}
+	path = {	#Corella to Denon
+		885 861 901 906 933 952 968 991 1019 1025
+	}
+	path = {	#Denon to Smugglers Run
+		1025 1075 1099 1135 1166 1183 1246 1274 1317 1386 1394 1403 1437 1461 1474 1499 1550 1566 51 73 1613 1619 1630 1669 1704 1769 1804
+	}
+	path = {	#Corella to Yag'Dhul
+		885 861 874 875 855 826 797 783 778 771 753 730 706 701 690
+	}
+	#Perlemian Trade Route
+	path = {	#Coruscant to Brentaal
+		485 523 555 584 599 612 640
+	}
+	path = {	#Brentaal to Jeyell
+		640 643 670 678 699 741 765 786 810 829 903 941 974 1042 1110 1182 1263 1296 1307 1330 1360 1390 1462 1496
+	}
+	path = {	#Jeyell to Columex
+		1496 1524 1573 1584 1597 1608 1644 1661 1678 1690 1711
+	}
+	path = {	#Columex to Quermia
+		1711 1762 1766 1795 1789 1802 1794 1810 1823 1835 1844 1852 1869
+	}
+	#
+	path = {	#Abregado-Rae to Yag'Dhul
+		459 470 500 575 600 646 665 690
+	}
+	path = {	#Yag'Dhul to Eriadu
+		690 707 716 744 766 780 798 813 814 823 837 838 851 455 456 834
+	}
+	#Hydian Way
+	path = {	#Brentaal to Denon
+		640 679 750 777 789 817 857 821 891 911 921 925 936 946 962 964 971 984 992 1002 1014 1025
+	}
+	path = {	#Denon to Eriadu
+		1025 1051 1052 1060 1065 1068 1061 1047 1038 1053 1032 1021 1022 1005 989 959 950 932 926 917 441 834
+	}
+}

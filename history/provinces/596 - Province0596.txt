@@ -1,15 +1,14 @@
-# 596 - Province0596
+# 596 - Ergeshui
 
 # County Title
-title = c_province0596
+title = c_ergeshui
 
 # Settlements
 max_settlements = 5
-b_barony0596` = tribal
-b_barony0596a = temple
+b_ergeshui = tribal
 
 # Misc
-culture = uncultured_swine
+culture = ergesh
 religion = pagan
 
 # History

@@ -1,12 +1,11 @@
-# 1698 - Province1698
+# 1698 - Ord Pardron
 
 # County Title
-title = c_province1698
+title = c_ord_pardron
 
 # Settlements
 max_settlements = 2
-b_barony1698` = tribal
-b_barony1698a = temple
+b_ord_pardron = tribal
 
 # Misc
 culture = uncultured_swine

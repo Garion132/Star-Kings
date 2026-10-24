@@ -1763,3 +1763,78 @@
 		death=yes
 	}
 }
+51780 = {
+	name= "Ilov" 
+	dynasty = 145 #Maas
+	religion = pagan
+	culture = core_worlder
+	942.1.1={
+		birth=yes
+	}
+	1013.1.1={
+		death=yes
+	}
+}
+51781 = {
+	name= "Nima" 
+	dynasty = 145 #Maas
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	father = 51780
+	967.1.1={
+		birth=yes
+	}
+	999.1.1={
+		death=yes
+	}
+}
+51790 = {
+	name= "Orlin" 
+	dynasty = 148 #Denache
+	religion = pagan
+	culture = core_worlder
+	932.1.1={
+		birth=yes
+	}
+	978.1.1={
+		death=yes
+	}
+}
+51791 = {
+	name= "Laspevar" 
+	#dynasty = 
+	religion = pagan
+	culture = core_worlder
+	959.1.1={
+		birth=yes
+	}
+	1003.1.1={
+		death=yes
+	}
+}
+51800 = {
+	name= "Sinick" 
+	dynasty = 149 #Kritkeen
+	religion = pagan
+	culture = core_worlder
+	951.1.1={
+		birth=yes
+	}
+	1003.1.1={
+		death=yes
+	}
+}
+51810 = {
+	name= "Cassander" 
+	dynasty = 151 #Tadrin
+	religion = pagan
+	culture = core_worlder
+	951.1.1={
+		birth=yes
+	}
+	1003.1.1={
+		death=yes
+	}
+}
+

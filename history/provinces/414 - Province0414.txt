@@ -1,12 +1,11 @@
-# 414 - Province0414
+# 414 - Whelori
 
 # County Title
-title = c_province0414
+title = c_whelori
 
 # Settlements
 max_settlements = 3
-b_barony0414` = tribal
-b_barony0414a = temple
+b_whelori = tribal
 
 # Misc
 culture = uncultured_swine

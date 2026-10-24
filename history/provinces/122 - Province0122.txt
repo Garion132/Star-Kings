@@ -1,12 +1,11 @@
-# 122 - Province0122
+# 122 - Taloraan
 
 # County Title
-title = c_province0122
+title = c_taloraan
 
 # Settlements
 max_settlements = 4
-b_barony0122` = tribal
-b_barony0122a = temple
+b_taloraan = tribal
 
 # Misc
 culture = uncultured_swine

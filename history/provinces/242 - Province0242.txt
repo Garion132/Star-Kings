@@ -1,12 +1,11 @@
-# 242 - Province0242
+# 242 - Dahrtag
 
 # County Title
-title = c_province0242
+title = c_dahrtag
 
 # Settlements
 max_settlements = 3
-b_barony0242` = tribal
-b_barony0242a = temple
+b_dahrtag = tribal
 
 # Misc
 culture = uncultured_swine

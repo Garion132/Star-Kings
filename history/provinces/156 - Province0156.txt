@@ -1,12 +1,11 @@
-# 156 - Province0156
+# 156 - Poviduze
 
 # County Title
-title = c_province0156
+title = c_poviduze
 
 # Settlements
 max_settlements = 5
-b_barony0156` = tribal
-b_barony0156a = temple
+b_poviduze = tribal
 
 # Misc
 culture = uncultured_swine

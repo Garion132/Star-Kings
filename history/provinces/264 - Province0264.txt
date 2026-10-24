@@ -1,12 +1,11 @@
-# 264 - Province0264
+# 264 - Natalon
 
 # County Title
-title = c_province0264
+title = c_natalon
 
 # Settlements
 max_settlements = 3
-b_barony0264` = tribal
-b_barony0264a = temple
+b_natalon = tribal
 
 # Misc
 culture = uncultured_swine

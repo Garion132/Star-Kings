@@ -1,12 +1,11 @@
-# 1699 - Province1699
+# 1699 - Cranan
 
 # County Title
-title = c_province1699
+title = c_cranan
 
 # Settlements
 max_settlements = 5
-b_barony1699` = tribal
-b_barony1699a = temple
+b_cranan = tribal
 
 # Misc
 culture = uncultured_swine

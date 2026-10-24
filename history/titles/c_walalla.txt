@@ -1,0 +1,6 @@
+1.1.1 = {
+	liege = d_seveth_security_zone
+}
+968.1.1={
+	holder = 2300
+}

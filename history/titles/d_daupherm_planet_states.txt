@@ -1,0 +1,18 @@
+1.1.1 = {#Allied Region
+	set_tribute_suzerain = {
+		who = e_gal_republic
+		type = permanent 
+	}
+}
+829.1.1 = {
+	holder = 104250
+}
+899.1.1 = {
+	holder = 104251
+}
+948.1.1 = {
+	holder = 104252
+}
+957.1.1 = {
+	holder = 104255
+}

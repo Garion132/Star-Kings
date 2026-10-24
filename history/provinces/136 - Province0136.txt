@@ -1,15 +1,14 @@
-# 136 - Province0136
+# 136 - Aruza
 
 # County Title
-title = c_province0136
+title = c_aruza
 
 # Settlements
 max_settlements = 5
-b_barony0136` = tribal
-b_barony0136a = temple
+b_aruza = tribal
 
 # Misc
-culture = uncultured_swine
+culture = aruzan
 religion = pagan
 
 # History

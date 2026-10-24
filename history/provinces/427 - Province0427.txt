@@ -1,12 +1,11 @@
-# 427 - Province0427
+# 427 - Fodro
 
 # County Title
-title = c_province0427
+title = c_fodro
 
 # Settlements
 max_settlements = 4
-b_barony0427` = tribal
-b_barony0427a = temple
+b_fodro = tribal
 
 # Misc
 culture = uncultured_swine

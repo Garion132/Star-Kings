@@ -1,15 +1,14 @@
-# 138 - Province0138
+# 138 - Chalcedon
 
 # County Title
-title = c_province0138
+title = c_chalcedon
 
 # Settlements
 max_settlements = 5
-b_barony0138` = tribal
-b_barony0138a = temple
+b_chalcedon = tribal
 
 # Misc
-culture = uncultured_swine
+culture = twi_lek
 religion = pagan
 
 # History

@@ -1,12 +1,11 @@
-# 408 - Province0408
+# 408 - Gholondreine
 
 # County Title
-title = c_province0408
+title = c_gholondreine
 
 # Settlements
 max_settlements = 4
-b_barony0408` = tribal
-b_barony0408a = temple
+b_gholondreine = tribal
 
 # Misc
 culture = uncultured_swine

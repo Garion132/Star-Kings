@@ -1,12 +1,11 @@
-# 396 - Province0396
+# 396 - Kwevron
 
 # County Title
-title = c_province0396
+title = c_kwevron
 
 # Settlements
 max_settlements = 1
-b_barony0396` = tribal
-b_barony0396a = temple
+b_kwevron = tribal
 
 # Misc
 culture = uncultured_swine

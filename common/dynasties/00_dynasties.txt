@@ -570,3 +570,39 @@
 	name="Cadaman"
 	culture="core_worlder"
 }
+144={
+	name="Beruss"
+	culture="core_worlder"
+}
+145={
+	name="Maas"
+	culture="core_worlder"
+}
+146={
+	name="Donovan"
+	culture="core_worlder"
+}
+147={
+	name="Peramis"
+	culture="core_worlder"
+}
+148={
+	name="Denache"
+	culture="core_worlder"
+}
+149={
+	name="Kritkeen"
+	culture="core_worlder"
+}
+150={
+	name="Damask"
+	culture="Muun"
+}
+151={
+	name="Tadrin"
+	culture="core_worlder"
+}
+152={
+	name="Atanna"
+	culture="core_worlder"
+}

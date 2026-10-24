@@ -1,12 +1,11 @@
-# 181 - Province0181
+# 181 - Mindabaal
 
 # County Title
-title = c_province0181
+title = c_mindabaal
 
 # Settlements
 max_settlements = 3
-b_barony0181` = tribal
-b_barony0181a = temple
+b_mindabaal = tribal
 
 # Misc
 culture = uncultured_swine

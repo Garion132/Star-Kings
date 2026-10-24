@@ -1,15 +1,14 @@
-# 178 - Province0178
+# 178 - Tasariq
 
 # County Title
-title = c_province0178
+title = c_tasariq
 
 # Settlements
 max_settlements = 3
-b_barony0178` = tribal
-b_barony0178a = temple
+b_tasariq = tribal
 
 # Misc
-culture = uncultured_swine
+culture = tasari
 religion = pagan
 
 # History

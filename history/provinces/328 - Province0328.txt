@@ -1,12 +1,11 @@
-# 328 - Province0328
+# 328 - Illodia
 
 # County Title
-title = c_province0328
+title = c_illodia
 
 # Settlements
 max_settlements = 4
-b_barony0328` = tribal
-b_barony0328a = temple
+b_illodia = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,12 +1,11 @@
-# 593 - Province0593
+# 593 - Pioku
 
 # County Title
-title = c_province0593
+title = c_pioku
 
 # Settlements
 max_settlements = 5
-b_barony0593` = tribal
-b_barony0593a = temple
+b_pioku = tribal
 
 # Misc
 culture = uncultured_swine

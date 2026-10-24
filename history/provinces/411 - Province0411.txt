@@ -1,15 +1,14 @@
-# 411 - Province0411
+# 411 - New Balosar
 
 # County Title
-title = c_province0411
+title = c_new_balosar
 
 # Settlements
 max_settlements = 1
-b_barony0411` = tribal
-b_barony0411a = temple
+b_new_balosar = tribal
 
 # Misc
-culture = uncultured_swine
+culture = balosar
 religion = pagan
 
 # History

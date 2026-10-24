@@ -1,12 +1,11 @@
-# 1706 - Province1706
+# 1706 - Koiogra
 
 # County Title
-title = c_province1706
+title = c_koiogra
 
 # Settlements
 max_settlements = 5
-b_barony1706` = tribal
-b_barony1706a = temple
+b_koiogra = tribal
 
 # Misc
 culture = uncultured_swine

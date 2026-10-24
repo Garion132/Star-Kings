@@ -1,12 +1,11 @@
-# 347 - Province0347
+# 347 - Marmoth
 
 # County Title
-title = c_province0347
+title = c_marmoth
 
 # Settlements
 max_settlements = 1
-b_barony0347` = tribal
-b_barony0347a = temple
+b_marmoth = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,12 +1,11 @@
-# 157 - Province0157
+# 157 - Petabys Station
 
 # County Title
-title = c_province0157
+title = c_petabys_station
 
 # Settlements
 max_settlements = 5
-b_barony0157` = tribal
-b_barony0157a = temple
+b_petabys_station = tribal
 
 # Misc
 culture = uncultured_swine

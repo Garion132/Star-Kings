@@ -1,15 +1,14 @@
-# 402 - Province0402
+# 402 - Morishim
 
 # County Title
-title = c_province0402
+title = c_morishim
 
 # Settlements
 max_settlements = 4
-b_barony0402` = tribal
-b_barony0402a = temple
+b_morishim = tribal
 
 # Misc
-culture = uncultured_swine
+culture = morish
 religion = pagan
 
 # History

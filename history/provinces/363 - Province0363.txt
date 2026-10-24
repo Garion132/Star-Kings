@@ -1,15 +1,14 @@
-# 363 - Province0363
+# 363 - Mygeeto
 
 # County Title
-title = c_province0363
+title = c_mygeeto
 
 # Settlements
 max_settlements = 4
-b_barony0363` = tribal
-b_barony0363a = temple
+b_mygeeto = tribal
 
 # Misc
-culture = uncultured_swine
+culture = lurmen
 religion = pagan
 
 # History

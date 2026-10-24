@@ -1,15 +1,14 @@
-# 175 - Province0175
+# 175 - Montitia
 
 # County Title
-title = c_province0175
+title = c_montitia
 
 # Settlements
 max_settlements = 7
-b_barony0175` = tribal
-b_barony0175a = temple
+b_montitia = tribal
 
 # Misc
-culture = uncultured_swine
+culture = montitian
 religion = pagan
 
 # History

@@ -1,12 +1,12 @@
-# 598 - Province0598
+# 598 - Gandeid
 
 # County Title
-title = c_province0598
+title = c_gandeid
 
 # Settlements
 max_settlements = 5
-b_barony0598` = tribal
-b_barony0598a = temple
+b_gandeid = tribal
+
 
 # Misc
 culture = uncultured_swine

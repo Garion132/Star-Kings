@@ -1,12 +1,11 @@
-# 334 - Province0334
+# 334 - Zenox Cluster
 
 # County Title
-title = c_province0334
+title = c_zenox_cluster
 
 # Settlements
 max_settlements = 2
-b_barony0334` = tribal
-b_barony0334a = temple
+b_zenox_cluster = tribal
 
 # Misc
 culture = uncultured_swine

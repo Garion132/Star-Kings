@@ -1,15 +1,14 @@
-# 226 - Province0226
+# 226 - Inysh
 
 # County Title
-title = c_province0226
+title = c_inysh
 
 # Settlements
 max_settlements = 3
-b_barony0226` = tribal
-b_barony0226a = temple
+b_inysh = tribal
 
 # Misc
-culture = uncultured_swine
+culture = abinyshi
 religion = pagan
 
 # History

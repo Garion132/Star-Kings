@@ -1,12 +1,11 @@
-# 206 - Province0206
+# 206 - Kitel Phard
 
 # County Title
-title = c_province0206
+title = c_kitel_phard
 
 # Settlements
 max_settlements = 3
-b_barony0206` = tribal
-b_barony0206a = temple
+b_kitel_phard = tribal
 
 # Misc
 culture = uncultured_swine

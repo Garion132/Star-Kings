@@ -1,15 +1,14 @@
-# 243 - Province0243
+# 243 - Phu 
 
 # County Title
-title = c_province0243
+title = c_phu 
 
 # Settlements
 max_settlements = 3
-b_barony0243` = tribal
-b_barony0243a = temple
+b_phu = tribal
 
 # Misc
-culture = uncultured_swine
+culture = bardottan
 religion = pagan
 
 # History

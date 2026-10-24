@@ -1,12 +1,11 @@
-# 401 - Province0401
+# 401 - Aris
 
 # County Title
-title = c_province0401
+title = c_aris
 
 # Settlements
 max_settlements = 4
-b_barony0401` = tribal
-b_barony0401a = temple
+b_aris = tribal
 
 # Misc
 culture = uncultured_swine

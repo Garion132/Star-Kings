@@ -1,15 +1,14 @@
-# 582 - Province0582
+# 582 - Extorin Minor
 
 # County Title
-title = c_province0582
+title = c_extorin_minor
 
 # Settlements
 max_settlements = 5
-b_barony0582` = tribal
-b_barony0582a = temple
+b_extorin_minor = tribal
 
 # Misc
-culture = uncultured_swine
+culture = extorin
 religion = pagan
 
 # History

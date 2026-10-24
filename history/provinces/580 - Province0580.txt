@@ -1,12 +1,11 @@
-# 580 - Province0580
+# 580 - Xoemefel
 
 # County Title
-title = c_province0580
+title = c_xoemefel
 
 # Settlements
 max_settlements = 1
-b_barony0580` = tribal
-b_barony0580a = temple
+b_xoemefel = tribal
 
 # Misc
 culture = uncultured_swine

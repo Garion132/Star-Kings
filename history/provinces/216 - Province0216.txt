@@ -1,12 +1,11 @@
-# 216 - Province0216
+# 216 - Candoria
 
 # County Title
-title = c_province0216
+title = c_candoria
 
 # Settlements
 max_settlements = 3
-b_barony0216` = tribal
-b_barony0216a = temple
+b_candoria = tribal
 
 # Misc
 culture = uncultured_swine
