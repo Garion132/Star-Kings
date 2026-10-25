@@ -1,12 +1,11 @@
-# 1507 - Province1507
+# 1507 - Chokan
 
 # County Title
-title = c_province1507
+title = c_chokan
 
 # Settlements
 max_settlements = 4
-b_barony1507` = tribal
-b_barony1507a = temple
+b_chokan = tribal
 
 # Misc
 culture = uncultured_swine

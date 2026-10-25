@@ -1,0 +1,7 @@
+967.1.1 = {
+	holder = 51830
+	liege = d_torgaigne
+}
+1002.1.1={
+	liege = e_gal_republic
+}

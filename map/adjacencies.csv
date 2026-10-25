@@ -1064,7 +1064,8 @@ From;To;Type;Through;-1;-1;-1;-1;Comment
 1187;1228;major_river;;-1;-1;-1;-1;Vanquo to Flashpoint
 1260;1228;major_river;;-1;-1;-1;-1;Ordo to Flashpoint
 1260;1279;major_river;;-1;-1;-1;-1;Ordo to Mandalore
-0824;0710;major_river;;-1;-1;-1;-1;Agamar to Ketaris
+0824;0623;major_river;;-1;-1;-1;-1;Agamar to  Harrod's Planet
+0623;0710;major_river;;-1;-1;-1;-1;Harrod's Planet to Ketaris
 0668;0710;major_river;;-1;-1;-1;-1;Fedje to Ketaris
 0668;0614;major_river;;-1;-1;-1;-1;Fedje to Vuchelle
 0533;0614;major_river;;-1;-1;-1;-1;Isiring to Vuchelle
@@ -1371,7 +1372,8 @@ From;To;Type;Through;-1;-1;-1;-1;Comment
 1105;1161;sea;;-1;-1;-1;-1;Levian to Carest
 1158;1128;sea;;-1;-1;-1;-1;Obroa-skai to Asrat
 1073;1128;sea;;-1;-1;-1;-1;Filordis to Asrat
-1011;1128;sea;;-1;-1;-1;-1;Phateem to Asrat
+1011;0626;sea;;-1;-1;-1;-1;Phateem to Eshan
+0626;1128;sea;;-1;-1;-1;-1;Eshan to Asrat
 1011;0963;sea;;-1;-1;-1;-1;Phateem to Dagary Minor
 0987;0963;sea;;-1;-1;-1;-1;Nouane to Dagary Minor
 1011;0987;sea;;-1;-1;-1;-1;Phateem to Nouane
@@ -1633,7 +1635,6 @@ From;To;Type;Through;-1;-1;-1;-1;Comment
 0639;0659;sea;;-1;-1;-1;-1;Entuur to Urce
 0639;0657;sea;;-1;-1;-1;-1;Entuur to Ebra
 0601;0548;sea;;-1;-1;-1;-1;Korvaii to Anobis
-0710;0807;sea;;-1;-1;-1;-1;Ketaris to Akuria
 0907;0831;sea;;-1;-1;-1;-1;Borgo Prime to Polus
 0773;0914;sea;;-1;-1;-1;-1;Noonar to Er'Kit
 0387;0368;sea;;-1;-1;-1;-1;Borleias to Venjagga
@@ -1916,7 +1917,7 @@ From;To;Type;Through;-1;-1;-1;-1;Comment
 0218;0604;sea;;-1;-1;-1;-1;Gelda to Sojourn
 0401;0402;sea;;-1;-1;-1;-1;Aris to Morishim
 0405;0402;sea;;-1;-1;-1;-1;Haverling to Morishim
-0412;0419;sea;;-1;-1;-1;-1;Cassander to Forsen
+0415;0419;sea;;-1;-1;-1;-1;Cassander to Forsen
 0413;0419;sea;;-1;-1;-1;-1;Ord Canfre to Forsen
 0380;0384;sea;;-1;-1;-1;-1;Biitu to Garqi
 0435;0474;sea;;-1;-1;-1;-1;New Bakstre to Kalki
@@ -1924,3 +1925,33 @@ From;To;Type;Through;-1;-1;-1;-1;Comment
 0483;0481;sea;;-1;-1;-1;-1;Vykos to Ord Biniir
 0493;0481;sea;;-1;-1;-1;-1;Moltok to Ord Biniir
 0451;0481;sea;;-1;-1;-1;-1;Anemcoro to Ord Biniir
+0611;0623;sea;;-1;-1;-1;-1;Yuvern to Harrod's Planet
+0611;0710;sea;;-1;-1;-1;-1;Yuvern to Ketaris
+0620;0807;sea;;-1;-1;-1;-1;Vosteltig to Akuria
+0620;0606;sea;;-1;-1;-1;-1;Vosteltig to Oplovis
+0611;0606;sea;;-1;-1;-1;-1;Yuvern to Oplovis
+1341;1321;sea;;-1;-1;-1;-1;Charra to Hilo
+1281;1235;sea;;-1;-1;-1;-1;Aridus to Iktotch
+1349;1317;sea;;-1;-1;-1;-1;Cularin to Thaere
+1349;1325;sea;;-1;-1;-1;-1;Cularin to Ryvellia
+1406;1438;sea;;-1;-1;-1;-1;Lorahns to Aikhibba
+1406;1395;sea;;-1;-1;-1;-1;Lorahns to Sanza
+1505;1556;sea;;-1;-1;-1;-1;Chroma Zed to Thokosia
+1490;1521;sea;;-1;-1;-1;-1;Sev Tok to Nanth'ri
+1490;1494;sea;;-1;-1;-1;-1;Sev Tok to Farquar
+1431;1454;sea;;-1;-1;-1;-1;Attahox to Mordagon
+1416;1454;sea;;-1;-1;-1;-1;Emberlene to Mordagon
+1416;1388;sea;;-1;-1;-1;-1;Emberlene to T'surr
+1339;1388;sea;;-1;-1;-1;-1;Zaloriis to T'surr
+1416;1400;sea;;-1;-1;-1;-1;Emberlene to Scardia
+0626;0632;sea;;-1;-1;-1;-1;Eshan to Almera
+0631;0632;sea;;-1;-1;-1;-1;Thyrus to Almera
+0631;0963;sea;;-1;-1;-1;-1;Thyrus to Dagary Minor
+0628;0632;sea;;-1;-1;-1;-1;Begali to Almera
+0628;0869;sea;;-1;-1;-1;-1;Begali to Mantessa
+1276;1290;sea;;-1;-1;-1;-1;Ishanna to Mimban
+1276;0641;sea;;-1;-1;-1;-1;Ishanna to Niro
+1174;0641;sea;;-1;-1;-1;-1;Gyndine to Niro
+1660;0647;sea;;-1;-1;-1;-1;Nam Chorios to Caarimon
+1295;1290;sea;;-1;-1;-1;-1;Tarhassan to Mimban
+1295;1285;sea;;-1;-1;-1;-1;Tarhassan to Trammen

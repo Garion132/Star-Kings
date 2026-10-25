@@ -1,12 +1,11 @@
-# 1454 - Province1454
+# 1454 - Mordagon
 
 # County Title
-title = c_province1454
+title = c_mordagon
 
 # Settlements
 max_settlements = 4
-b_barony1454` = tribal
-b_barony1454a = temple
+b_mordagon = tribal
 
 # Misc
 culture = uncultured_swine

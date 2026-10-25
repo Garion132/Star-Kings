@@ -1,15 +1,14 @@
-# 628 - Province0628
+# 628 - Begali
 
 # County Title
-title = c_province0628
+title = c_begali
 
 # Settlements
 max_settlements = 1
-b_barony0628` = tribal
-b_barony0628a = temple
+b_begali = tribal
 
 # Misc
-culture = uncultured_swine
+culture = echani
 religion = pagan
 
 # History

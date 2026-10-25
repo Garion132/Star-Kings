@@ -1,12 +1,11 @@
-# 1325 - Province1325
+# 1325 - Ryvellia
 
 # County Title
-title = c_province1325
+title = c_ryvellia
 
 # Settlements
 max_settlements = 4
-b_barony1325` = tribal
-b_barony1325a = temple
+b_ryvellia = tribal
 
 # Misc
 culture = uncultured_swine

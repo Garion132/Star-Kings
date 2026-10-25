@@ -1,15 +1,14 @@
-# 1406 - Province1406
+# 1406 - Lorahns
 
 # County Title
-title = c_province1406
+title = c_lorahns
 
 # Settlements
 max_settlements = 2
-b_barony1406` = tribal
-b_barony1406a = temple
+b_lorahns = temple
 
 # Misc
 culture = uncultured_swine
-religion = pagan
+religion = pagan #ffib
 
 # History

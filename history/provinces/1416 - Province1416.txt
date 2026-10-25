@@ -1,12 +1,11 @@
-# 1416 - Province1416
+# 1416 - Emberlene
 
 # County Title
-title = c_province1416
+title = c_emberlene
 
 # Settlements
 max_settlements = 3
-b_barony1416` = tribal
-b_barony1416a = temple
+b_emberlene = tribal
 
 # Misc
 culture = uncultured_swine

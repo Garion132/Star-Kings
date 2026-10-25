@@ -1,12 +1,11 @@
-# 1482 - Province1482
+# 1482 - Beris
 
 # County Title
-title = c_province1482
+title = c_beris
 
 # Settlements
 max_settlements = 4
-b_barony1482` = tribal
-b_barony1482a = temple
+b_beris = tribal
 
 # Misc
 culture = uncultured_swine

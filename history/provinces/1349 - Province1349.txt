@@ -1,15 +1,14 @@
-# 1349 - Province1349
+# 1349 - Cularin
 
 # County Title
-title = c_province1349
+title = c_cularin
 
 # Settlements
 max_settlements = 4
-b_barony1349` = tribal
-b_barony1349a = temple
+b_cularin = tribal
 
 # Misc
-culture = uncultured_swine
+culture = tarasin
 religion = pagan
 
 # History

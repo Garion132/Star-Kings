@@ -1837,4 +1837,163 @@
 		death=yes
 	}
 }
-
+51820 = {
+	name= "Lavina Durada-Vashne" 
+	dynasty = 153 #Wren
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	937.1.1={
+		birth=yes
+	}
+	1003.1.1={
+		death=yes
+	}
+}
+51821 = {
+	name= "Jarid" 
+	dynasty = 154 #DeBell
+	religion = pagan
+	culture = core_worlder
+	#add_trait = ex_jedi
+	942.1.1={
+		birth=yes
+	}
+	969.8.10={
+		add_spouse = 51820
+	}
+	1003.1.1={
+		death=yes
+	}
+}
+51822 = {
+	name= "Night Forael" 
+	dynasty = 153 #Wren
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	mother = 51820
+	father = 51821
+	972.5.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+51830 = {
+	name= "Vor" 
+	dynasty = 155 #Childermoss
+	religion = pagan
+	culture = core_worlder
+	933.1.1={
+		birth=yes
+	}
+	1002.1.1={
+		death=yes
+	}
+}
+51840 = {
+	name= "Transe" 
+	dynasty = 155 #Decar
+	religion = pagan
+	culture = core_worlder
+	935.1.1={
+		birth=yes
+	}
+	1002.1.1={
+		death=yes
+	}
+}
+51850 = {
+	name= "Kvarn" 
+	dynasty = 157 #Mandel
+	religion = pagan
+	culture = core_worlder
+	941.1.1={
+		birth=yes
+	}
+	1002.1.1={
+		death=yes
+	}
+}
+51851 = {
+	name= "Emlyn" 
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	952.1.1={
+		birth=yes
+	}
+	968.1.1={
+		add_spouse = 51850
+	}
+	1002.1.1={
+		death=yes
+	}
+}
+51852 = {
+	name= "Samire" 
+	dynasty = 157 #Mandel
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	mother = 51851
+	father = 51850
+	973.1.1={
+		birth=yes
+	}
+	989.1.1={ ##11 years before hunt around 0ABY
+		death = {death_reason = death_vanished}
+	}
+}
+51853 = {
+	name= "Simmin" 
+	dynasty = 157 #Mandel
+	religion = pagan
+	culture = core_worlder
+	mother = 51851
+	father = 51850
+	975.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+51860 = {
+	name= "Paloma" 
+	dynasty = 158 #D'asima
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	948.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+51870 = {
+	name= "Bin" 
+	dynasty = 159 #Essada
+	religion = pagan
+	culture = core_worlder
+	952.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+51871 = {
+	name= "Grammel" 
+	religion = pagan
+	culture = core_worlder
+	961.1.1={
+		birth=yes
+	}
+	1002.1.1={
+		death=yes
+	}
+}

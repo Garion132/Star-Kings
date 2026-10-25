@@ -1,15 +1,14 @@
-# 631 - Province0631
+# 631 - Thyrus
 
 # County Title
-title = c_province0631
+title = c_thyrus
 
 # Settlements
 max_settlements = 3
-b_barony0631` = tribal
-b_barony0631a = temple
+b_thyrus = tribal
 
 # Misc
-culture = uncultured_swine
+culture = echani
 religion = pagan
 
 # History

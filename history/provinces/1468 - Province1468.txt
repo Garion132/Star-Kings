@@ -1,12 +1,11 @@
-# 1468 - Province1468
+# 1468 - Hoylin
 
 # County Title
-title = c_province1468
+title = c_hoylin
 
 # Settlements
 max_settlements = 4
-b_barony1468` = tribal
-b_barony1468a = temple
+b_hoylin = tribal
 
 # Misc
 culture = uncultured_swine

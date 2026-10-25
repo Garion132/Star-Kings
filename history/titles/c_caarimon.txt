@@ -1,0 +1,12 @@
+800.1.1={
+	liege = k_trade_federation
+}
+961.1.1={
+	holder = 60440
+}
+967.1.1={
+	liege = d_methatheran_cartel
+}
+969.1.1={
+	holder = 60441
+}

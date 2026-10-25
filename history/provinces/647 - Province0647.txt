@@ -1,15 +1,14 @@
-# 647 - Province0647
+# 647 - Caarimon
 
 # County Title
-title = c_province0647
+title = c_caarimon
 
 # Settlements
 max_settlements = 1
-b_barony0647` = tribal
-b_barony0647a = temple
+b_caarimon = tribal
 
 # Misc
-culture = uncultured_swine
+culture = caarite
 religion = pagan
 
 # History

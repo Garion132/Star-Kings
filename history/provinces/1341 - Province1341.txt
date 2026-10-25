@@ -1,12 +1,11 @@
-# 1341 - Province1341
+# 1341 - Charra
 
 # County Title
-title = c_province1341
+title = c_charra
 
 # Settlements
 max_settlements = 4
-b_barony1341` = tribal
-b_barony1341a = temple
+b_charra = tribal
 
 # Misc
 culture = uncultured_swine

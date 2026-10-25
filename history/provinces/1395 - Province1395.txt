@@ -1,15 +1,14 @@
-# 1395 - Province1395
+# 1395 - Sanza
 
 # County Title
-title = c_province1395
+title = c_sanza
 
 # Settlements
 max_settlements = 4
-b_barony1395` = tribal
-b_barony1395a = temple
+b_sanza = tribal
 
 # Misc
-culture = uncultured_swine
+culture = krish
 religion = pagan
 
 # History

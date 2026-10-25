@@ -1,15 +1,14 @@
-# 1290 - Province1290
+# 1290 - Mimban
 
 # County Title
-title = c_province1290
+title = c_mimban
 
 # Settlements
 max_settlements = 4
-b_barony1290` = tribal
-b_barony1290a = temple
+b_mimban = tribal
 
 # Misc
-culture = uncultured_swine
+culture = mimbanite
 religion = pagan
 
 # History

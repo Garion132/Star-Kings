@@ -1,15 +1,14 @@
-# 632 - Province0632
+# 632 - Almera
 
 # County Title
-title = c_province0632
+title = c_almera
 
 # Settlements
 max_settlements = 3
-b_barony0632` = tribal
-b_barony0632a = temple
+b_almera = tribal
 
 # Misc
-culture = uncultured_swine
+culture = echani
 religion = pagan
 
 # History

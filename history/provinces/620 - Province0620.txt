@@ -1,12 +1,11 @@
-# 620 - Province0620
+# 620 - Vosteltig
 
 # County Title
-title = c_province0620
+title = c_vosteltig
 
 # Settlements
 max_settlements = 1
-b_barony0620` = tribal
-b_barony0620a = temple
+b_vosteltig = tribal
 
 # Misc
 culture = uncultured_swine

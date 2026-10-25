@@ -606,3 +606,39 @@
 	name="Atanna"
 	culture="core_worlder"
 }
+153={
+	name="Wren"
+	culture="core_worlder"
+}
+154={
+	name="DeBell"
+	culture="core_worlder"
+}
+155={
+	name="Childermoss"
+	culture="core_worlder"
+}
+156={
+	name="Decar"
+	culture="core_worlder"
+}
+157={
+	name="Mandel"
+	culture="core_worlder"
+}
+158={
+	name="D'asima"
+	culture="core_worlder"
+}
+159={
+	name="Essada"
+	culture="core_worlder"
+}
+160={
+	name="Wir"
+	culture="caarite"
+}
+161={
+	name="Loogg"
+	culture="caarite"
+}

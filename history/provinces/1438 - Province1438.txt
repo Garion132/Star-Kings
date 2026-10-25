@@ -1,12 +1,11 @@
-# 1438 - Province1438
+# 1438 - Aikhibba
 
 # County Title
-title = c_province1438
+title = c_aikhibba
 
 # Settlements
 max_settlements = 4
-b_barony1438` = tribal
-b_barony1438a = temple
+b_aikhibba = tribal
 
 # Misc
 culture = uncultured_swine

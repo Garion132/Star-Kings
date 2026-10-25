@@ -1,12 +1,11 @@
-# 1292 - Province1292
+# 1292 - Fabrin
 
 # County Title
-title = c_province1292
+title = c_fabrin
 
 # Settlements
 max_settlements = 4
-b_barony1292` = tribal
-b_barony1292a = temple
+b_fabrin = tribal
 
 # Misc
 culture = uncultured_swine

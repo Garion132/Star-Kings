@@ -1,12 +1,11 @@
-# 1494 - Province1494
+# 1494 - Farquar
 
 # County Title
-title = c_province1494
+title = c_farquar
 
 # Settlements
 max_settlements = 4
-b_barony1494` = tribal
-b_barony1494a = temple
+b_farquar = tribal
 
 # Misc
 culture = uncultured_swine

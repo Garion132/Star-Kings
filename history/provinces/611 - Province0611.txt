@@ -1,12 +1,11 @@
-# 611 - Province0611
+# 611 - Yuvern
 
 # County Title
-title = c_province0611
+title = c_yuvern
 
 # Settlements
 max_settlements = 1
-b_barony0611` = tribal
-b_barony0611a = temple
+b_yuvern = tribal
 
 # Misc
 culture = uncultured_swine

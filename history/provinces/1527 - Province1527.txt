@@ -1,12 +1,11 @@
-# 1527 - Province1527
+# 1527 - Nixor
 
 # County Title
-title = c_province1527
+title = c_nixor
 
 # Settlements
 max_settlements = 4
-b_barony1527` = tribal
-b_barony1527a = temple
+b_nixor = tribal
 
 # Misc
 culture = uncultured_swine

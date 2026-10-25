@@ -1,12 +1,11 @@
-# 1500 - Province1500
+# 1500 - Deneba
 
 # County Title
-title = c_province1500
+title = c_deneba
 
 # Settlements
 max_settlements = 4
-b_barony1500` = tribal
-b_barony1500a = temple
+b_deneba = tribal
 
 # Misc
 culture = uncultured_swine

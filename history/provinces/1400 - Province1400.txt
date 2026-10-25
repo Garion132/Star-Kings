@@ -1,12 +1,11 @@
-# 1400 - Province1400
+# 1400 - Scardia
 
 # County Title
-title = c_province1400
+title = c_scardia
 
 # Settlements
 max_settlements = 4
-b_barony1400` = tribal
-b_barony1400a = temple
+b_scardia = tribal
 
 # Misc
 culture = uncultured_swine

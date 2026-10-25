@@ -1,12 +1,11 @@
-# 1174 - Province1174
+# 1174 - Gyndine
 
 # County Title
-title = c_province1174
+title = c_gyndine
 
 # Settlements
 max_settlements = 1
-b_barony1174` = tribal
-b_barony1174a = temple
+b_gyndine = tribal
 
 # Misc
 culture = uncultured_swine

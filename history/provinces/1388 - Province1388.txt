@@ -1,15 +1,14 @@
-# 1388 - Province1388
+# 1388 - T'surr
 
 # County Title
-title = c_province1388
+title = c_tsurr
 
 # Settlements
 max_settlements = 2
-b_barony1388` = tribal
-b_barony1388a = temple
+b_tsurr = tribal
 
 # Misc
-culture = uncultured_swine
+culture = tsurr
 religion = pagan
 
 # History

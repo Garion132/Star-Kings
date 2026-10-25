@@ -1,12 +1,11 @@
-# 1556 - Province1556
+# 1556 - Thokosia
 
 # County Title
-title = c_province1556
+title = c_thokosia
 
 # Settlements
 max_settlements = 4
-b_barony1556` = tribal
-b_barony1556a = temple
+b_thokosia = tribal
 
 # Misc
 culture = uncultured_swine

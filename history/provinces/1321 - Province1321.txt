@@ -1,12 +1,11 @@
-# 1321 - Province1321
+# 1321 - Hilo
 
 # County Title
-title = c_province1321
+title = c_hilo
 
 # Settlements
 max_settlements = 4
-b_barony1321` = tribal
-b_barony1321a = temple
+b_hilo = tribal
 
 # Misc
 culture = uncultured_swine

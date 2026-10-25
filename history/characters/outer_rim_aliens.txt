@@ -1115,4 +1115,28 @@
 		death=yes
 	}
 }
+60440 = {
+	name= "Velin" 
+	dynasty = 160 # Wir
+	religion = pagan
+	culture = caarite
+	921.1.1={
+		birth=yes
+	}
+	969.6.1={
+		death=yes
+	}
+}
+60441 = {
+	name= "Thurm" 
+	dynasty = 161 # Loogg
+	religion = pagan
+	culture = caarite
+	931.1.1={
+		birth=yes
+	}
+	1002.1.1={
+		death=yes
+	}
+}
 

@@ -603,12 +603,12 @@ PROV602;Golden Nyss;Golden Nyss;Golden Nyss;;Golden Nyss;;;;;;;;;x
 PROV603;Garen;Garen;Garen;;Garen;;;;;;;;;x
 PROV604;Sojourn;Sojourn;Sojourn;;Sojourn;;;;;;;;;x
 PROV605;Iphigin;Iphigin;Iphigin;;Iphigin;;;;;;;;;x
-PROV606;Province0606;Province0606;Province0606;;Province0606;;;;;;;;;x
+PROV606;Oplovis;Oplovis;Oplovis;;Oplovis;;;;;;;;;x
 PROV607;Lujo;Lujo;Lujo;;Lujo;;;;;;;;;x
 PROV608;Borkyne;Borkyne;Borkyne;;Borkyne;;;;;;;;;x
 PROV609;Dankayo;Dankayo;Dankayo;;Dankayo;;;;;;;;;x
 PROV610;Barlok;Barlok;Barlok;;Barlok;;;;;;;;;x
-PROV611;Province0611;Province0611;Province0611;;Province0611;;;;;;;;;x
+PROV611;Yuvern;Yuvern;Yuvern;;Yuvern;;;;;;;;;x
 PROV612;Chandrila;Chandrila;Chandrila;;Chandrila;;;;;;;;;x
 PROV613;Mantooine;Mantooine;Mantooine;;Mantooine;;;;;;;;;x
 PROV614;Vuchelle;Vuchelle;Vuchelle;;Vuchelle;;;;;;;;;x
@@ -617,19 +617,19 @@ PROV616;Laertos;Laertos;Laertos;;Laertos;;;;;;;;;x
 PROV617;Helska;Helska;Helska;;Helska;;;;;;;;;x
 PROV618;Wakeelmui;Wakeelmui;Wakeelmui;;Wakeelmui;;;;;;;;;x
 PROV619;Besero;Besero;Besero;;Besero;;;;;;;;;x
-PROV620;Province0620;Province0620;Province0620;;Province0620;;;;;;;;;x
+PROV620;Vosteltig;Vosteltig;Vosteltig;;Vosteltig;;;;;;;;;x
 PROV621;Nkllon;Nkllon;Nkllon;;Nkllon;;;;;;;;;x
 PROV622;Iridium;Iridium;Iridium;;Iridium;;;;;;;;;x
-PROV623;Province0623;Province0623;Province0623;;Province0623;;;;;;;;;x
+PROV623;Harrod's Planet;Harrod's Planet;Harrod's Planet;;Harrod's Planet;;;;;;;;;x
 PROV624;Uviuy Exen;Uviuy Exen;Uviuy Exen;;Uviuy Exen;;;;;;;;;x
 PROV625;Wukkar;Wukkar;Wukkar;;Wukkar;;;;;;;;;x
-PROV626;Youll;Youll;Youll;;Youll;;;;;;;;;x # Wukkar; Not a real/canon name
+PROV626;Eshan;Eshan;Eshan;;Eshan;;;;;;;;;x
 PROV627;Vulpter;Vulpter;Vulpter;;Vulpter;;;;;;;;;x
-PROV628;Province0628;Province0628;Province0628;;Province0628;;;;;;;;;x
+PROV628;Begali;Begali;Begali;;Begali;;;;;;;;;x
 PROV629;Rainos Cluster;Rainos Cluster;Rainos Cluster;;Rainos Cluster;;;;;;;;;x
 PROV630;Kelrodo-Ai;Kelrodo-Ai;Kelrodo-Ai;;Kelrodo-Ai;;;;;;;;;x
-PROV631;Biel;Biel;Biel;;Biel;;;;;;;;;x # Wukkar; Not a real/canon name
-PROV632;Marc'Thom;Marc'Thom;Marc'Thom;;Marc'Thom;;;;;;;;;x # Wukkar; Not a real/canon name
+PROV631;Thyrsus;Thyrsus;Thyrsus;;Thyrsus;;;;;;;;;x
+PROV632;Almera;Almera;Almera;;Almera;;;;;;;;;x
 PROV633;Datar;Datar;Datar;;Datar;;;;;;;;;x
 PROV634;Milvayne;Milvayne;Milvayne;;Milvayne;;;;;;;;;x
 PROV635;Epica;Epica;Epica;;Epica;;;;;;;;;x
@@ -638,13 +638,13 @@ PROV637;Roona;Roona;Roona;;Roona;;;;;;;;;x
 PROV638;Bassadro;Bassadro;Bassadro;;Bassadro;;;;;;;;;x
 PROV639;Entuur;Entuur;Entuur;;Entuur;;;;;;;;;x
 PROV640;Brentaal;Brentaal;Brentaal;;Brentaal;;;;;;;;;x
-PROV641;Province0641;Province0641;Province0641;;Province0641;;;;;;;;;x
+PROV641;Niro;Niro;Niro;;Niro;;;;;;;;;x
 PROV642;Gravlex Med;Gravlex Med;Gravlex Med;;Gravlex Med;;;;;;;;;x
 PROV643;Esseles;Esseles;Esseles;;Esseles;;;;;;;;;x
 PROV644;Basilisk;Basilisk;Basilisk;;Basilisk;;;;;;;;;x
 PROV645;Shulxi;Shulxi;Shulxi;;Shulxi;;;;;;;;;x
 PROV646;Thyferra;Thyferra;Thyferra;;Thyferra;;;;;;;;;x
-PROV647;New Calamar;New Calamar;New Calamar;;New Calamar;;;;;;;;;x
+PROV647;Caarimon;Caarimon;Caarimon;;Caarimon;;;;;;;;;x
 PROV648;Azbrian;Azbrian;Azbrian;;Azbrian;;;;;;;;;x
 PROV649;Province0649;Province0649;Province0649;;Province0649;;;;;;;;;x
 PROV650;Shili;Shili;Shili;;Shili;;;;;;;;;x
@@ -1232,7 +1232,7 @@ PROV1231;Province1231;Province1231;Province1231;;Province1231;;;;;;;;;x
 PROV1232;Mepha'as Prime;Mepha'as Prime;Mepha'as Prime;;Mepha'as Prime;;;;;;;;;x
 PROV1233;Gravan;Gravan;Gravan;;Gravan;;;;;;;;;x
 PROV1234;Nez Peron;Nez Peron;Nez Peron;;Nez Peron;;;;;;;;;x
-PROV1235;Province1235;Province1235;Province1235;;Province1235;;;;;;;;;x
+PROV1235;Iktotch;Iktotch;Iktotch;;Iktotch;;;;;;;;;x
 PROV1236;Enarc;Enarc;Enarc;;Enarc;;;;;;;;;x
 PROV1237;Province1237;Province1237;Province1237;;Province1237;;;;;;;;;x
 PROV1238;Jendorn;Jendorn;Jendorn;;Jendorn;;;;;;;;;x
@@ -1273,7 +1273,7 @@ PROV1272;Camden;Camden;Camden;;Camden;;;;;;;;;x
 PROV1273;Hijado;Hijado;Hijado;;Hijado;;;;;;;;;x
 PROV1274;Milagro;Milagro;Milagro;;Milagro;;;;;;;;;x
 PROV1275;Dorman;Dorman;Dorman;;Dorman;;;;;;;;;x	# Milagro; Not a real/canon name
-PROV1276;Province1276;Province1276;Province1276;;Province1276;;;;;;;;;x
+PROV1276;Ishanna;Ishanna;Ishanna;;Ishanna;;;;;;;;;x
 PROV1277;Province1277;Province1277;Province1277;;Province1277;;;;;;;;;x
 PROV1278;Maryx Minor;Maryx Minor;Maryx Minor;;Maryx Minor;;;;;;;;;x
 PROV1279;Mandalore;Mandalore;Mandalore;;Mandalore;;;;;;;;;x
@@ -1292,7 +1292,7 @@ PROV1291;Province1291;Province1291;Province1291;;Province1291;;;;;;;;;x
 PROV1292;Fabrin;Fabrin;Fabrin;;Fabrin;;;;;;;;;x
 PROV1293;Taboon;Taboon;Taboon;;Taboon;;;;;;;;;x
 PROV1294;Merson;Merson;Merson;;Merson;;;;;;;;;x
-PROV1295;Province1295;Province1295;Province1295;;Province1295;;;;;;;;;x
+PROV1295;Tarhassan;Tarhassan;Tarhassan;;Tarhassan;;;;;;;;;x
 PROV1296;Carcel;Carcel;Carcel;;Carcel;;;;;;;;;x
 PROV1297;Celanon;Celanon;Celanon;;Celanon;;;;;;;;;x
 PROV1298;Province1298;Province1298;Province1298;;Province1298;;;;;;;;;x
@@ -1318,11 +1318,11 @@ PROV1317;Thaere;Thaere;Thaere;;Thaere;;;;;;;;;x
 PROV1318;Wielker;Wielker;Wielker;;Wielker;;;;;;;;;x	
 PROV1319;Belasco;Belasco;Belasco;;Belasco;;;;;;;;;x
 PROV1320;Province1320;Province1320;Province1320;;Province1320;;;;;;;;;x
-PROV1321;Province1321;Province1321;Province1321;;Province1321;;;;;;;;;x
+PROV1321;Hilo;Hilo;Hilo;;Hilo;;;;;;;;;x
 PROV1322;Hahn;Hahn;Hahn;;Hahn;;;;;;;;;x	
 PROV1323;Pickler;Pickler;Pickler;;Pickler;;;;;;;;;x
 PROV1324;Celegia;Celegia;Celegia;;Celegia;;;;;;;;;x
-PROV1325;Province1325;Province1325;Province1325;;Province1325;;;;;;;;;x
+PROV1325;Ryvellia;Ryvellia;Ryvellia;;Ryvellia;;;;;;;;;x
 PROV1326;Triffis;Triffis;Triffis;;Triffis;;;;;;;;;x
 PROV1327;Bannistar Station;Bannistar Station;Bannistar Station;;Bannistar Station;;;;;;;;;x
 PROV1328;Porus Vida;Porus Vida;Porus Vida;;Porus Vida;;;;;;;;;x
@@ -1346,7 +1346,7 @@ PROV1345;Valgauth;Valgauth;Valgauth;;Valgauth;;;;;;;;;x
 PROV1346;Kalarba;Kalarba;Kalarba;;Kalarba;;;;;;;;;x
 PROV1347;Soullex;Soullex;Soullex;;Soullex;;;;;;;;;x
 PROV1348;Province1348;Province1348;Province1348;;Province1348;;;;;;;;;x
-PROV1349;Province1349;Province1349;Province1349;;Province1349;;;;;;;;;x
+PROV1349;Cularin;Cularin;Cularin;;Cularin;;;;;;;;;x
 PROV1350;Gulma;Gulma;Gulma;;Gulma;;;;;;;;;x
 PROV1351;New Cov;New Cov;New Cov;;New Cov;;;;;;;;;x
 PROV1352;Province1352;Province1352;Province1352;;Province1352;;;;;;;;;x
@@ -1385,25 +1385,25 @@ PROV1384;Pinoora;Pinoora;Pinoora;;Pinoora;;;;;;;;;x
 PROV1385;Province1385;Province1385;Province1385;;Province1385;;;;;;;;;x
 PROV1386;Doldur;Doldur;Doldur;;Doldur;;;;;;;;;x
 PROV1387;Bseto;Bseto;Bseto;;Bseto;;;;;;;;;x
-PROV1388;Province1388;Province1388;Province1388;;Province1388;;;;;;;;;x
+PROV1388;T'surr;T'surr;T'surr;;T'surr;;;;;;;;;x
 PROV1389;Alzoc;Alzoc;Alzoc;;Alzoc;;;;;;;;;x
 PROV1390;Lantillies;Lantillies;Lantillies;;Lantillies;;;;;;;;;x
 PROV1391;Thalassia;Thalassia;Thalassia;;Thalassia;;;;;;;;;x
 PROV1392;Il Avali;Il Avali;Il Avali;;Il Avali;;;;;;;;;x
 PROV1393;Krylon;Krylon;Krylon;;Krylon;;;;;;;;;x
 PROV1394;Druckenwell;Druckenwell;Druckenwell;;Druckenwell;;;;;;;;;x
-PROV1395;Province1395;Province1395;Province1395;;Province1395;;;;;;;;;x
+PROV1395;Sanza;Sanza;Sanza;;Sanza;;;;;;;;;x
 PROV1396;Wieer;Wieer;Wieer;;Wieer;;;;;;;;;x	# Druckenwell; Not a real/canon name
-PROV1397;Province1397;Province1397;Province1397;;Province1397;;;;;;;;;x
+PROV1397;Lelmra;Lelmra;Lelmra;;Lelmra;;;;;;;;;x
 PROV1398;Quas Killam;Quas Killam;Quas Killam;;Quas Killam;;;;;;;;;x
 PROV1399;Garos;Garos;Garos;;Garos;;;;;;;;;x
-PROV1400;Province1400;Province1400;Province1400;;Province1400;;;;;;;;;x
+PROV1400;Scardia;Scardia;Scardia;;Scardia;;;;;;;;;x
 PROV1401;Azure;Azure;Azure;;Azure;;;;;;;;;x
 PROV1402;Ladarra;Ladarra;Ladarra;;Ladarra;;;;;;;;;x
 PROV1403;Paqwepor Major;Paqwepor Major;Paqwepor Major;;Paqwepor Major;;;;;;;;;x
 PROV1404;Trinovat;Trinovat;Trinovat;;Trinovat;;;;;;;;;x
 PROV1405;Province1405;Province1405;Province1405;;Province1405;;;;;;;;;x
-PROV1406;Province1406;Province1406;Province1406;;Province1406;;;;;;;;;x
+PROV1406;Lorahns;Lorahns;Lorahns;;Lorahns;;;;;;;;;x
 PROV1407;Dulathia;Dulathia;Dulathia;;Dulathia;;;;;;;;;x
 PROV1408;Melida/Daan;Melida/Daan;Melida/Daan;;Melida/Daan;;;;;;;;;x
 PROV1409;Praadost;Praadost;Praadost;;Praadost;;;;;;;;;x
@@ -1413,7 +1413,7 @@ PROV1412;Reuss;Reuss;Reuss;;Reuss;;;;;;;;;x
 PROV1413;Yavin;Yavin;Yavin;;Yavin;;;;;;;;;x
 PROV1414;Phaseera;Phaseera;Phaseera;;Phaseera;;;;;;;;;x
 PROV1415;Province1415;Province1415;Province1415;;Province1415;;;;;;;;;x
-PROV1416;Province1416;Province1416;Province1416;;Province1416;;;;;;;;;x
+PROV1416;Emberlene;Emberlene;Emberlene;;Emberlene;;;;;;;;;x
 PROV1417;Province1417;Province1417;Province1417;;Province1417;;;;;;;;;x
 PROV1418;Province1418;Province1418;Province1418;;Province1418;;;;;;;;;x
 PROV1419;Province1419;Province1419;Province1419;;Province1419;;;;;;;;;x
@@ -1451,7 +1451,7 @@ PROV1450;Province1450;Province1450;Province1450;;Province1450;;;;;;;;;x
 PROV1451;Province1451;Province1451;Province1451;;Province1451;;;;;;;;;x
 PROV1452;Mogoshyn;Mogoshyn;Mogoshyn;;Mogoshyn;;;;;;;;;x
 PROV1453;Mytaranor;Mytaranor;Mytaranor;;Mytaranor;;;;;;;;;x
-PROV1454;Province1454;Province1454;Province1454;;Province1454;;;;;;;;;x
+PROV1454;Mordagon;Mordagon;Mordagon;;Mordagon;;;;;;;;;x
 PROV1455;Argus;Argus;Argus;;Argus;;;;;;;;;x
 PROV1456;Betshish;Betshish;Betshish;;Betshish;;;;;;;;;x
 PROV1457;Xochtl;Xochtl;Xochtl;;Xochtl;;;;;;;;;x
@@ -1465,7 +1465,7 @@ PROV1464;Zhar;Zhar;Zhar;;Zhar;;;;;;;;;x
 PROV1465;Glade;Glade;Glade;;Glade;;;;;;;;;x
 PROV1466;Povanaria;Povanaria;Povanaria;;Povanaria;;;;;;;;;x
 PROV1467;Rakhuuun;Rakhuuun;Rakhuuun;;Rakhuuun;;;;;;;;;x
-PROV1468;Province1468;Province1468;Province1468;;Province1468;;;;;;;;;x
+PROV1468;Hoylin;Hoylin;Hoylin;;Hoylin;;;;;;;;;x
 PROV1469;Province1469;Province1469;Province1469;;Province1469;;;;;;;;;x
 PROV1470;Haseria;Haseria;Haseria;;Haseria;;;;;;;;;x
 PROV1471;Linuri;Linuri;Linuri;;Linuri;;;;;;;;;x
@@ -1487,11 +1487,11 @@ PROV1486;Province1486;Province1486;Province1486;;Province1486;;;;;;;;;x
 PROV1487;Socorro;Socorro;Socorro;;Socorro;;;;;;;;;x
 PROV1488;Maridun;Maridun;Maridun;;Maridun;;;;;;;;;x
 PROV1489;Arkuda;Arkuda;Arkuda;;Arkuda;;;;;;;;;x
-PROV1490;Province1490;Province1490;Province1490;;Province1490;;;;;;;;;x
+PROV1490;Sev Tok;Sev Tok;Sev Tok;;Sev Tok;;;;;;;;;x
 PROV1491;Monastery;Monastery;Monastery;;Monastery;;;;;;;;;x
 PROV1492;Doniphon;Doniphon;Doniphon;;Doniphon;;;;;;;;;x
 PROV1493;Wetyin's Colony;Wetyin's Colony;Wetyin's Colony;;Wetyin's Colony;;;;;;;;;x
-PROV1494;Province1494;Province1494;Province1494;;Province1494;;;;;;;;;x
+PROV1494;Farquar;Farquar;Farquar;;Farquar;;;;;;;;;x
 PROV1495;Gavryn;Gavryn;Gavryn;;Gavryn;;;;;;;;;x
 PROV1496;Jeyell;Jeyell;Jeyell;;Jeyell;;;;;;;;;x
 PROV1497;Ota;Ota;Ota;;Ota;;;;;;;;;x
@@ -1502,7 +1502,7 @@ PROV1501;Province1501;Province1501;Province1501;;Province1501;;;;;;;;;x
 PROV1502;Korphir;Korphir;Korphir;;Korphir;;;;;;;;;x
 PROV1503;Low'n;Low'n;Low'n;;Low'n;;;;;;;;;x
 PROV1504;Messert;Messert;Messert;;Messert;;;;;;;;;x
-PROV1505;Province1505;Province1505;Province1505;;Province1505;;;;;;;;;x
+PROV1505;Chroma Zed;Chroma Zed;Chroma Zed;;Chroma Zed;;;;;;;;;x
 PROV1506;Drexel;Drexel;Drexel;;Drexel;;;;;;;;;x
 PROV1507;Chokan;Chokan;Chokan;;Chokan;;;;;;;;;x
 PROV1508;Llanic;Llanic;Llanic;;Llanic;;;;;;;;;x

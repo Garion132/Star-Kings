@@ -1,12 +1,11 @@
-# 1521 - Province1521
+# 1521 - Nanth'ri
 
 # County Title
-title = c_province1521
+title = c_nanth_ri
 
 # Settlements
 max_settlements = 2
-b_barony1521` = tribal
-b_barony1521a = temple
+b_nanth_ri = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,15 +1,14 @@
-# 1491 - Province1491
+# 1491 - Monastery
 
 # County Title
-title = c_province1491
+title = c_monastery
 
 # Settlements
 max_settlements = 4
-b_barony1491` = tribal
-b_barony1491a = temple
+b_monastery = temple
 
 # Misc
 culture = uncultured_swine
-religion = pagan
+religion = pagan #order_sacred_circle
 
 # History

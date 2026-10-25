@@ -1,0 +1,7 @@
+1.1.1={
+	liege = e_hutt_cartel
+}
+978.1.1={
+	liege = d_circarpous_sector
+	holder = 51870
+}

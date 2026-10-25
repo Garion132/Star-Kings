@@ -1,12 +1,11 @@
-# 1574 - Province1574
+# 1574 - Daalang
 
 # County Title
-title = c_province1574
+title = c_daalang
 
 # Settlements
 max_settlements = 1
-b_barony1574` = tribal
-b_barony1574a = temple
+b_daalang = tribal
 
 # Misc
 culture = uncultured_swine

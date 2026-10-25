@@ -1,15 +1,14 @@
-# 1235 - Province1235
+# 1235 - Iktotch
 
 # County Title
-title = c_province1235
+title = c_iktotch
 
 # Settlements
 max_settlements = 4
-b_barony1235` = tribal
-b_barony1235a = temple
+b_iktotch = tribal
 
 # Misc
-culture = uncultured_swine
+culture = iktotchi
 religion = pagan
 
 # History

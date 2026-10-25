@@ -1,12 +1,11 @@
-# 623 - Province0623
+# 623 - Harrod's Planet
 
 # County Title
-title = c_province0623
+title = c_harrods_planet
 
 # Settlements
 max_settlements = 2
-b_barony0623` = tribal
-b_barony0623a = temple
+b_harrods_planet = tribal
 
 # Misc
 culture = uncultured_swine

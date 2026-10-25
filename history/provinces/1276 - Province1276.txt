@@ -1,12 +1,11 @@
-# 1276 - Province1276
+# 1276 - Ishanna
 
 # County Title
-title = c_province1276
+title = c_ishanna
 
 # Settlements
 max_settlements = 2
-b_barony1276` = tribal
-b_barony1276a = temple
+b_ishanna = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,12 +1,11 @@
-# 606 - Province0606
+# 606 - Oplovis
 
 # County Title
-title = c_province0606
+title = c_oplovis
 
 # Settlements
 max_settlements = 2
-b_barony0606` = tribal
-b_barony0606a = temple
+b_oplovis = tribal
 
 # Misc
 culture = uncultured_swine

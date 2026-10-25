@@ -1,0 +1,18 @@
+768.1.1 = {
+	liege = k_trade_federation
+}
+839.1.1 = {
+	liege = ""
+}
+846.1.1 = {
+	liege = k_trade_federation
+}
+968.1.1 = {
+	holder = 51820
+}
+968.2.1 = {
+	liege = d_metatheran_cartel
+}
+976.1.1 = {
+	liege = d_thaere_sector
+}

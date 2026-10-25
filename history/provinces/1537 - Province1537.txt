@@ -1,15 +1,14 @@
-# 1537 - Province1537
+# 1537 - Shador
 
 # County Title
-title = c_province1537
+title = c_shador
 
 # Settlements
 max_settlements = 1
-b_barony1537` = tribal
-b_barony1537a = temple
+b_shador = tribal
 
 # Misc
-culture = uncultured_swine
+culture = altorian
 religion = pagan
 
 # History

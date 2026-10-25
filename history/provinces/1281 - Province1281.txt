@@ -1,15 +1,14 @@
-# 1281 - Province1281
+# 1281 - Aridus
 
 # County Title
-title = c_province1281
+title = c_aridus
 
 # Settlements
 max_settlements = 4
-b_barony1281` = tribal
-b_barony1281a = temple
+b_aridus = tribal
 
 # Misc
-culture = uncultured_swine
+culture = chubbit
 religion = pagan
 
 # History

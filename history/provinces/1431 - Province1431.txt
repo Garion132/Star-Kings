@@ -1,12 +1,11 @@
-# 1431 - Province1431
+# 1431 - Attahox
 
 # County Title
-title = c_province1431
+title = c_attahox
 
 # Settlements
 max_settlements = 4
-b_barony1431` = tribal
-b_barony1431a = temple
+b_attahox = tribal
 
 # Misc
 culture = uncultured_swine

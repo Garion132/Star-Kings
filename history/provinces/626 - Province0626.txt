@@ -1,15 +1,14 @@
-# 626 - Province0626
+# 626 - Eshan
 
 # County Title
-title = c_province0626
+title = c_eshan
 
 # Settlements
 max_settlements = 3
-b_barony0626` = tribal
-b_barony0626a = temple
+b_eshan = tribal
 
 # Misc
-culture = uncultured_swine
+culture = echani
 religion = pagan
 
 # History

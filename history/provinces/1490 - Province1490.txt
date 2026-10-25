@@ -1,12 +1,11 @@
-# 1490 - Province1490
+# 1490 - Sev Tok
 
 # County Title
-title = c_province1490
+title = c_sev_tok
 
 # Settlements
 max_settlements = 4
-b_barony1490` = tribal
-b_barony1490a = temple
+b_sev_tok = tribal
 
 # Misc
 culture = uncultured_swine
