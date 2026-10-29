@@ -1,0 +1,7 @@
+881.1.1 = {
+	liege = k_cassandran_worlds
+}
+997.1.1={
+	liege = d_tadrin_sector
+	holder = 52024
+}

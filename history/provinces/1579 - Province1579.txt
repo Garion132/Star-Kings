@@ -1,12 +1,11 @@
-# 1579 - Province1579
+# 1579 - Spirador
 
 # County Title
-title = c_province1579
+title = c_spirador
 
 # Settlements
 max_settlements = 3
-b_barony1579` = tribal
-b_barony1579a = temple
+b_spirador = tribal
 
 # Misc
 culture = uncultured_swine

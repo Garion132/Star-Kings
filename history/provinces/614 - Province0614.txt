@@ -1,12 +1,11 @@
-# 614 - Province0614
+# 614 - Vuchelle
 
 # County Title
-title = c_province0614
+title = c_vuchelle
 
 # Settlements
 max_settlements = 6
-b_barony0614` = tribal
-b_barony0614a = temple
+b_vuchelle = tribal
 
 # Misc
 culture = uncultured_swine

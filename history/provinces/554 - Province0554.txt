@@ -1,12 +1,11 @@
-# 554 - Province0554
+# 554 - Spefik
 
 # County Title
-title = c_province0554
+title = c_spefik
 
 # Settlements
 max_settlements = 5
-b_barony0554` = tribal
-b_barony0554a = temple
+b_spefik = tribal
 
 # Misc
 culture = uncultured_swine

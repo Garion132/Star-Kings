@@ -1,15 +1,14 @@
-# 1665 - Province1665
+# 1665 - Thoran
 
 # County Title
-title = c_province1665
+title = c_thoran
 
 # Settlements
 max_settlements = 5
-b_barony1665` = tribal
-b_barony1665a = temple
+b_thoran = tribal
 
 # Misc
-culture = uncultured_swine
+culture = bothan
 religion = pagan
 
 # History

@@ -1,12 +1,11 @@
-# 364 - Province0364
+# 364 - Minashee
 
 # County Title
-title = c_province0364
+title = c_minashee
 
 # Settlements
 max_settlements = 4
-b_barony0364` = tribal
-b_barony0364a = temple
+b_minashee = tribal
 
 # Misc
 culture = uncultured_swine

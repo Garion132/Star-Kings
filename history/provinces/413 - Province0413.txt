@@ -1,12 +1,11 @@
-# 413 - Province0413
+# 413 - Ord Canfre
 
 # County Title
-title = c_province0413
+title = c_ord_canfre
 
 # Settlements
 max_settlements = 4
-b_barony0413` = tribal
-b_barony0413a = temple
+b_ord_canfre = tribal
 
 # Misc
 culture = uncultured_swine

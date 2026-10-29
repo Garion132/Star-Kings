@@ -1,12 +1,11 @@
-# 533 - Province0533
+# 533 - Isiring
 
 # County Title
-title = c_province0533
+title = c_isiring
 
 # Settlements
 max_settlements = 1
-b_barony0533` = tribal
-b_barony0533a = temple
+b_isiring = tribal
 
 # Misc
 culture = uncultured_swine

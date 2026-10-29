@@ -1,12 +1,11 @@
-# 1253 - Province1253
+# 1253 - Mattri
 
 # County Title
-title = c_province1253
+title = c_mattri
 
 # Settlements
 max_settlements = 3
-b_barony1253` = tribal
-b_barony1253a = temple
+b_mattri = tribal
 
 # Misc
 culture = uncultured_swine

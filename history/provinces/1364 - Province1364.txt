@@ -1,12 +1,11 @@
-# 1364 - Province1364
+# 1364 - Yutan
 
 # County Title
-title = c_province1364
+title = c_yutan
 
 # Settlements
 max_settlements = 4
-b_barony1364` = tribal
-b_barony1364a = temple
+b_yutan = tribal
 
 # Misc
 culture = uncultured_swine

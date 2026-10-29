@@ -642,3 +642,119 @@
 	name="Loogg"
 	culture="caarite"
 }
+162={
+	name="Belladar"
+	culture="core_worlder"
+}
+163={
+	name="Drogheda"
+	culture="core_worlder"
+}
+164 = {
+	name="Calrissian"
+	culture="core_worlder"
+}
+165 = {
+	name="Risant"
+	culture="core_worlder"
+}
+166 = {
+	name="Devo"
+	culture="core_worlder"
+}
+167 = {
+	name="Kraym"
+	culture="core_worlder"
+}
+168 = {
+	name="Kalpana"
+	culture="core_worlder"
+}
+169 = {
+	name="Kaj"
+	culture="togruta"
+}
+170 = {
+	name="Darus"
+	culture="core_worlder"
+}
+171 = {
+	name="Pecivas"
+	culture="core_worlder"
+}
+172 = {
+	name="Palpatine"
+	culture="core_worlder"
+}
+173 = {
+	name="Pallopides"
+	culture="core_worlder"
+}
+174 = {
+	name="Ismaren"
+	culture="core_worlder"
+}
+175 = {
+	name="Moore"
+	culture="core_worlder"
+}
+176 = {
+	name="Quest"
+	culture="core_worlder"
+}
+177 = {
+	name="Tadrin"
+	culture="core_worlder"
+}
+178 = {
+	name="Targrim"
+	culture="core_worlder"
+}
+179 = {
+	name="Mabin"
+	culture="core_worlder"
+}
+180 = {
+	name="Higron"
+	culture="core_worlder"
+}
+181 = {
+	name="Vellion"
+	culture="core_worlder"
+}
+182 = {
+	name="Sooflie"
+	culture="lannik"
+}
+183 = {
+	name="Zug"
+	culture="lannik"
+}
+184 = {
+	name="Jarnek"
+	culture="core_worlder"
+}
+185 = {
+	name="Fey'lya" #Clan Alya
+	culture="bothan"
+}
+186 = {
+	name="Trey'dra"
+	culture="bothan"
+}
+187 = {
+	name="Orou'cya"
+	culture="bothan"
+}
+188 = {
+	name="Se'lab"
+	culture="bothan"
+}
+189 = {
+	name="Villecham"
+	culture="tarsunt"
+}
+190 = {
+	name="Kopatha"
+	culture="bothan"
+}

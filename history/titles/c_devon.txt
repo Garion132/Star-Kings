@@ -1,0 +1,21 @@
+1.1.1 = {
+	liege = e_gal_republic
+}
+835.1.1 = {
+	holder = 106870
+}
+898.1.1 = {
+	holder = 106871
+}
+926.1.1 = {
+	holder = 106872
+}
+962.1.1 = {
+	holder = 106875
+}
+975.1.1={
+	liege = ""
+}
+983.1.1 = {
+	liege = e_gal_republic
+}

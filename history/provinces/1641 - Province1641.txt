@@ -1,15 +1,14 @@
-# 1641 - Province1641
+# 1641 - Moonus Mandel
 
 # County Title
-title = c_province1641
+title = c_moonus_mandel
 
 # Settlements
 max_settlements = 2
-b_barony1641` = tribal
-b_barony1641a = temple
+b_moonus_mandel = tribal
 
 # Misc
-culture = uncultured_swine
+culture = veknoid
 religion = pagan
 
 # History

@@ -1,0 +1,21 @@
+1.1.1 = {#Bothans are an allied region
+	set_tribute_suzerain = {
+		who = e_gal_republic
+		type = permanent 
+	}
+}
+968.1.1={
+	holder = 60480
+}
+982.1.1={
+	holder = 60482
+}
+996.1.1={
+	holder = 60481
+}
+1004.1.1 = {
+	#liege = e_new_republic
+}
+1015.1.1={
+	holder = 60484
+}

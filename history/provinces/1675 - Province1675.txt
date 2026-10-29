@@ -1,12 +1,11 @@
-# 1675 - Province1675
+# 1675 - Krant
 
 # County Title
-title = c_province1675
+title = c_krant
 
 # Settlements
 max_settlements = 5
-b_barony1675` = tribal
-b_barony1675a = temple
+b_krant = tribal
 
 # Misc
 culture = uncultured_swine

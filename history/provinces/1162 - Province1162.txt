@@ -1,15 +1,14 @@
-# 1162 - Province1162
+# 1162 - Fadden
 
 # County Title
-title = c_province1162
+title = c_fadden
 
 # Settlements
 max_settlements = 4
-b_barony1162` = tribal
-b_barony1162a = temple
+b_fadden = tribal
 
 # Misc
-culture = uncultured_swine
+culture = duro
 religion = pagan
 
 # History

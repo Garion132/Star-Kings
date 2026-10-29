@@ -1,12 +1,33 @@
-841.1.1 = {
-	holder = 104830
+1.1.1 = {
+	liege = e_gal_republic
 }
-911.1.1 = {
-	holder = 104831
+928.1.1 = {
+	holder = 1001 #Eixes Valorum
 }
-942.1.1 = {
-	holder = 104832
+936.1.1 = {
+	holder = 1032 #Vaila Pecivas
 }
-950.1.1 = {
-	holder = 104835
+940.1.1 = {
+	holder = 1031 #Thoris Darus
+}
+948.1.1 = {
+	holder = 10140# using disney's canon Kirames Kaj over Frix as Frix doesn't have a first name
+}
+952.1.1 = {
+	holder = 1030 #Skor Kalpana
+}
+960.1.1 = {
+	holder = 1000 #Finis Valorum
+}
+968.10.1 = {
+	holder = 52000 #Sheev Palpatine
+}
+1004.1.1={
+	holder = 51400 # Sate Pestage
+}
+1005.1.1={
+	holder = 2211 #Ysanne Isard
+}
+1007.7.1={
+	holder = 2030 #NR takes it, Mon Mothma is head of state
 }

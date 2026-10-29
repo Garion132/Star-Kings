@@ -1,12 +1,11 @@
-# 483 - Province0483
+# 483 - Vykos
 
 # County Title
-title = c_province0483
+title = c_vykos
 
 # Settlements
 max_settlements = 1
-b_barony0483` = tribal
-b_barony0483a = temple
+b_vykos = tribal
 
 # Misc
 culture = uncultured_swine

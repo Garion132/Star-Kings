@@ -1,15 +1,14 @@
-# 1673 - Province1673
+# 1673 - Void Station
 
 # County Title
-title = c_province1673
+title = c_void_station
 
 # Settlements
 max_settlements = 5
-b_barony1673` = tribal
-b_barony1673a = temple
+b_void_station = tribal
 
 # Misc
-culture = uncultured_swine
+culture = bothan
 religion = pagan
 
 # History

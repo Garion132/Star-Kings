@@ -1,12 +1,11 @@
-# 1295 - Province1295
+# 1295 - Tarhassan
 
 # County Title
-title = c_province1295
+title = c_tarhassan
 
 # Settlements
 max_settlements = 4
-b_barony1295` = tribal
-b_barony1295a = temple
+b_tarhassan = tribal
 
 # Misc
 culture = uncultured_swine

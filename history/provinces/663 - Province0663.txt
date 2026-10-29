@@ -1,12 +1,11 @@
-# 663 - Province0663
+# 663 - Fest
 
 # County Title
-title = c_province0663
+title = c_fest
 
 # Settlements
 max_settlements = 1
-b_barony0663` = tribal
-b_barony0663a = temple
+b_fest = tribal
 
 # Misc
 culture = uncultured_swine

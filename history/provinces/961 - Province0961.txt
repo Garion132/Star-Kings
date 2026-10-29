@@ -1,12 +1,11 @@
-# 961 - Province0961
+# 961 - Sochi
 
 # County Title
-title = c_province0961
+title = c_sochi
 
 # Settlements
 max_settlements = 2
-b_barony0961` = tribal
-b_barony0961a = temple
+b_sochi = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,12 +1,11 @@
-# 1324 - Province1324
+# 1324 - Celegia
 
 # County Title
-title = c_province1324
+title = c_celegia
 
 # Settlements
 max_settlements = 4
-b_barony1324` = tribal
-b_barony1324a = temple
+b_celegia = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,12 +1,11 @@
-# 794 - Province0794
+# 794 - Roundtree
 
 # County Title
-title = c_province0794
+title = c_roundtree
 
 # Settlements
 max_settlements = 3
-b_barony0794` = tribal
-b_barony0794a = temple
+b_roundtree = tribal
 
 # Misc
 culture = uncultured_swine

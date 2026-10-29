@@ -1,12 +1,11 @@
-# 660 - Province0660
+# 660 - Sinta
 
 # County Title
-title = c_province0660
+title = c_sinta
 
 # Settlements
 max_settlements = 3
-b_barony0660` = tribal
-b_barony0660a = temple
+b_sinta = tribal
 
 # Misc
 culture = uncultured_swine

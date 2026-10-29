@@ -714,6 +714,19 @@
 		death=yes
 	}
 }
+51381 = {
+	name= "Thorne" #
+	dynasty = 167 #Kraym
+	religion = pagan
+	culture = core_worlder
+	952.1.1={
+		birth=yes
+	}
+	
+	1000.1.1={
+		death=yes
+	}
+}
 51390 = {
 	name= "Silya" #
 	dynasty = 68 #Shessaun
@@ -1995,5 +2008,611 @@
 	}
 	1002.1.1={
 		death=yes
+	}
+}
+51880 = {
+	name= "Antes" 
+	dynasty = 162 #Belladar
+	religion = pagan
+	culture = core_worlder
+	952.1.1={
+		birth=yes
+	}
+	1000.1.1={
+		death=yes
+	}
+}
+51890 = {
+	name= "" 
+	dynasty = 163 #Drogheda
+	religion = pagan
+	culture = core_worlder
+	952.1.1={
+		birth=yes
+	}
+	1004.1.1={
+		death=yes
+	}
+}
+51891 = {
+	name= "Sarna" 
+	dynasty = 163 #Drogheda
+	religion = pagan
+	culture = core_worlder
+	father = 51890
+	female = yes
+	977.2.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+51892 = {
+	name= "Danu" 
+	dynasty = 163 #Drogheda
+	religion = pagan
+	culture = core_worlder
+	father = 51890
+	female = yes
+	979.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+51900 = {
+	name= "Lando" #THE LANDO CALRISSIAN
+	dynasty = 164 #Calrissian
+	religion = pagan
+	culture = core_worlder
+	969.1.1={
+		birth=yes
+	}
+	996.1.1={
+		effect = {
+			add_lover = 51891 # courted Sarna
+		}
+	}
+	1002.1.1={
+		effect = {
+			remove_lover = 51891 # Sarna's father ended it
+		}
+	}
+	1014.1.1={
+		add_spouse = 2320
+	}
+	1060.1.1={
+		death=yes
+	}
+}
+51910 = {
+	name= "Byron"
+	dynasty = 166 #Devo
+	religion = pagan
+	culture = core_worlder
+	964.1.1={
+		birth=yes
+	}
+	1005.1.1={
+		death=yes
+	}
+}
+#  # ### #   #
+#  #  #  ## ##
+####  #  # # #
+#  #  #  #   #
+#  # ### #   #
+51990 = {
+	name= ""
+	dynasty = 172 #Palpatine
+	religion = pagan
+	culture = core_worlder
+	814.1.1={
+		birth=yes
+	}
+	856.1.1={
+		death=yes
+	}
+}
+51991 = {
+	name= ""
+	dynasty = 172 #Palpatine
+	religion = pagan
+	culture = core_worlder
+	father = 51990
+	836.1.1={
+		birth=yes
+	}
+	865.1.1={
+		death=yes
+	}
+}
+51992 = {
+	name= ""
+	dynasty = 172 #Palpatine
+	religion = pagan
+	culture = core_worlder
+	father = 51990
+	839.1.1={
+		birth=yes
+	}
+	865.1.1={
+		death=yes
+	}
+}
+51993 = {
+	name= ""
+	dynasty = 172 #Palpatine
+	religion = pagan
+	culture = core_worlder
+	father = 51992
+	861.1.1={
+		birth=yes
+	}
+	921.1.1={
+		death=yes
+	}
+}
+51994 = {
+	name= ""
+	dynasty = 172 #Palpatine
+	religion = pagan
+	culture = core_worlder
+	father = 51993
+	901.1.1={
+		birth=yes
+	}
+	953.1.1={
+		death=yes
+	}
+}
+51995 = {
+	name= "Volpau"
+	dynasty = 172 #Palpatine
+	religion = pagan
+	culture = core_worlder
+	father = 51994
+	934.1.1={
+		birth=yes
+	}
+	1001.1.1={
+		death=yes
+	}
+}
+51996 = {
+	name= ""
+	dynasty = 172 #Palpatine
+	religion = pagan
+	culture = core_worlder
+	father = 51991
+	863.1.1={
+		birth=yes
+	}
+	929.1.1={
+		death=yes
+	}
+}
+51997 = {
+	name= "Cosigna"
+	dynasty = 172 #Palpatine
+	religion = pagan
+	culture = core_worlder
+	father = 51996
+	896.1.1={
+		birth=yes
+	}
+	935.1.1={
+		death = {
+			death_reason = death_murder_unknown
+			killer = 52000
+		}
+	}
+}
+51998 = {
+	name= ""
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	900.1.1={
+		birth=yes
+	}
+	935.1.1={
+		death = {
+			death_reason = death_murder_unknown
+			killer = 52000
+		}
+	}
+}
+52000 = {
+	name= "Sheev"
+	dynasty = 172 #Palpatine
+	religion = pagan
+	culture = core_worlder
+	diplomacy = 9
+	martial = 11
+	stewardship = 3
+	intrigue = 12
+	learning = 15
+	father = 51997
+	mother = 51998
+	add_trait = deceitful
+	add_trait = elusive_shadow
+	add_trait = cruel
+	add_trait = genius
+	add_trait = envious
+	add_trait = proud
+	add_trait = ambitious
+	918.1.1={
+		birth=yes
+	}
+	975.1.1={
+		effect={add_lover=60450}#Sly Moore is that devoted
+	}
+	981.1.1={
+		add_trait = maimed
+	}
+	982.1.1={
+		add_spouse=60450 #not excatly true, but refered to as "Queen of the Empire" plus Roganda Ismaren is a acknowledged concubine
+	}
+	995.1.1={
+		effect={add_consort=52015} #takes Roganda as Concubine
+	}
+	1004.6.1={
+		#Public Death
+		effect={remove_consort=52015}
+	}
+	1011.1.1={#while in gameplay he dies in 1004, for clone purposes we just relocate in history rather than make a new character
+		death=yes
+	}
+}
+52001 = {
+	name= ""
+	religion = pagan
+	culture = core_worlder
+	dynasty = 172 #Palpatine
+	father = 51997
+	mother = 51998
+	919.1.1={
+		birth=yes
+	}
+	935.1.1={
+		death = {
+			death_reason = death_murder_unknown
+			killer = 52000
+		}
+	}
+}
+52002 = {
+	name= ""
+	religion = pagan
+	culture = core_worlder
+	dynasty = 172 #Palpatine
+	father = 51997
+	mother = 51998
+	female = yes
+	920.1.1={
+		birth=yes
+	}
+	935.1.1={
+		death = {
+			death_reason = death_murder_unknown
+			killer = 52000
+		}
+	}
+}
+52003 = {
+	name= ""
+	religion = pagan
+	culture = core_worlder
+	dynasty = 172 #Palpatine
+	father = 51997
+	mother = 51998
+	female = yes
+	922.1.1={
+		birth=yes
+	}
+	935.1.1={
+		death = {
+			death_reason = death_murder_unknown
+			killer = 52000
+		}
+	}
+}
+52004 = {
+	name= ""
+	religion = pagan
+	culture = core_worlder
+	dynasty = 172 #Palpatine
+	father = 51997
+	mother = 51998
+	924.1.1={
+		birth=yes
+	}
+	935.1.1={
+		death = {
+			death_reason = death_murder_unknown
+			killer = 52000
+		}
+	}
+}
+52005 = {
+	name= ""
+	religion = pagan
+	culture = core_worlder
+	dynasty = 172 #Palpatine
+	father = 51997
+	add_trait = bastard
+	932.1.1={
+		birth=yes
+	}
+	983.1.1={
+		death = yes
+	}
+}
+52006 = {
+	name= ""
+	religion = pagan
+	culture = core_worlder
+	dynasty = 172 #Palpatine
+	father = 52005
+	female = yes
+	978.1.1={
+		birth=yes
+	}
+	1001.1.1={
+		death = yes
+	}
+}
+52007 = {
+	name= "Ederlathh"
+	religion = pagan
+	culture = core_worlder
+	dynasty = 173 #Pallopides
+	mother = 52006
+	female = yes
+	996.1.1={
+		birth=yes
+	}
+	1007.9.1={
+		death = yes
+	}
+}
+52008 = {
+	name= "Triclops"
+	religion = pagan
+	culture = core_worlder
+	dynasty = 172 #Palpatine
+	father = 52000
+	mother = 60450
+	975.1.1={
+		birth=yes
+	}
+	1040.1.1={
+		death = yes
+	}
+}
+52009 = {
+	name= "Kendalina"
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	976.1.1={
+		birth=yes
+	}
+	994.1.1={
+		death = yes
+	}
+}
+52010 = {
+	name= "Ken"
+	religion = pagan
+	culture = core_worlder
+	dynasty = 172 #Palpatine
+	father = 52008
+	mother = 52009
+	993.1.1={
+		birth=yes
+	}
+	1040.1.1={
+		death = yes
+	}
+}
+52011 = {
+	name= "Niobi"
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	956.1.1={
+		birth=yes
+	}
+	989.1.1={
+		death = yes
+	}
+}
+52012 = {
+	name= "Trioculus"
+	religion = pagan
+	culture = core_worlder
+	dynasty = 172 #Palpatine
+	father = 52000 #not excatly true, but belived enough
+	mother = 52011
+	973.1.1={
+		birth=yes
+	}
+	1005.6.1={
+		death = yes
+	}
+}
+52013 = {
+	name= ""
+	religion = pagan
+	culture = core_worlder
+	dynasty = 174 #Ismaren
+	950.1.1={
+		birth=yes
+	}
+	981.1.1={
+		death = yes
+	}
+}
+52014 = {
+	name= "Lagan"
+	religion = pagan
+	culture = core_worlder
+	dynasty = 174 #Ismaren
+	father = 52013
+	975.1.1={
+		birth=yes
+	}
+	982.6.1={
+		death = yes
+	}
+}
+52015 = {
+	name= "Roganda"
+	religion = pagan
+	culture = core_worlder
+	dynasty = 174 #Ismaren
+	father = 52013
+	female = yes
+	978.1.1={
+		birth=yes
+	}
+	996.1.1={
+		effect={add_lover=52016}
+	}
+	1027.1.1={
+		death = yes
+	}
+}
+52016 = {
+	name= "Sarcev"
+	religion = pagan
+	culture = core_worlder
+	dynasty = 176 #Quest
+	975.1.1={
+		birth=yes
+	}
+	1023.1.1={
+		death = yes
+	}
+}
+52017 = {
+	name= "Irek"
+	religion = pagan
+	culture = core_worlder
+	dynasty = 174 #Ismaren
+	mother = 52015
+	father = 52000
+	real_father = 52016
+	trait="child_of_consort"
+	996.1.1={
+		birth=yes
+	}
+	1027.6.1={
+		death = yes
+	}
+}
+52020 = {
+	name= "Cassander"
+	religion = pagan
+	culture = core_worlder
+	dynasty = 177 #Tadrin
+	857.1.1={
+		birth=yes
+	}
+	941.1.1={
+		death = yes
+	}
+}
+52021 = {
+	name= ""
+	religion = pagan
+	culture = core_worlder
+	dynasty = 177 #Tadrin
+	father = 52020
+	886.1.1={
+		birth=yes
+	}
+	942.1.1={
+		death = yes
+	}
+}
+52022 = {
+	name= ""
+	religion = pagan
+	culture = core_worlder
+	dynasty = 177 #Tadrin
+	father = 52021
+	906.1.1={
+		birth=yes
+	}
+	973.1.1={
+		death = yes
+	}
+}
+52023 = {
+	name= ""
+	religion = pagan
+	culture = core_worlder
+	dynasty = 177 #Tadrin
+	father = 52022
+	943.1.1={
+		birth=yes
+	}
+	1001.1.1={
+		death = yes
+	}
+}
+52024 = {
+	name= "Luthus"
+	religion = pagan
+	culture = core_worlder
+	dynasty = 177 #Tadrin
+	father = 52023
+	962.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death = yes
+	}
+}
+
+52030 = {
+	name= "Rodin"
+	religion = pagan
+	culture = core_worlder
+	dynasty = 180 #Higron
+	967.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death = yes
+	}
+}
+52040 = {
+	name= "Taj"
+	religion = pagan
+	culture = core_worlder
+	dynasty = 181 #Vellion
+	941.1.1={
+		birth=yes
+	}
+	1010.1.1={
+		death = yes
+	}
+}
+52050 = {
+	name= "Harlov"
+	religion = pagan
+	culture = core_worlder
+	dynasty = 184 #Jarnek
+	951.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death = yes
 	}
 }

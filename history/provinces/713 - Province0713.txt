@@ -1,12 +1,11 @@
-# 713 - Province0713
+# 713 - Hethar
 
 # County Title
-title = c_province0713
+title = c_hethar
 
 # Settlements
 max_settlements = 3
-b_barony0713` = tribal
-b_barony0713a = temple
+b_hethar = tribal
 
 # Misc
 culture = uncultured_swine

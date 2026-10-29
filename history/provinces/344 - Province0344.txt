@@ -1,12 +1,11 @@
-# 344 - Province0344
+# 344 - Monhudle
 
 # County Title
-title = c_province0344
+title = c_monhudle
 
 # Settlements
 max_settlements = 4
-b_barony0344` = tribal
-b_barony0344a = temple
+b_monhudle = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,15 +1,14 @@
-# 1587 - Province1587
+# 1587 - Dressel
 
 # County Title
-title = c_province1587
+title = c_dressel
 
 # Settlements
 max_settlements = 2
-b_barony1587` = tribal
-b_barony1587a = temple
+b_dressel = tribal
 
 # Misc
-culture = uncultured_swine
+culture = dressellian
 religion = pagan
 
 # History

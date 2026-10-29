@@ -1,12 +1,11 @@
-# 405 - Province0405
+# 405 - Haverling
 
 # County Title
-title = c_province0405
+title = c_haverling
 
 # Settlements
 max_settlements = 4
-b_barony0405` = tribal
-b_barony0405a = temple
+b_haverling = tribal
 
 # Misc
 culture = uncultured_swine

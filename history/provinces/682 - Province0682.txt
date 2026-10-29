@@ -1,15 +1,14 @@
-# 682 - Province0682
+# 682 - Zeffliffl
 
 # County Title
-title = c_province0682
+title = c_zeffliffl
 
 # Settlements
 max_settlements = 3
-b_barony0682` = tribal
-b_barony0682a = temple
+b_zeffliffl = tribal
 
 # Misc
-culture = uncultured_swine
+culture = zeffliffl
 religion = pagan
 
 # History

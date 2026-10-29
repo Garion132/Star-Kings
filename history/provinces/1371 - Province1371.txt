@@ -1,12 +1,11 @@
-# 1371 - Province1371
+# 1371 - Wann Tsir
 
 # County Title
-title = c_province1371
+title = c_wann_tsir
 
 # Settlements
 max_settlements = 4
-b_barony1371` = tribal
-b_barony1371a = temple
+b_wann_tsir = tribal
 
 # Misc
 culture = uncultured_swine

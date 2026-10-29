@@ -1,12 +1,11 @@
-# 998 - Province0998
+# 998 - Tala
 
 # County Title
-title = c_province0998
+title = c_tala
 
 # Settlements
 max_settlements = 3
-b_barony0998` = tribal
-b_barony0998a = temple
+b_tala = tribal
 
 # Misc
 culture = uncultured_swine

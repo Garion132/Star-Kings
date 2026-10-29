@@ -1,12 +1,11 @@
-# 668 - Province0668
+# 668 - Fedje
 
 # County Title
-title = c_province0668
+title = c_fedje
 
 # Settlements
 max_settlements = 1
-b_barony0668` = tribal
-b_barony0668a = temple
+b_fedje = tribal
 
 # Misc
 culture = uncultured_swine

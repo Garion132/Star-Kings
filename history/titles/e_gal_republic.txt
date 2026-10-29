@@ -1,12 +1,34 @@
-841.1.1 = {
-	holder = 104830
+928.1.1 = {
+	holder = 1001 #Eixes Valorum
 }
-911.1.1 = {
-	holder = 104831
+936.1.1 = {
+	holder = 1032 #Vaila Pecivas
 }
-942.1.1 = {
-	holder = 104832
+940.1.1 = {
+	holder = 1031 #Thoris Darus
 }
-950.1.1 = {
-	holder = 104835
+948.1.1 = {
+	holder = 10140# using disney's canon Kirames Kaj over Frix as Frix doesn't have a first name
+}
+952.1.1 = {
+	holder = 1030 #Skor Kalpana
+}
+960.1.1 = {
+	holder = 1000 #Finis Valorum
+}
+968.10.1 = {
+	holder = 52000 #Sheev Palpatine
+}
+1004.1.1={
+	holder = 51400 # Sate Pestage
+}
+#Messy succession from here
+1005.1.1={
+	holder = 2211 #Issard or Trioculus? Issard is defacto but looses coruscant and Trioculus is the public heir 
+}
+1007.7.1={
+	holder = 52007
+}
+1007.9.1={
+	holder = 0
 }

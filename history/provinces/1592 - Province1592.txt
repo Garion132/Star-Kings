@@ -1,12 +1,11 @@
-# 1592 - Province1592
+# 1592 - Leritor
 
 # County Title
-title = c_province1592
+title = c_leritor
 
 # Settlements
 max_settlements = 4
-b_barony1592` = tribal
-b_barony1592a = temple
+b_leritor = tribal
 
 # Misc
 culture = uncultured_swine

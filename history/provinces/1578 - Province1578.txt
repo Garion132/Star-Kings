@@ -1,12 +1,11 @@
-# 1578 - Province1578
+# 1578 - Rettna
 
 # County Title
-title = c_province1578
+title = c_rettna
 
 # Settlements
 max_settlements = 4
-b_barony1578` = tribal
-b_barony1578a = temple
+b_rettna = tribal
 
 # Misc
 culture = uncultured_swine

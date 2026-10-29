@@ -1,12 +1,11 @@
-# 433 - Province0433
+# 433 -Maelstrom Nebula
 
 # County Title
-title = c_province0433
+title = c_maelstrom_nebula
 
 # Settlements
 max_settlements = 4
-b_barony0433` = tribal
-b_barony0433a = temple
+b_maelstrom_nebula = tribal
 
 # Misc
 culture = uncultured_swine

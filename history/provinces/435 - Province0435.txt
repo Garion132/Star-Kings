@@ -1,12 +1,11 @@
-# 435 - Province0435
+# 435 - New Bakstre
 
 # County Title
-title = c_province0435
+title = c_new_bakstre
 
 # Settlements
 max_settlements = 4
-b_barony0435` = tribal
-b_barony0435a = temple
+b_new_bakstre = tribal
 
 # Misc
 culture = uncultured_swine

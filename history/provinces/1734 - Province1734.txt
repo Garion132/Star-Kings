@@ -1,15 +1,14 @@
-# 1734 - Province1734
+# 1734 - Dohlban
 
 # County Title
-title = c_province1734
+title = c_dohlban
 
 # Settlements
 max_settlements = 1
-b_barony1734` = tribal
-b_barony1734a = temple
+b_dohlban = tribal
 
 # Misc
-culture = uncultured_swine
+culture = guineo
 religion = pagan
 
 # History

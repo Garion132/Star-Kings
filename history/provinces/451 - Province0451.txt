@@ -1,15 +1,14 @@
-# 451 - Province0451
+# 451 - Anemcoro
 
 # County Title
-title = c_province0451
+title = c_anemcoro
 
 # Settlements
 max_settlements = 1
-b_barony0451` = tribal
-b_barony0451a = temple
+b_anemcoro = tribal
 
 # Misc
-culture = uncultured_swine
+culture = ho_din
 religion = pagan
 
 # History

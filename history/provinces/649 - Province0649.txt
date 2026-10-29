@@ -1,15 +1,14 @@
-# 649 - Province0649
+# 649 - Ripoblus
 
 # County Title
-title = c_province0649
+title = c_ripoblus
 
 # Settlements
 max_settlements = 3
-b_barony0649` = tribal
-b_barony0649a = temple
+b_ripoblus = tribal
 
 # Misc
-culture = uncultured_swine
+culture = sepan
 religion = pagan
 
 # History

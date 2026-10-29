@@ -1,15 +1,14 @@
-# 380 - Province0380
+# 380 - Biitu
 
 # County Title
-title = c_province0380
+title = c_biitu
 
 # Settlements
 max_settlements = 4
-b_barony0380` = tribal
-b_barony0380a = temple
+b_biitu = tribal
 
 # Misc
-culture = uncultured_swine
+culture = biituian
 religion = pagan
 
 # History

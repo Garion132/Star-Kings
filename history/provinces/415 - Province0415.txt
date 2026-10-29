@@ -1,12 +1,11 @@
-# 415 - Province0415
+# 415 - Cassander
 
 # County Title
-title = c_province0415
+title = c_cassander
 
 # Settlements
 max_settlements = 4
-b_barony0415` = tribal
-b_barony0415a = temple
+b_cassander = tribal
 
 # Misc
 culture = uncultured_swine

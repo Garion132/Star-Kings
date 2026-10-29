@@ -1,12 +1,11 @@
-# 1558 - Province1558
+# 1558 - Nexus Ortai
 
 # County Title
-title = c_province1558
+title = c_nexus_ortai
 
 # Settlements
 max_settlements = 4
-b_barony1558` = tribal
-b_barony1558a = temple
+b_nexus_ortai = tribal
 
 # Misc
 culture = uncultured_swine

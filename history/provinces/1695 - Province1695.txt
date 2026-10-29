@@ -1,12 +1,11 @@
-# 1695 - Province1695
+# 1695 - Zygia
 
 # County Title
-title = c_province1695
+title = c_zygia
 
 # Settlements
 max_settlements = 5
-b_barony1695` = tribal
-b_barony1695a = temple
+b_zygia = tribal
 
 # Misc
 culture = uncultured_swine

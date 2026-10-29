@@ -1,15 +1,14 @@
-# 493 - Province0493
+# 493 - Moltok
 
 # County Title
-title = c_province0493
+title = c_moltok
 
 # Settlements
 max_settlements = 4
-b_barony0493` = tribal
-b_barony0493a = temple
+b_moltok = temple
 
 # Misc
-culture = uncultured_swine
-religion = pagan
+culture = ho_din
+religion = pagan #Dinante Fli'r
 
 # History

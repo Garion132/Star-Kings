@@ -1,12 +1,11 @@
-# 1216 - Province1216
+# 1216 - Reytha
 
 # County Title
-title = c_province1216
+title = c_reytha
 
 # Settlements
 max_settlements = 4
-b_barony1216` = tribal
-b_barony1216a = temple
+b_reytha = tribal
 
 # Misc
 culture = uncultured_swine

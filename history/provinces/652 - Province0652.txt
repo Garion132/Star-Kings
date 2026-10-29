@@ -1,12 +1,11 @@
-# 652 - Province0652
+# 652 - Freda
 
 # County Title
-title = c_province0652
+title = c_freda
 
 # Settlements
 max_settlements = 3
-b_barony0652` = tribal
-b_barony0652a = temple
+b_freda = tribal
 
 # Misc
 culture = uncultured_swine

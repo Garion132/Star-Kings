@@ -1,15 +1,14 @@
-# 1208 - Province1208
+# 1208 - Cona
 
 # County Title
-title = c_province1208
+title = c_cona
 
 # Settlements
 max_settlements = 4
-b_barony1208` = tribal
-b_barony1208a = temple
+b_cona = tribal
 
 # Misc
-culture = uncultured_swine
+culture = arcona
 religion = pagan
 
 # History

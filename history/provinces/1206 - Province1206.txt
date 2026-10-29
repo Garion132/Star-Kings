@@ -1,12 +1,11 @@
-# 1206 - Province1206
+# 1206 - Parcelus Minor
 
 # County Title
-title = c_province1206
+title = c_parcelus_minor
 
 # Settlements
 max_settlements = 4
-b_barony1206` = tribal
-b_barony1206a = temple
+b_parcelus_minor = tribal
 
 # Misc
 culture = uncultured_swine

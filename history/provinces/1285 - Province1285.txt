@@ -1,12 +1,11 @@
-# 1285 - Province1285
+# 1285 - Trammen
 
 # County Title
-title = c_province1285
+title = c_trammen
 
 # Settlements
 max_settlements = 4
-b_barony1285` = tribal
-b_barony1285a = temple
+b_trammen = tribal
 
 # Misc
 culture = uncultured_swine

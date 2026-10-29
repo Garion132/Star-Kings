@@ -1,12 +1,11 @@
-# 481 - Province0481
+# 481 - Ord Biniir
 
 # County Title
-title = c_province0481
+title = c_ord_biniir
 
 # Settlements
 max_settlements = 1
-b_barony0481` = tribal
-b_barony0481a = temple
+b_ord_biniir = tribal
 
 # Misc
 culture = uncultured_swine

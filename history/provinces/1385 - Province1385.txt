@@ -1,12 +1,11 @@
-# 1385 - Province1385
+# 1385 - Ulda Frav
 
 # County Title
-title = c_province1385
+title = c_ulda_frav
 
 # Settlements
 max_settlements = 4
-b_barony1385` = tribal
-b_barony1385a = temple
+b_ulda_frav = tribal
 
 # Misc
 culture = uncultured_swine

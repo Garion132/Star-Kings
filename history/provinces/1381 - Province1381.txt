@@ -1,12 +1,11 @@
-# 1381 - Province1381
+# 1381 - Erai
 
 # County Title
-title = c_province1381
+title = c_erai
 
 # Settlements
 max_settlements = 4
-b_barony1381` = tribal
-b_barony1381a = temple
+b_erai = tribal
 
 # Misc
 culture = uncultured_swine

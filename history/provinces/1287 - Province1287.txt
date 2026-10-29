@@ -1,15 +1,14 @@
-# 1287 - Province1287
+# 1287 - Cyrillia
 
 # County Title
-title = c_province1287
+title = c_cyrillia
 
 # Settlements
 max_settlements = 1
-b_barony1287` = tribal
-b_barony1287a = temple
+b_cyrillia = tribal
 
 # Misc
-culture = uncultured_swine
+culture = cyrillian
 religion = pagan
 
 # History

@@ -5,6 +5,9 @@
 	holder = 51380
 	liege = 0
 }
+978.1.1={
+	holder = 51381
+}
 984.1.1={
 	liege = e_gal_republic
 }

@@ -1,15 +1,15 @@
-# 1529 - Province1529
+# 1529 - Thape
 
 # County Title
-title = c_province1529
+title = c_thape
 
 # Settlements
 max_settlements = 4
-b_barony1529` = tribal
+b_thape = tribal
 b_barony1529a = temple
 
 # Misc
-culture = uncultured_swine
+culture = aquala
 religion = pagan
 
 # History

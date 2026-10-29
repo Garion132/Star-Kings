@@ -1,12 +1,11 @@
-# 1259 - Province1259
+# 1259 - Chanosant
 
 # County Title
-title = c_province1259
+title = c_chanosant
 
 # Settlements
 max_settlements = 3
-b_barony1259` = tribal
-b_barony1259a = temple
+b_chanosant = tribal
 
 # Misc
 culture = uncultured_swine

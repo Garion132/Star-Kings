@@ -1,12 +1,11 @@
-# 697 - Province0697
+# 697 - Generis
 
 # County Title
-title = c_province0697
+title = c_generis
 
 # Settlements
 max_settlements = 3
-b_barony0697` = tribal
-b_barony0697a = temple
+b_generis = tribal
 
 # Misc
 culture = uncultured_swine

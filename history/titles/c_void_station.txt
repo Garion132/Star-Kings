@@ -1,0 +1,6 @@
+1.1.1 = {
+	liege = d_bothan_sector
+}
+961.1.1={
+	holder = 60485
+}

@@ -1,12 +1,11 @@
-# 1486 - Province1486
+# 1486 - Pesmenben
 
 # County Title
-title = c_province1486
+title = c_pesmenben
 
 # Settlements
 max_settlements = 4
-b_barony1486` = tribal
-b_barony1486a = temple
+b_pesmenben = tribal
 
 # Misc
 culture = uncultured_swine

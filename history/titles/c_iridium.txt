@@ -1,0 +1,17 @@
+847.1.1 = {
+	holder = 106220
+	liege = d_iridium_pirates
+}
+901.1.1 = {
+	holder = 106221
+}
+911.1.1 = {
+	holder = 106222
+}
+953.1.1 = {
+	holder = 106225
+}
+978.1.1={
+	liege = e_gal_republic
+	holder = 0
+}

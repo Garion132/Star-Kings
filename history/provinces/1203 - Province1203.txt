@@ -1,12 +1,11 @@
-# 1203 - Province1203
+# 1203 - Terrijo
 
 # County Title
-title = c_province1203
+title = c_terrijo
 
 # Settlements
 max_settlements = 4
-b_barony1203` = tribal
-b_barony1203a = temple
+b_terrijo = tribal
 
 # Misc
 culture = uncultured_swine

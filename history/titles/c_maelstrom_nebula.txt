@@ -1,0 +1,7 @@
+967.1.1 = {
+	holder = 60460
+	liege = d_riders_of_the_maelstrom
+}
+1002.1.1 = {
+	holder = 60461
+}

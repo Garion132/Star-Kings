@@ -1,12 +1,11 @@
-# 651 - Province0651
+# 651 - Jante
 
 # County Title
-title = c_province0651
+title = c_jante
 
 # Settlements
 max_settlements = 3
-b_barony0651` = tribal
-b_barony0651a = temple
+b_jante = tribal
 
 # Misc
 culture = uncultured_swine

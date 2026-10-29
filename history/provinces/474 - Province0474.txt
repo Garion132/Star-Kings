@@ -1,12 +1,11 @@
-# 474 - Province0474
+# 474 - Kalki
 
 # County Title
-title = c_province0474
+title = c_kalki
 
 # Settlements
 max_settlements = 1
-b_barony0474` = tribal
-b_barony0474a = temple
+b_kalki = tribal
 
 # Misc
 culture = uncultured_swine

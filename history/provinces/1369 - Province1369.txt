@@ -1,15 +1,14 @@
-# 1369 - Province1369
+# 1369 - Dimok
 
 # County Title
-title = c_province1369
+title = c_dimok
 
 # Settlements
 max_settlements = 4
-b_barony1369` = tribal
-b_barony1369a = temple
+b_dimok = tribal
 
 # Misc
-culture = uncultured_swine
+culture = sepan
 religion = pagan
 
 # History

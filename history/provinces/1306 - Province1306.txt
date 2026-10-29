@@ -1,15 +1,14 @@
-# 1306 - Province1306
+# 1306 - Prazhi
 
 # County Title
-title = c_province1306
+title = c_prazhi
 
 # Settlements
 max_settlements = 4
-b_barony1306` = tribal
-b_barony1306a = temple
+b_prazhi = tribal
 
 # Misc
-culture = uncultured_swine
+culture = zexx
 religion = pagan
 
 # History

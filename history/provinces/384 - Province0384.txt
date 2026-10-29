@@ -1,12 +1,11 @@
-# 384 - Province0384
+# 384 - Garqi
 
 # County Title
-title = c_province0384
+title = c_garqi
 
 # Settlements
 max_settlements = 4
-b_barony0384` = tribal
-b_barony0384a = temple
+b_garqi = tribal
 
 # Misc
 culture = uncultured_swine

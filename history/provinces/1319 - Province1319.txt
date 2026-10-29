@@ -1,12 +1,11 @@
-# 1319 - Province1319
+# 1319 - Belasco
 
 # County Title
-title = c_province1319
+title = c_belasco
 
 # Settlements
 max_settlements = 1
-b_barony1319` = tribal
-b_barony1319a = temple
+b_belasco = tribal
 
 # Misc
 culture = uncultured_swine

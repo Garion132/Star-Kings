@@ -1,12 +1,11 @@
-# 1354 - Province1354
+# 1354 - Zirulast
 
 # County Title
-title = c_province1354
+title = c_zirulast
 
 # Settlements
 max_settlements = 1
-b_barony1354` = tribal
-b_barony1354a = temple
+b_zirulast = tribal
 
 # Misc
 culture = uncultured_swine

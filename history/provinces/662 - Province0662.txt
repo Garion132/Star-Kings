@@ -1,12 +1,11 @@
-# 662 - Province0662
+# 662 - Despayre
 
 # County Title
-title = c_province0662
+title = c_despayre
 
 # Settlements
 max_settlements = 3
-b_barony0662` = tribal
-b_barony0662a = temple
+b_despayre = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,12 +1,11 @@
-# 760 - Province0760
+# 760 - Beltrix
 
 # County Title
-title = c_province0760
+title = c_beltrix
 
 # Settlements
 max_settlements = 3
-b_barony0760` = tribal
-b_barony0760a = temple
+b_beltrix = tribal
 
 # Misc
 culture = uncultured_swine

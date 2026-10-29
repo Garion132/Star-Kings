@@ -1,15 +1,14 @@
-# 1617 - Province1617
+# 1617 - Tarsunt
 
 # County Title
-title = c_province1617
+title = c_tarsunt
 
 # Settlements
 max_settlements = 4
-b_barony1617` = tribal
-b_barony1617a = temple
+b_tarsunt = tribal
 
 # Misc
-culture = uncultured_swine
+culture = tarsunt
 religion = pagan
 
 # History

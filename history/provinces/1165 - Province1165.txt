@@ -1,12 +1,11 @@
-# 1165 - Province1165
+# 1165 - Sarko
 
 # County Title
-title = c_province1165
+title = c_sarko
 
 # Settlements
 max_settlements = 3
-b_barony1165` = tribal
-b_barony1165a = temple
+b_sarko = tribal
 
 # Misc
 culture = uncultured_swine

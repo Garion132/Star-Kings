@@ -1,12 +1,11 @@
-# 1501 - Province1501
+# 1501 - Drogheda
 
 # County Title
-title = c_province1501
+title = c_drogheda
 
 # Settlements
 max_settlements = 4
-b_barony1501` = tribal
-b_barony1501a = temple
+b_drogheda = tribal
 
 # Misc
 culture = uncultured_swine

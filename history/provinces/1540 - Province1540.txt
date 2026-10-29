@@ -1,12 +1,11 @@
-# 1540 - Province1540
+# 1540 - Masterra
 
 # County Title
-title = c_province1540
+title = c_masterra
 
 # Settlements
 max_settlements = 4
-b_barony1540` = tribal
-b_barony1540a = temple
+b_masterra = tribal
 
 # Misc
 culture = uncultured_swine

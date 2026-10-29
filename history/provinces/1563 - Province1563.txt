@@ -1,12 +1,11 @@
-# 1563 - Province1563
+# 1563 - Bresnia
 
 # County Title
-title = c_province1563
+title = c_bresnia
 
 # Settlements
 max_settlements = 4
-b_barony1563` = tribal
-b_barony1563a = temple
+b_bresnia = tribal
 
 # Misc
 culture = uncultured_swine

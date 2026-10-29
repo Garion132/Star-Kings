@@ -1,15 +1,14 @@
-# 1268 - Province1268
+# 1268 - Surron
 
 # County Title
-title = c_province1268
+title = c_surron
 
 # Settlements
 max_settlements = 4
-b_barony1268` = tribal
-b_barony1268a = temple
+b_surron = tribal
 
 # Misc
-culture = uncultured_swine
+culture = surronian
 religion = pagan
 
 # History

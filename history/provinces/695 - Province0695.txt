@@ -1,12 +1,11 @@
-# 695 - Province0695
+# 695 - Nam'ta
 
 # County Title
-title = c_province0695
+title = c_namta
 
 # Settlements
 max_settlements = 2
-b_barony0695` = tribal
-b_barony0695a = temple
+b_namta = tribal
 
 # Misc
 culture = uncultured_swine

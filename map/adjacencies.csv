@@ -1955,3 +1955,68 @@ From;To;Type;Through;-1;-1;-1;-1;Comment
 1660;0647;sea;;-1;-1;-1;-1;Nam Chorios to Caarimon
 1295;1290;sea;;-1;-1;-1;-1;Tarhassan to Mimban
 1295;1285;sea;;-1;-1;-1;-1;Tarhassan to Trammen
+1486;1501;sea;;-1;-1;-1;-1;Pesmenben to Drogheda
+1486;1469;sea;;-1;-1;-1;-1;Pesmenben to Ruusan
+1501;1469;sea;;-1;-1;-1;-1;Drogheda to Ruusan
+1469;0129;sea;;-1;-1;-1;-1;Ruusan to Essowyn
+1469;1415;sea;;-1;-1;-1;-1;Ruusan to Dica
+1381;1415;sea;;-1;-1;-1;-1;Erai to Dica
+1381;1421;sea;;-1;-1;-1;-1;Erai to Artesia
+1381;1385;sea;;-1;-1;-1;-1;Erai to Ulda Frav
+1494;1421;sea;;-1;-1;-1;-1;Farquar to Artesia
+1354;1415;sea;;-1;-1;-1;-1;Zirulast to Dica
+1188;1251;sea;;-1;-1;-1;-1;Bovo Yagen to Altier
+1268;1251;sea;;-1;-1;-1;-1;Surron to Altier
+1165;1206;sea;;-1;-1;-1;-1;Sarko to Parcelus Minor
+1306;1206;sea;;-1;-1;-1;-1;Prazhi to Parcelus Minor
+1306;1292;sea;;-1;-1;-1;-1;Prazhi to Fabrin
+1306;1287;sea;;-1;-1;-1;-1;Prazhi to Cyrillia
+1165;1203;sea;;-1;-1;-1;-1;Sarko to Terrijo
+1287;1203;sea;;-1;-1;-1;-1;Cyrillia to Terrijo
+1287;1320;sea;;-1;-1;-1;-1;Cyrillia to Mek va Uil
+1268;1287;sea;;-1;-1;-1;-1;Surron to Cyrillia
+1268;1320;sea;;-1;-1;-1;-1;Surron to Mek va Uil
+1364;1320;sea;;-1;-1;-1;-1;Yutan to Mek va Uil
+1364;1369;sea;;-1;-1;-1;-1;Yutan to Sepan
+1371;1369;sea;;-1;-1;-1;-1;Wann Tsir to Sepan
+1364;1400;sea;;-1;-1;-1;-1;Yutan to Scardia
+1174;1206;sea;;-1;-1;-1;-1;Gyndine to Parcelus Minor
+1578;0651;sea;;-1;-1;-1;-1;Rettna to Jante
+0660;0651;sea;;-1;-1;-1;-1;Sinta to Jante
+0660;1521;sea;;-1;-1;-1;-1;Sinta to Nanth'ri
+1578;0652;sea;;-1;-1;-1;-1;Rettna to Freda
+1501;0652;sea;;-1;-1;-1;-1;Drogheda to Freda
+1536;0652;sea;;-1;-1;-1;-1;Uogo'cor to Freda
+0413;0371;sea;;-1;-1;-1;-1;Ord Canfre to Wistril
+0614;0622;sea;;-1;-1;-1;-1;Vuchelle to Iridium
+0695;0713;sea;;-1;-1;-1;-1;Nam'ta to Hethar
+0554;0573;sea;;-1;-1;-1;-1;Spefik to Gibbela
+0613;0573;sea;;-1;-1;-1;-1;Mantooine to Gibbela
+0554;0493;sea;;-1;-1;-1;-1;Spefik to Moltok
+0405;0451;sea;;-1;-1;-1;-1;Haverling to Anemcoro
+0493;0451;sea;;-1;-1;-1;-1;Moltok to Anemcoro
+1299;1324;sea;;-1;-1;-1;-1;Virujansi to Celegia
+1138;1195;sea;;-1;-1;-1;-1;Pamorjal to Vendaxa
+1138;1068;sea;;-1;-1;-1;-1;Pamorjal to Shibric
+1603;1620;sea;;-1;-1;-1;-1;Dractu to Lannik
+0669;1620;sea;;-1;-1;-1;-1;Imram to Lannik
+1587;1576;sea;;-1;-1;-1;-1;Dressel to Nooli
+1587;1611;sea;;-1;-1;-1;-1;Dressel to Torolis
+1617;1611;sea;;-1;-1;-1;-1;Tarsunt to Torolis
+1617;1641;sea;;-1;-1;-1;-1;Tarsunt to Moonus Mandel
+1563;1579;sea;;-1;-1;-1;-1;Bresnia to Spirador
+1592;1598;sea;;-1;-1;-1;-1;Leritor to Womrik
+1572;1598;sea;;-1;-1;-1;-1;Blenjeel to Womrik
+1572;1529;sea;;-1;-1;-1;-1;Blenjeel to Thape
+1651;1675;sea;;-1;-1;-1;-1;Kothlis to Krant
+1803;1792;sea;;-1;-1;-1;-1;Ukio to Varristad
+1780;1741;sea;;-1;-1;-1;-1;Argovia to Manda
+1760;1806;sea;;-1;-1;-1;-1;Roon to Molavar
+1676;1662;sea;;-1;-1;-1;-1;Lahsbane to Somov Rit
+1676;1683;sea;;-1;-1;-1;-1;Lahsbane to Grakouine
+1618;1604;sea;;-1;-1;-1;-1;Pii to Talay
+1593;1604;sea;;-1;-1;-1;-1;Algarian to Talay
+1593;1572;sea;;-1;-1;-1;-1;Algarian to Blenjeel
+1898;1861;sea;;-1;-1;-1;-1;Near Pando to Blenjeel
+1958;1984;sea;;-1;-1;-1;-1;Gamorr to Tammuz-an
+2024;1984;sea;;-1;-1;-1;-1;Shola to Tammuz-an

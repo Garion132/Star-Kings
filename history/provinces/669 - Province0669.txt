@@ -1,12 +1,11 @@
-# 669 - Province0669
+# 669 - Imram
 
 # County Title
-title = c_province0669
+title = c_imram
 
 # Settlements
 max_settlements = 1
-b_barony0669` = tribal
-b_barony0669a = temple
+b_imram = tribal
 
 # Misc
 culture = uncultured_swine

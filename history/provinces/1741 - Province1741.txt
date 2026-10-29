@@ -1,12 +1,11 @@
-# 1741 - Province1741
+# 1741 - Manda
 
 # County Title
-title = c_province1741
+title = c_manda
 
 # Settlements
 max_settlements = 5
-b_barony1741` = tribal
-b_barony1741a = temple
+b_manda = tribal
 
 # Misc
 culture = uncultured_swine

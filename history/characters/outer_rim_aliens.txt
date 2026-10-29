@@ -1139,4 +1139,255 @@
 		death=yes
 	}
 }
+60450 = {
+	name= "Sly" 
+	dynasty = 175 # Moore
+	religion = pagan
+	culture = umbaran
+	female = yes
+	949.1.1={
+		birth=yes
+	}
+	983.1.1={
+		death={death_reason = death_childbirth} 
+	}
+}
+60460 = {
+	name= "Jak" #big Jak
+	dynasty = 178 # Targrim
+	religion = pagan
+	culture = uncultured_swine #not stated, given four arms perhaps Besalisk?
+	952.1.1={
+		birth=yes
+	}
+	1002.1.1={
+		death=yes
+	}
+}
+60461 = {
+	name= "Gunda" 
+	dynasty = 179 # Mabin
+	religion = pagan
+	culture = aquala
+	979.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+60470 = {
+	name= "R'cardo" #
+	dynasty = 182 # Sooflie
+	religion = pagan
+	culture = lannik 
+	735.1.1={
+		birth=yes
+	}
+	803.1.1={
+		death=yes
+	}
+}
+60471 = {
+	name= "R'cardo" #
+	dynasty = 182 # Sooflie
+	religion = pagan
+	culture = lannik 
+	father = 60470
+	753.1.1={
+		birth=yes
+	}
+	816.1.1={
+		death=yes
+	}
+}
+60472 = {
+	name= "R'cardo" #
+	dynasty = 182 # Sooflie
+	religion = pagan
+	culture = lannik 
+	father = 60471
+	789.1.1={
+		birth=yes
+	}
+	851.1.1={
+		death=yes
+	}
+}
+60473 = {
+	name= "R'cardo" #
+	dynasty = 182 # Sooflie
+	religion = pagan
+	culture = lannik 
+	father = 60472
+	818.1.1={
+		birth=yes
+	}
+	883.1.1={
+		death=yes
+	}
+}
+60474 = {
+	name= "R'cardo" #
+	dynasty = 182 # Sooflie
+	religion = pagan
+	culture = lannik 
+	father = 60473
+	841.1.1={
+		birth=yes
+	}
+	911.1.1={
+		death=yes
+	}
+}
+60475 = {
+	name= "R'cardo" #
+	dynasty = 182 # Sooflie
+	religion = pagan
+	culture = lannik 
+	father = 60474
+	862.1.1={
+		birth=yes
+	}
+	920.1.1={
+		death=yes
+	}
+}
+60476 = {
+	name= "R'cardo" #
+	dynasty = 182 # Sooflie
+	religion = pagan
+	culture = lannik 
+	father = 60475
+	898.1.1={
+		birth=yes
+	}
+	953.1.1={
+		death=yes
+	}
+}
+60477 = {
+	name= "R'cardo" #
+	dynasty = 182 # Sooflie
+	religion = pagan
+	culture = lannik 
+	father = 60476
+	917.1.1={
+		birth=yes
+	}
+	967.1.1={#died before 32BBY
+		death=yes
+	}
+}
+60478 = {
+	name= "R'cardo" #IX, the cannon one
+	dynasty = 182 # Sooflie
+	religion = pagan
+	culture = lannik 
+	father = 60477
+	add_trait = proud
+	add_trait = lustful
+	946.1.1={
+		birth=yes
+	}
+	1002.1.1={
+		death=yes
+	}
+}
+60479 = {
+	name= "Myk'chur Finux"
+	dynasty = 183 # Zug
+	religion = pagan
+	culture = lannik 
+	912.1.1={
+		birth=yes
+	}
+	968.12.1={
+		death=yes
+	}
+}
+60480 = {
+	name= "Desark"
+	dynasty = 185 # Fey'lya
+	religion = pagan
+	culture = bothan 
+	912.1.1={
+		birth=yes
+	}
+	984.1.1={
+		death=yes
+	}
+}
+60481 = {
+	name= "Borsk"
+	dynasty = 185 # Fey'lya
+	religion = pagan
+	culture = bothan 
+	969.1.1={
+		birth=yes
+	}
+	1027.1.1={
+		death=yes
+	}
+}
+60482 = {
+	name= "Savielk"
+	dynasty = 186 # Trey'dra
+	religion = pagan
+	culture = bothan 
+	930.1.1={
+		birth=yes
+	}
+	996.1.1={
+		death=yes
+	}
+}
+60484 = {
+	name= "Ceok"
+	dynasty = 187 # Orou'cya
+	religion = pagan
+	culture = bothan 
+	987.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+60485 = {
+	name= "Jib"
+	dynasty = 190 # Kopatha
+	religion = pagan
+	culture = bothan 
+	941.1.1={
+		birth=yes
+	}
+	1000.1.1={
+		death=yes
+	}
+}
+60490 = {
+	name= "Colandrus"
+	religion = pagan
+	culture = tarsunt 
+	add_trait = "greedy"
+	934.1.1={
+		birth=yes
+	}
+	992.1.1={
+		death=yes
+	}
+}
+60491 = {
+	name= "Lanever"
+	dynasty = 189 #Villecham
+	religion = pagan
+	culture = tarsunt 
+	961.1.1={
+		birth=yes
+	}
+	1034.1.1={
+		death=yes
+	}
+}
 

@@ -1,0 +1,16 @@
+881.1.1 = {
+	holder = 52020
+	liege = k_cassandran_worlds
+}
+941.1.1 = {
+	holder = 52021
+}
+942.1.1 = {
+	holder = 52022
+}
+973.1.1 = {
+	holder = 52023
+}
+997.1.1={
+	liege = e_gal_republic
+}

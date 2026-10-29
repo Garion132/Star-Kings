@@ -1,12 +1,11 @@
-# 622 - Province0622
+# 622 - Iridium
 
 # County Title
-title = c_province0622
+title = c_iridium
 
 # Settlements
 max_settlements = 1
-b_barony0622` = tribal
-b_barony0622a = temple
+b_iridium = tribal
 
 # Misc
 culture = uncultured_swine

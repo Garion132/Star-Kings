@@ -1,12 +1,11 @@
-# 1723 - Province1723
+# 1723 - Boranda
 
 # County Title
-title = c_province1723
+title = c_boranda
 
 # Settlements
 max_settlements = 5
-b_barony1723` = tribal
-b_barony1723a = temple
+b_boranda = tribal
 
 # Misc
 culture = uncultured_swine

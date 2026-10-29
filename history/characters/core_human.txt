@@ -10,6 +10,18 @@
 		death=yes
 	}
 }
+1001 = {
+	name= "Eixes" # 
+	dynasty = 1
+	religion = pagan
+	culture = core_worlder
+	900.1.1={
+		birth=yes
+	}
+	975.1.1={
+		death=yes
+	}
+}
 1010 = {
 	name= "Gora" # 
 	dynasty = 51
@@ -142,6 +154,44 @@
 		birth=yes
 	}
 	1024.1.1={
+		death=yes
+	}
+}
+1030 = {
+	name= "Skor" # 
+	dynasty = 168 #Kalpana
+	religion = pagan
+	culture = core_worlder
+	896.1.1={
+		birth=yes
+	}
+	971.1.1={
+		death=yes
+	}
+}
+1031 = {
+	name= "Thoris" # 
+	dynasty = 170 #Darus
+	religion = pagan
+	culture = core_worlder
+	add_trait = lustful
+	900.1.1={
+		birth=yes
+	}
+	951.1.1={
+		death=yes
+	}
+}
+1032 = {
+	name= "Vaila" # 
+	dynasty = 171 #Pecivas
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	881.1.1={
+		birth=yes
+	}
+	1046.1.1={
 		death=yes
 	}
 }
@@ -790,6 +840,19 @@
 		birth=yes
 	}
 	1030.1.1={
+		death=yes
+	}
+}
+2320 = {
+	name = "Tendra"
+	dynasty = 165 #Risant
+	religion = pagan
+	culture = core_worlder #corellian-Sacorria
+	female = yes
+	986.1.1={#
+		birth=yes
+	}
+	1070.1.1={
 		death=yes
 	}
 }

@@ -1,12 +1,11 @@
-# 1576 - Province1576
+# 1576 - Nooli
 
 # County Title
-title = c_province1576
+title = c_nooli
 
 # Settlements
 max_settlements = 4
-b_barony1576` = tribal
-b_barony1576a = temple
+b_nooli = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,12 +1,11 @@
-# 1469 - Province1469
+# 1469 - Ruusan
 
 # County Title
-title = c_province1469
+title = c_ruusan
 
 # Settlements
 max_settlements = 3
-b_barony1469` = tribal
-b_barony1469a = temple
+b_ruusan = tribal
 
 # Misc
 culture = uncultured_swine

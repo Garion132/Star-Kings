@@ -1,12 +1,11 @@
-# 1320 - Province1320
+# 1320 - Mek va Uil
 
 # County Title
-title = c_province1320
+title = c_mek_va_uil
 
 # Settlements
 max_settlements = 4
-b_barony1320` = tribal
-b_barony1320a = temple
+b_mek_va_uil = tribal
 
 # Misc
 culture = uncultured_swine

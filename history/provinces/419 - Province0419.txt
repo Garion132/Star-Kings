@@ -1,12 +1,11 @@
-# 419 - Province0419
+# 419 - Forsen
 
 # County Title
-title = c_province0419
+title = c_forsen
 
 # Settlements
 max_settlements = 4
-b_barony0419` = tribal
-b_barony0419a = temple
+b_forsen = tribal
 
 # Misc
 culture = uncultured_swine
