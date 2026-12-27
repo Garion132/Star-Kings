@@ -1,15 +1,14 @@
-# 2015 - Province2015
+# 2015 - Dac
 
 # County Title
-title = c_province2015
+title = c_dac
 
 # Settlements
 max_settlements = 6
-b_barony2015` = tribal
-b_barony2015a = temple
+b_dac = tribal
 
 # Misc
-culture = uncultured_swine
+culture = quarren
 religion = pagan
 
 # History

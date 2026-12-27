@@ -1,15 +1,14 @@
-# 18 - Province0018
+# 18 - Stivic
 
 # County Title
-title = c_province0018
+title = c_stivic
 
 # Settlements
 max_settlements = 5
-b_barony0018` = tribal
-b_barony0018a = temple
+b_stivic = tribal
 
 # Misc
-culture = uncultured_swine
+culture = garwian
 religion = pagan
 
 # History

@@ -1,12 +1,11 @@
-# 712 - Province0712
+# 712 - Swellen
 
 # County Title
-title = c_province0712
+title = c_swellen
 
 # Settlements
 max_settlements = 3
-b_barony0712` = tribal
-b_barony0712a = temple
+b_swellen = tribal
 
 # Misc
 culture = uncultured_swine

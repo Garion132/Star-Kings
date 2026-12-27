@@ -29,5 +29,5 @@
 	liege = e_gal_republic
 }
 1005.1.1 = {
-	#liege = e_new_republic
+	liege = e_new_republic
 }

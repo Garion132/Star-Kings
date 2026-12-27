@@ -1,15 +1,14 @@
-# 1801 - Province1801
+# 1801 - Hypori
 
 # County Title
-title = c_province1801
+title = c_hypori
 
 # Settlements
 max_settlements = 3
-b_barony1801` = tribal
-b_barony1801a = temple
+b_hypori = tribal
 
 # Misc
-culture = uncultured_swine
+culture = geonosian
 religion = pagan
 
 # History

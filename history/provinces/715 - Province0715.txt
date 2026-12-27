@@ -1,12 +1,11 @@
-# 715 - Province0715
+# 715 - Vectinia
 
 # County Title
-title = c_province0715
+title = c_vectinia
 
 # Settlements
 max_settlements = 3
-b_barony0715` = tribal
-b_barony0715a = temple
+b_vectinia = tribal
 
 # Misc
 culture = uncultured_swine

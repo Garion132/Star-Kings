@@ -1,15 +1,14 @@
-# 793 - Province0793
+# 793 - Woteba
 
 # County Title
-title = c_province0793
+title = c_woteba
 
 # Settlements
 max_settlements = 3
-b_barony0793` = tribal
-b_barony0793a = temple
+b_woteba = tribal
 
 # Misc
-culture = uncultured_swine
+culture = killik
 religion = pagan
 
 # History

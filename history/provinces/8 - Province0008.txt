@@ -1,15 +1,14 @@
-# 8 - Province0008
+# 8 - Urch
 
 # County Title
-title = c_province0008
+title = c_urch
 
 # Settlements
 max_settlements = 4
-b_barony0008` = tribal
-b_barony0008a = temple
+b_urch = tribal
 
 # Misc
-culture = uncultured_swine
+culture = urchiv_ki
 religion = pagan
 
 # History

@@ -1,12 +1,11 @@
-# 1037 - Province1037
+# 1037 - Sevarcos
 
 # County Title
-title = c_province1037
+title = c_sevarcos
 
 # Settlements
 max_settlements = 2
-b_barony1037` = tribal
-b_barony1037a = temple
+b_sevarcos = tribal
 
 # Misc
 culture = uncultured_swine

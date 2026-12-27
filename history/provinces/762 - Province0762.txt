@@ -1,12 +1,11 @@
-# 762 - Province0762
+# 762 - Jestan
 
 # County Title
-title = c_province0762
+title = c_jestan
 
 # Settlements
 max_settlements = 3
-b_barony0762` = tribal
-b_barony0762a = temple
+b_jestan = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,15 +1,14 @@
-# 767 - Province0767
+# 767 - Thosa
 
 # County Title
-title = c_province0767
+title = c_thosa
 
 # Settlements
 max_settlements = 3
-b_barony0767` = tribal
-b_barony0767a = temple
+b_thosa = tribal
 
 # Misc
-culture = uncultured_swine
+culture = draethos
 religion = pagan
 
 # History

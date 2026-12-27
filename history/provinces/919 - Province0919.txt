@@ -1,12 +1,11 @@
-# 919 - Province0919
+# 919 - Poln_major
 
 # County Title
-title = c_province0919
+title = c_poln_major
 
 # Settlements
 max_settlements = 1
-b_barony0919` = tribal
-b_barony0919a = temple
+b_poln_major = tribal
 
 # Misc
 culture = uncultured_swine

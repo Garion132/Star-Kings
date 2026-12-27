@@ -1,15 +1,14 @@
-# 69 - Province0069
+# 69 - Lehon
 
 # County Title
-title = c_province0069
+title = c_lehon
 
 # Settlements
 max_settlements = 4
-b_barony0069` = tribal
-b_barony0069a = temple
+b_lehon = tribal
 
 # Misc
-culture = uncultured_swine
+culture = rakata
 religion = pagan
 
 # History

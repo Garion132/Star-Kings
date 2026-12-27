@@ -1,12 +1,11 @@
-# 1397 - Province1397
+# 1397 - Lelmra
 
 # County Title
-title = c_province1397
+title = c_lelmra
 
 # Settlements
 max_settlements = 4
-b_barony1397` = tribal
-b_barony1397a = temple
+b_lelmra = tribal
 
 # Misc
 culture = uncultured_swine

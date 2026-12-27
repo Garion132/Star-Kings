@@ -1,15 +1,14 @@
-# 1928 - Province1928
+# 1928 - Florn
 
 # County Title
-title = c_province1928
+title = c_florn
 
 # Settlements
 max_settlements = 5
-b_barony1928` = tribal
-b_barony1928a = temple
+b_florn = tribal
 
 # Misc
-culture = uncultured_swine
+culture = lamproid
 religion = pagan
 
 # History

@@ -1,15 +1,14 @@
-# 876 - Province0876
+# 876 - Kilji
 
 # County Title
-title = c_province0876
+title = c_kilji
 
 # Settlements
 max_settlements = 3
-b_barony0876` = tribal
-b_barony0876a = temple
+b_kilji = tribal
 
 # Misc
-culture = uncultured_swine
+culture = kilji
 religion = pagan
 
 # History

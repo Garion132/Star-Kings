@@ -1,0 +1,509 @@
+#40000s
+40000 = {
+	name= "Anakin" # 
+	dynasty = 300 #Skywalker
+	religion = pagan
+	culture = core_worlder
+	mother = 40006
+	941.11.1={
+		birth=yes
+	}
+	1004.6.1={
+		death=yes
+	}
+}
+40001 = {
+	name= "Padmé Amidala" # 
+	dynasty = 27 #Naberrie
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	mother = 40013
+	father = 40011
+	954.1.1={
+		birth=yes
+	}
+	981.8.14={
+		death=yes
+	}
+}
+40002 = {
+	name= "Luke" # 
+	dynasty = 300 #Skywalker
+	religion = pagan
+	culture = core_worlder
+	add_trait = twin
+	father = 40000
+	mother = 40001
+	981.8.14={
+		birth=yes
+	}
+	1040.1.1={
+		death=yes
+	}
+}
+40003 = {
+	name= "Leia" # 
+	dynasty = 300 #Skywalker... how do i set this up?
+	religion = pagan
+	culture = core_worlder
+	add_trait = twin
+	female = yes
+	father = 40000
+	mother = 40001
+	981.8.14={
+		birth=yes
+	}
+	1040.1.1={
+		death=yes
+	}
+}
+40004 = {
+	name= "Mary" # 
+	dynasty = 301 #Jade
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	987.1.14={
+		birth=yes
+	}
+	1025.1.1={
+		add_spouse = 40002
+	}
+	1040.1.1={
+		death=yes
+	}
+}
+40005 = {
+	name= "Ben" # 
+	dynasty = 300 #Skywalker
+	religion = pagan
+	culture = core_worlder
+	father = 40002
+	mother = 40004
+	1026.6.1={
+		birth=yes
+	}
+	1040.1.1={
+		death=yes
+	}
+}
+40006 = {
+	name= "Shmi" # 
+	dynasty = 300 #Skywalker
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	928.1.1={
+		birth=yes
+	}
+	978.7.1={
+		death=yes
+	}
+}
+#Naboo Naberrie's
+40010 = {
+	name= "Winama" # 
+	dynasty = 27 #Naberrie
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	914.1.1={
+		birth=yes
+	}
+	967.1.1={
+		death=yes
+	}
+}
+40011 = {
+	name= "Ruwee" # 
+	dynasty = 27 #Naberrie
+	religion = pagan
+	culture = core_worlder
+	mother = 40010
+	933.1.1={
+		birth=yes
+	}
+	1010.1.1={
+		death=yes
+	}
+}
+40012 = {
+	name= "Ryoo" # 
+	dynasty = 233 #Thule
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	915.1.1={
+		birth=yes
+	}
+	981.1.1={
+		death=yes
+	}
+}
+40013 = {
+	name= "Jobal" # 
+	dynasty = 233 #Thule
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	934.1.1={
+		birth=yes
+	}
+	949.1.1={
+		add_spouse = 40011
+	}
+	1010.1.1={
+		death=yes
+	}
+}
+40014 = {
+	name= "Sola" # 
+	dynasty = 27 #Naberrie
+	religion = pagan
+	culture = core_worlder
+	mother = 40013
+	father = 40011
+	950.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+40015 = {
+	name= "Darred" # 
+	dynasty = 234 #Janren
+	religion = pagan
+	culture = core_worlder
+	948.1.1={
+		birth=yes
+	}
+	971.1.1={
+		add_matrilineal_spouse = 40014
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+40016 = {
+	name= "Ryoo" # 
+	dynasty = 27 #Naberrie
+	religion = pagan
+	culture = core_worlder
+	mother = 40014
+	father = 40015
+	972.1.1={
+		birth=yes
+	}
+	1040.1.1={
+		death=yes
+	}
+}
+40017 = {
+	name= "Pooja" # 
+	dynasty = 27 #Naberrie
+	religion = pagan
+	culture = core_worlder
+	mother = 40014
+	father = 40015
+	974.1.1={
+		birth=yes
+	}
+	1040.1.1={
+		death=yes
+	}
+}
+#corellian Solos
+40020 = {
+	name= "Berethron" # Last king of Corellia
+	dynasty = 302 #Solo
+	religion = pagan
+	culture = core_worlder
+	631.1.1={
+		birth=yes
+	}
+	693.1.1={
+		death=yes
+	}
+}
+#6 unknown solos
+40021 = {
+	name= "" # 
+	dynasty = 302 #Solo
+	religion = pagan
+	culture = core_worlder
+	father = 40020
+	670.1.1={
+		birth=yes
+	}
+	734.1.1={
+		death=yes
+	}
+}
+40022 = {
+	name= "" # 
+	dynasty = 302 #Solo
+	religion = pagan
+	culture = core_worlder
+	father = 40021
+	701.1.1={
+		birth=yes
+	}
+	779.1.1={
+		death=yes
+	}
+}
+40023 = {
+	name= "" # 
+	dynasty = 302 #Solo
+	religion = pagan
+	culture = core_worlder
+	father = 40022
+	743.1.1={
+		birth=yes
+	}
+	820.1.1={
+		death=yes
+	}
+}
+40024 = {
+	name= "" # 
+	dynasty = 302 #Solo
+	religion = pagan
+	culture = core_worlder
+	father = 40023
+	793.1.1={
+		birth=yes
+	}
+	871.1.1={
+		death=yes
+	}
+}
+40025 = {
+	name= "" # 
+	dynasty = 302 #Solo
+	religion = pagan
+	culture = core_worlder
+	father = 40024
+	821.1.1={
+		birth=yes
+	}
+	901.1.1={
+		death=yes
+	}
+}
+40026 = {
+	name= "" # 
+	dynasty = 302 #Solo
+	religion = pagan
+	culture = core_worlder
+	father = 40025
+	856.1.1={
+		birth=yes
+	}
+	907.1.1={
+		death=yes
+	}
+}
+40027 = {
+	name= "Korol" # 
+	dynasty = 302 #Solo
+	religion = pagan
+	culture = core_worlder
+	father = 40026
+	880.1.1={
+		birth=yes
+	}
+	910.1.1={
+		add_claim = d_corellian_sector
+		add_claim = c_corellia
+	}
+	912.1.1={
+		death=yes
+	}
+}
+40028 = {
+	name= "Denn" # Dalla the Black
+	dynasty = 302 #Solo
+	religion = pagan
+	culture = core_worlder
+	father = 40027
+	911.1.1={
+		birth=yes
+	}
+	931.1.1={
+		give_nickname = nick_the_black
+	}
+	1007.1.1={
+		death=yes
+	}
+}
+40029 = {
+	name= "Tira" 
+	dynasty = 302 #Gama
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	926.1.1={
+		birth=yes
+	}
+	946.1.1={
+		add_spouse = 40028
+	}
+	990.1.1={
+		death=yes
+	}
+}
+40030 = {
+	name= "Tiion"
+	dynasty = 302 #Solo
+	religion = pagan
+	culture = core_worlder
+	father = 40028
+	mother = 40029
+	female = yes
+	add_trait = twin
+	948.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+40031 = {
+	name= "Randil"
+	dynasty = 303 #Sal
+	religion = pagan
+	culture = core_worlder
+	945.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+40032 = {
+	name= "Thrackan"
+	dynasty = 304 #Sal-Solo
+	religion = pagan
+	culture = core_worlder
+	father = 40031
+	mother = 40030
+	965.1.1={
+		birth=yes
+	}
+	1040.1.1={
+		death=yes
+	}
+}
+40033 = {
+	name= ""
+	dynasty = 302 #Solo
+	religion = pagan
+	culture = core_worlder
+	father = 40028
+	female = yes
+	950.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+40034 = {
+	name= "Threkin"
+	dynasty = 305 #Horm
+	religion = pagan
+	culture = core_worlder
+	mother = 40033
+	979.1.1={
+		birth=yes
+	}
+	1008.1.1={
+		death=yes
+	}
+}
+40035 = {
+	name= "Jonash"
+	dynasty = 302 #Solo
+	religion = pagan
+	culture = core_worlder
+	father = 40028
+	mother = 40029
+	add_trait = twin
+	948.1.1={
+		birth=yes
+	}
+	973.1.1={
+		death=yes
+	}
+}
+40036 = {
+	name= "Jaina"
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	950.1.1={
+		birth=yes
+	}
+	973.1.1={
+		death=yes
+	}
+}
+40037 = {
+	name= "Han" #Its Han Solo, Its Han solo-solo
+	dynasty = 302 #Solo
+	religion = pagan
+	culture = core_worlder
+	father = 40035
+	mother = 40036
+	971.1.1={
+		birth=yes
+	}
+	1008.1.1={
+		add_spouse = 40003
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+40038 = {
+	name= "Anakin"
+	religion = pagan
+	culture = core_worlder
+	dynasty = 302 #Solo
+	1010.6.1={
+		birth=yes
+	}
+	1027.1.1={
+		death=yes
+	}
+}
+40039 = {
+	name= "Jaina"
+	religion = pagan
+	culture = core_worlder
+	dynasty = 302 #Solo
+	add_trait = twin
+	female = yes
+	1009.1.1={
+		birth=yes
+	}
+	1060.1.1={
+		death=yes
+	}
+}
+40040 = {
+	name= "Jacen"
+	religion = pagan
+	culture = core_worlder
+	dynasty = 302 #Solo
+	add_trait = twin
+	1009.1.1={
+		birth=yes
+	}
+	1041.1.1={
+		death=yes
+	}
+}

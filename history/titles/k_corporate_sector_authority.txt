@@ -1,0 +1,12 @@
+1.1.1 = {#its the corperate sector
+	set_tribute_suzerain = {
+		who = e_gal_republic
+		type = permanent 
+	}
+}
+968.1.1={
+	holder = 52070
+}
+1004.1.1={
+	clear_tribute_suzerain = e_gal_republic
+}

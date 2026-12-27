@@ -1,12 +1,11 @@
-# 1149 - Province1149
+# 1149 - Taroon
 
 # County Title
-title = c_province1149
+title = c_taroon
 
 # Settlements
 max_settlements = 4
-b_barony1149` = tribal
-b_barony1149a = temple
+b_taroon = tribal
 
 # Misc
 culture = uncultured_swine

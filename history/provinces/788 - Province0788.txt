@@ -1,12 +1,11 @@
-# 788 - Province0788
+# 788 - Lusdu
 
 # County Title
-title = c_province0788
+title = c_lusdu
 
 # Settlements
 max_settlements = 1
-b_barony0788` = tribal
-b_barony0788a = temple
+b_lusdu = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,15 +1,14 @@
-# 16 - Province0016
+# 16 - Solitair
 
 # County Title
-title = c_province0016
+title = c_solitair
 
 # Settlements
 max_settlements = 4
-b_barony0016` = tribal
-b_barony0016a = temple
+b_solitair = tribal
 
 # Misc
-culture = uncultured_swine
+culture = garwian
 religion = pagan
 
 # History

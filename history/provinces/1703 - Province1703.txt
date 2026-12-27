@@ -1,15 +1,14 @@
-# 1703 - Province1703
+# 1703 - Cadomai
 
 # County Title
-title = c_province1703
+title = c_cadomai
 
 # Settlements
 max_settlements = 5
-b_barony1703` = tribal
-b_barony1703a = temple
+b_cadomai = tribal
 
 # Misc
-culture = uncultured_swine
+culture = snivvian
 religion = pagan
 
 # History

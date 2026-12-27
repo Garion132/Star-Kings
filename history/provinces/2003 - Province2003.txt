@@ -1,15 +1,14 @@
-# 2003 - Province2003
+# 2003 - Munto Codru
 
 # County Title
-title = c_province2003
+title = c_munto_codru
 
 # Settlements
 max_settlements = 6
-b_barony2003` = tribal
-b_barony2003a = temple
+b_munto_codru = tribal
 
 # Misc
-culture = uncultured_swine
+culture = codru_ji
 religion = pagan
 
 # History

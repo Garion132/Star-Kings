@@ -1,12 +1,11 @@
-# 2005 - Province2005
+# 2005 - Reginard
 
 # County Title
-title = c_province2005
+title = c_reginard
 
 # Settlements
 max_settlements = 1
-b_barony2005` = tribal
-b_barony2005a = temple
+b_reginard = tribal
 
 # Misc
 culture = uncultured_swine

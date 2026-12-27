@@ -1,12 +1,11 @@
-# 882 - Province0882
+# 882 - Triewahl
 
 # County Title
-title = c_province0882
+title = c_triewahl
 
 # Settlements
 max_settlements = 1
-b_barony0882` = tribal
-b_barony0882a = temple
+b_triewahl = tribal
 
 # Misc
 culture = uncultured_swine

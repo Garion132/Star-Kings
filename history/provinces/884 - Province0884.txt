@@ -1,15 +1,14 @@
-# 884 - Province0884
+# 884 - Secava
 
 # County Title
-title = c_province0884
+title = c_secava
 
 # Settlements
 max_settlements = 1
-b_barony0884` = tribal
-b_barony0884a = temple
+b_kolrak = tribal
 
 # Misc
-culture = uncultured_swine
+culture = anarrian
 religion = pagan
 
 # History

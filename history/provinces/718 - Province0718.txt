@@ -1,15 +1,14 @@
-# 718 - Province0718
+# 718 - Sljee
 
 # County Title
-title = c_province0718
+title = c_sljee
 
 # Settlements
 max_settlements = 3
-b_barony0718` = tribal
-b_barony0718a = temple
+b_sljee = tribal
 
 # Misc
-culture = uncultured_swine
+culture = sljee
 religion = pagan
 
 # History

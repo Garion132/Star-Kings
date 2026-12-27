@@ -1,15 +1,14 @@
-# 1102 - Province1102
+# 1102 - Kirdo
 
 # County Title
-title = c_province1102
+title = c_kirdo
 
 # Settlements
 max_settlements = 4
-b_barony1102` = tribal
-b_barony1102a = temple
+b_kirdo = tribal
 
 # Misc
-culture = uncultured_swine
+culture = kitonaks
 religion = pagan
 
 # History

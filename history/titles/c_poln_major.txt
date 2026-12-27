@@ -1,0 +1,7 @@
+1.1.1={
+	liege = e_gal_republic
+}
+1000.1.1={
+	holder = 55160
+	liege = d_candoras_sector
+}

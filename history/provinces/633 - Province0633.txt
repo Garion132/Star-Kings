@@ -1,15 +1,14 @@
-# 633 - Province0633
+# 633 - Datar
 
 # County Title
-title = c_province0633
+title = c_datar
 
 # Settlements
 max_settlements = 3
-b_barony0633` = tribal
-b_barony0633a = temple
+b_datar = tribal
 
 # Misc
-culture = uncultured_swine
+culture = ghostling
 religion = pagan
 
 # History

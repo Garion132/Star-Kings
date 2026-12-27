@@ -1,12 +1,11 @@
-# 1946 - Province1946
+# 1946 - Pochi
 
 # County Title
-title = c_province1946
+title = c_pochi
 
 # Settlements
 max_settlements = 6
-b_barony1946` = tribal
-b_barony1946a = temple
+b_pochi = tribal
 
 # Misc
 culture = uncultured_swine

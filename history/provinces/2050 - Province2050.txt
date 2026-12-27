@@ -1,0 +1,14 @@
+# 2050 - Hinakuu
+
+# County Title
+title = c_hinakuu
+
+# Settlements
+max_settlements = 7
+b_hinakuu = tribal
+
+# Misc
+culture = mon_calamari
+religion = pagan
+
+# History

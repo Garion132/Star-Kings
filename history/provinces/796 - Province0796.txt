@@ -1,15 +1,14 @@
-# 796 - Province0796
+# 796 - Yoggoy
 
 # County Title
-title = c_province0796
+title = c_yoggoy
 
 # Settlements
 max_settlements = 1
-b_barony0796` = tribal
-b_barony0796a = temple
+b_yoggoy = tribal
 
 # Misc
-culture = uncultured_swine
+culture = killik
 religion = pagan
 
 # History

@@ -1,12 +1,11 @@
-# 714 - Province0714
+# 714 - Asamin
 
 # County Title
-title = c_province0714
+title = c_asamin
 
 # Settlements
 max_settlements = 1
-b_barony0714` = tribal
-b_barony0714a = temple
+b_asamin = tribal
 
 # Misc
 culture = uncultured_swine

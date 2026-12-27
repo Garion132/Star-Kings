@@ -1,15 +1,14 @@
-# 81 - Province0081
+# 81 - Niorde
 
 # County Title
-title = c_province0081
+title = c_niorde
 
 # Settlements
 max_settlements = 4
-b_barony0081` = tribal
-b_barony0081a = temple
+b_niorde = tribal
 
 # Misc
-culture = uncultured_swine
+culture = niordi
 religion = pagan
 
 # History

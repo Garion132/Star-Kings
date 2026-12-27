@@ -1,12 +1,11 @@
-# 691 - Province0691
+# 691 - Nicandra
 
 # County Title
-title = c_province0691
+title = c_nicandra
 
 # Settlements
 max_settlements = 3
-b_barony0691` = tribal
-b_barony0691a = temple
+b_nicandra = tribal
 
 # Misc
 culture = uncultured_swine

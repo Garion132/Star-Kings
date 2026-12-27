@@ -1,15 +1,14 @@
-# 1785 - Province1785
+# 1785 - Sembla
 
 # County Title
-title = c_province1785
+title = c_sembla
 
 # Settlements
 max_settlements = 5
-b_barony1785` = tribal
-b_barony1785a = temple
+b_sembla = tribal
 
 # Misc
-culture = uncultured_swine
+culture = vurk
 religion = pagan
 
 # History

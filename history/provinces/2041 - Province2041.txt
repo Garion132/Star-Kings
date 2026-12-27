@@ -1,15 +1,14 @@
-# 2041 - Province2041
+# 2041 - Kamdon
 
 # County Title
-title = c_province2041
+title = c_kamdon
 
 # Settlements
 max_settlements = 7
-b_barony2041` = tribal
-b_barony2041a = temple
+b_kamdon = tribal
 
 # Misc
-culture = uncultured_swine
+culture = quarren
 religion = pagan
 
 # History

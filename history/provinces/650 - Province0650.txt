@@ -1,15 +1,14 @@
-# 650 - Province0650
+# 650 - Shili
 
 # County Title
-title = c_province0650
+title = c_shili
 
 # Settlements
 max_settlements = 3
-b_barony0650` = tribal
-b_barony0650a = temple
+b_shili = tribal
 
 # Misc
-culture = uncultured_swine
+culture = togruta
 religion = pagan
 
 # History

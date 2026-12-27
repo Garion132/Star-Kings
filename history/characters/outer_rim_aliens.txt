@@ -1390,4 +1390,625 @@
 		death=yes
 	}
 }
-
+60500 = {
+	name= "S V"
+	dynasty = 193 #Skynx
+	religion = pagan
+	culture = ruurian 
+	961.1.1={
+		birth=yes
+	}
+	1002.1.1={
+		death=yes
+	}
+}
+60501 = {
+	name= "Amisus"
+	dynasty = 193 #Skynx
+	religion = pagan
+	culture = ruurian 
+	father = 60500
+	female = yes
+	1000.1.1={
+		birth=yes
+	}
+	1040.1.1={
+		death=yes
+	}
+}
+60510 = {
+	name= "Si-Di-Ri"
+	religion = pagan
+	culture = tiss_shar 
+	941.1.1={
+		birth=yes
+	}
+	1020.1.1={
+		death=yes
+	}
+}
+60511 = {
+	name= "Geor-Dan-Thi"
+	religion = pagan
+	culture = tiss_shar 
+	971.1.1={
+		birth=yes
+	}
+	1050.1.1={
+		death=yes
+	}
+}
+60522 = {
+	name= "Arawynne"
+	religion = pagan
+	culture = ghostling 
+	female = yes
+	961.1.1={
+		birth=yes
+	}
+	1020.1.1={
+		death=yes
+	}
+}
+60530 = {
+	name= "Elarec"
+	dynasty = 196 #Yovet
+	religion = pagan
+	culture = togruta 
+	female = yes
+	748.1.1={
+		birth=yes
+	}
+	819.1.1={
+		death=yes
+	}
+}
+60531 = {
+	name= ""
+	dynasty = 196 #Yovet
+	religion = pagan
+	culture = togruta 
+	mother = 60530
+	779.1.1={
+		birth=yes
+	}
+	850.1.1={
+		death=yes
+	}
+}
+60532 = {
+	name= ""
+	dynasty = 196 #Yovet
+	religion = pagan
+	culture = togruta 
+	father = 60531
+	807.1.1={
+		birth=yes
+	}
+	872.1.1={
+		death=yes
+	}
+}
+60533 = {
+	name= ""
+	dynasty = 196 #Yovet
+	religion = pagan
+	culture = togruta 
+	father = 60532
+	833.1.1={
+		birth=yes
+	}
+	901.1.1={
+		death=yes
+	}
+}
+60534 = {
+	name= ""
+	dynasty = 196 #Yovet
+	religion = pagan
+	culture = togruta 
+	father = 60533
+	859.1.1={
+		birth=yes
+	}
+	922.1.1={
+		death=yes
+	}
+}
+60535 = {
+	name= ""
+	dynasty = 196 #Yovet
+	religion = pagan
+	culture = togruta 
+	father = 60534
+	891.1.1={
+		birth=yes
+	}
+	959.1.1={
+		death=yes
+	}
+}
+60536 = {
+	name= ""
+	dynasty = 196 #Yovet
+	religion = pagan
+	culture = togruta 
+	father = 60535
+	928.1.1={
+		birth=yes
+	}
+	999.1.1={
+		death=yes
+	}
+}
+60537 = {
+	name= ""
+	dynasty = 196 #Yovet
+	religion = pagan
+	culture = togruta 
+	father = 60536
+	950.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+60540 = {
+	name= "Roshti"
+	religion = pagan
+	culture = togruta 
+	931.1.1={
+		birth=yes
+	}
+	1010.1.1={
+		death=yes
+	}
+}
+60550 = {
+	name= "Qayhuk"
+	religion = pagan
+	culture = yinchorri 
+	910.1.1={
+		birth=yes
+	}
+	1010.1.1={
+		death=yes
+	}
+}
+60551 = {
+	name= "Kardek"
+	religion = pagan
+	culture = yinchorri 
+	930.1.1={
+		birth=yes
+	}
+	1010.1.1={
+		death=yes
+	}
+}
+60552 = {
+	name= "Vooma"
+	religion = pagan
+	culture = yinchorri 
+	female = yes
+	father = 60551
+	949.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+60560 = {
+	name= "Sweitt"
+	dynasty = 215 #Concorkill
+	religion = pagan
+	culture = vurk 
+	954.1.1={
+		birth=yes
+	}
+	1010.1.1={
+		death=yes
+	}
+}
+60570 = {
+	name= "Omo"
+	dynasty = 216 #Taj
+	religion = pagan
+	culture = carosite 
+	954.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+60580 = {
+	name= "Yos"#82nd
+	dynasty = 216 #Kolina
+	religion = pagan
+	culture = mon_calamari 
+	938.1.1={
+		birth=yes
+	}
+	979.1.1={
+		death=yes
+	}
+}
+60581 = {
+	name= "Lee-Char"#83rd
+	dynasty = 216 #Kolina
+	religion = pagan
+	culture = mon_calamari 
+	father = 60580
+	960.1.1={
+		birth=yes
+	}
+	981.12.1={#Disney says 1ABY, going with legends for now
+		death=yes
+	}
+}
+60582 = {
+	name= "Ech-Char" #Disney's mon cal king in 34ABY, making him the son of Lee-Char as that makes sense
+	dynasty = 216 #Kolina
+	religion = pagan
+	culture = mon_calamari 
+	father = 60581
+	981.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+#Gap for if i add Shenrick
+60589 = { #Dac Regent during the empire, either for disney's Lee-char in exile or Lee-Char's son if legends
+	name= "Dors"
+	dynasty = 217 #Urtya
+	religion = pagan
+	culture = mon_calamari 
+	943.1.1={
+		birth=yes
+	}
+	1001.1.1={
+		death=yes
+	}
+}
+60590 = {
+	name= "Nossor"
+	dynasty = 218 #Ri
+	religion = pagan
+	culture = quarren 
+	935.1.1={
+		birth=yes
+	}
+	951.1.1={
+		effect = {add_friend = 60580}
+	}
+	1001.1.1={
+		death=yes
+	}
+}
+60591 = {
+	name= "Tikkes"
+	religion = pagan
+	culture = quarren 
+	935.1.1={
+		birth=yes
+	}
+	981.8.1={
+		death=yes
+	}
+}
+60592 = {
+	name= "Tundra"
+	dynasty = 221 #Dowmeia
+	religion = pagan
+	culture = quarren 
+	935.1.1={
+		birth=yes
+	}
+	981.12.1={
+		death=yes
+	}
+}
+60593 = {
+	name= "Tallet"
+	religion = pagan
+	culture = quarren 
+	941.1.1={
+		birth=yes
+	}
+	1000.1.1={
+		death=yes
+	}
+}
+60594 = {
+	name= "Lekket"
+	religion = pagan
+	culture = quarren 
+	female = yes
+	943.1.1={
+		birth=yes
+	}
+	961.1.1={
+		add_spouse = 60593
+	}
+	1000.1.1={
+		death=yes
+	}
+}
+60600 = {
+	name= "Blackart"
+	religion = pagan
+	culture = uncultured_swine #No idea, hes big and red and a cyborg
+	935.1.1={
+		birth=yes
+	}
+	1004.1.1={
+		death=yes
+	}
+}
+60610 = {
+	name= "Timi"
+	dynasty = 222 #Rotramel
+	religion = pagan
+	culture = mon_calamari 
+	951.1.1={
+		birth=yes
+	}
+	1000.11.1={
+		death=yes
+	}
+}
+60611 = {
+	name= "Q-Varx"
+	religion = pagan
+	culture = mon_calamari 
+	963.1.1={
+		birth=yes
+	}
+	1016.11.1={
+		death=yes
+	}
+}
+#
+60622 = {#Admiral Ackbar
+	name= "Gial"
+	dynasty = 223 #Ackbar
+	religion = pagan
+	culture = mon_calamari 
+	959.1.1={
+		birth=yes
+	}
+	1029.11.1={
+		death=yes
+	}
+}
+60623 = {
+	name= "Aftab" #Disney, but Gial really should have a kid
+	dynasty = 223 #Ackbar
+	religion = pagan
+	culture = mon_calamari 
+	father = 60622
+	1016.1.1={
+		birth=yes
+	}
+	1050.11.1={
+		death=yes
+	}
+}
+60630 = {
+	name= "Rugor"
+	dynasty = 231 #Nass
+	religion = pagan
+	culture = gungan 
+	927.1.1={
+		birth=yes
+	}
+	1003.11.1={
+		death=yes
+	}
+}
+60631 = {
+	name= "Lyonie"
+	religion = pagan
+	culture = gungan 
+	927.1.1={
+		birth=yes
+	}
+	1003.11.1={
+		death=yes
+	}
+}
+60632 = {
+	name= "Jar Jar"
+	dynasty = 232 #Binks
+	religion = pagan
+	culture = gungan 
+	927.1.1={
+		birth=yes
+	}
+	1003.11.1={
+		death=yes
+	}
+}
+60633 = {
+	name= "Booma"
+	religion = pagan
+	culture = gungan 
+	967.1.1={
+		birth=yes
+	}
+	1030.11.1={
+		death=yes
+	}
+}
+60640 = {
+	name= "Barosa"
+	dynasty = 241 #Warren
+	religion = pagan
+	culture = morellian 
+	840.1.1={
+		birth=yes
+	}
+	1003.11.1={
+		death=yes
+	}
+}
+60641 = {
+	name= "Tole"
+	religion = pagan
+	culture = core_worlder 
+	father = 60640
+	966.1.1={
+		birth=yes
+	}
+	1030.11.1={
+		death=yes
+	}
+}
+60642 = {
+	name= "Alton"
+	religion = pagan
+	culture = core_worlder 
+	father = 60640
+	967.1.1={
+		birth=yes
+	}
+	1030.11.1={
+		death=yes
+	}
+}
+60643 = {
+	name= "Roland"
+	religion = pagan
+	culture = core_worlder 
+	father = 60640
+	968.1.1={
+		birth=yes
+	}
+	1030.11.1={
+		death=yes
+	}
+}
+60644 = {
+	name= "Tara"
+	religion = pagan
+	culture = core_worlder 
+	father = 60640
+	female = yes
+	968.6.1={
+		birth=yes
+	}
+	1030.11.1={
+		death=yes
+	}
+}
+60650 = {
+	name= "Yiv"
+	religion = pagan
+	culture = nikardun 
+	840.1.1={
+		birth=yes
+	}
+	982.8.1={
+		death=yes
+	}
+}
+60660 = {
+	name= "Ruthic"
+	religion = pagan
+	culture = rakata 
+	female = yes
+	add_trait = wroth
+	add_trait = inspiring_leader
+	diplomacy = 8
+	learning = 8
+	martial = 6
+	931.1.1={
+		birth=yes
+	}
+	1006.8.1={
+		death=yes
+	}
+}
+60670 = {
+	name= "Selestrine"
+	religion = pagan
+	culture = icarii 
+	female = yes
+	941.1.1={
+		birth=yes
+	}
+	997.9.1={
+		death=yes
+	}
+}
+60680 = {
+	name= "Kéral"
+	dynasty = 245 #Peacebringer
+	religion = pagan
+	culture = t_syriel 
+	951.1.1={
+		birth=yes
+	}
+	1010.9.1={
+		death=yes
+	}
+}
+60690 = {
+	name= "Hadiss"
+	dynasty = 246 #Stalgasin hive
+	religion = pagan
+	culture = geonosian 
+	904.1.1={
+		birth=yes
+	}
+	967.1.1={
+		give_nickname=nick_the_vaulted
+	}
+	967.7.1={
+		death=yes
+	}
+}
+60691 = {
+	name= "Poggle"
+	dynasty = 246 #Stalgasin hive
+	religion = pagan
+	culture = geonosian 
+	921.1.1={
+		birth=yes
+	}
+	967.1.1={
+		give_nickname=nick_the_lesser
+	}
+	981.9.1={
+		death=yes
+	}
+}
+60692 = {
+	name= "Gizor"
+	dynasty = 246 #Dellso
+	religion = pagan
+	culture = geonosian 
+	953.1.1={
+		birth=yes
+	}
+	987.5.1={
+		death=yes
+	}
+}
+60693 = {
+	name= "Piddock"
+	dynasty = 249 #Gogum
+	religion = pagan
+	culture = geonosian 
+	957.1.1={
+		birth=yes
+	}
+	1030.9.1={
+		death=yes
+	}
+}

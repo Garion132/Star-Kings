@@ -1,12 +1,11 @@
-# 209 - Province0209
+# 209 - Thrantin
 
 # County Title
-title = c_province0209
+title = c_thrantin
 
 # Settlements
 max_settlements = 3
-b_barony0209` = tribal
-b_barony0209a = temple
+b_thrantin = tribal
 
 # Misc
 culture = uncultured_swine

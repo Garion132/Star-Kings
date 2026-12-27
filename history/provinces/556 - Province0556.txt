@@ -1,15 +1,14 @@
-# 556 - Province0556
+# 556 - Isht
 
 # County Title
-title = c_province0556
+title = c_isht
 
 # Settlements
 max_settlements = 1
-b_barony0556` = tribal
-b_barony0556a = temple
+b_isht = tribal
 
 # Misc
-culture = uncultured_swine
+culture = ishori
 religion = pagan
 
 # History

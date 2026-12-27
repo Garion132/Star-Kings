@@ -1,15 +1,14 @@
-# 804 - Province0804
+# 804 - Qoribu
 
 # County Title
-title = c_province0804
+title = c_qoribu
 
 # Settlements
 max_settlements = 3
-b_barony0804` = tribal
-b_barony0804a = temple
+b_jwlio = tribal
 
 # Misc
-culture = uncultured_swine
+culture = killik
 religion = pagan
 
 # History

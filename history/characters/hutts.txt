@@ -1,8 +1,22 @@
+69999 = {
+	name= "Mama" # 
+	dynasty = 25 #Desilijic
+	religion = pagan
+	culture = hutt
+	female = yes #hutt gender is based on presentation
+	1.1.1={
+		birth=yes
+	}
+	1040.1.1={
+		death=yes
+	}
+}
 70000 = {
 	name= "Jabba Tiure" # 
 	dynasty = 25 #Desilijic
 	religion = pagan
 	culture = hutt
+	father = 70003
 	400.1.1={
 		birth=yes
 	}
@@ -20,6 +34,85 @@
 		add_trait = immortal
 	}
 	2000.1.14={
+		death=yes
+	}
+}
+
+70003 = {
+	name= "Zorba" # 
+	dynasty = 25 #Desilijic
+	religion = pagan
+	culture = hutt
+	mother = 69999
+	1.1.1={
+		birth=yes
+	}
+	1010.1.1={
+		death=yes
+	}
+}
+70004 = {
+	name= "Jiliac" # 
+	dynasty = 25 #Desilijic
+	religion = pagan
+	culture = hutt
+	mother = 69999
+	1.1.1={
+		birth=yes
+	}
+	999.1.1={
+		death=yes
+	}
+}
+70005 = {
+	name= "Ebor" # 
+	dynasty = 25 #Desilijic
+	religion = pagan
+	culture = hutt
+	mother = 69999
+	1.1.1={
+		birth=yes
+	}
+	976.1.1={
+		death=yes
+	}
+}
+70006 = {
+	name= "Ziro" # 
+	dynasty = 25 #Desilijic
+	religion = pagan
+	culture = hutt
+	mother = 69999
+	1.1.1={
+		birth=yes
+	}
+	980.1.1={
+		death=yes
+	}
+}
+70007 = {
+	name= "Pazda" # 
+	dynasty = 25 #Desilijic
+	religion = pagan
+	culture = hutt
+	mother = 69999
+	1.1.1={
+		birth=yes
+	}
+	1060.1.1={
+		death=yes
+	}
+}
+70008 = {
+	name= "Rotta" # 
+	dynasty = 25 #Desilijic
+	religion = pagan
+	culture = hutt
+	father = 70000
+	968.1.1={
+		birth=yes
+	}
+	1060.1.1={
 		death=yes
 	}
 }

@@ -1,12 +1,11 @@
-# 754 - Province0754
+# 754 - Walin'or
 
 # County Title
-title = c_province0754
+title = c_walinor
 
 # Settlements
 max_settlements = 3
-b_barony0754` = tribal
-b_barony0754a = temple
+b_walinor = tribal
 
 # Misc
 culture = uncultured_swine

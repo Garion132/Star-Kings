@@ -1,15 +1,14 @@
-# 2025 - Province2025
+# 2025 - Pammant
 
 # County Title
-title = c_province2025
+title = c_pammant
 
 # Settlements
 max_settlements = 6
-b_barony2025` = tribal
-b_barony2025a = temple
+b_pammant = tribal
 
 # Misc
-culture = uncultured_swine
+culture = quarren
 religion = pagan
 
 # History

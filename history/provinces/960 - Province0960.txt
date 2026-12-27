@@ -1,12 +1,11 @@
-# 960 - Province0960
+# 960 - Lavisar
 
 # County Title
-title = c_province0960
+title = c_lavisar
 
 # Settlements
 max_settlements = 1
-b_barony0960` = tribal
-b_barony0960a = temple
+b_lavisar = tribal
 
 # Misc
 culture = uncultured_swine

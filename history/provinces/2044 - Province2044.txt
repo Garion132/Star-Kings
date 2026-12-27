@@ -1,15 +1,14 @@
-# 2044 - Province2044
+# 2044 - Dornea
 
 # County Title
-title = c_province2044
+title = c_dornea
 
 # Settlements
 max_settlements = 7
-b_barony2044` = tribal
-b_barony2044a = temple
+b_dornea = tribal
 
 # Misc
-culture = uncultured_swine
+culture = dornean
 religion = pagan
 
 # History

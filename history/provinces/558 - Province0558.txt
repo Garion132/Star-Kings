@@ -1,15 +1,16 @@
-# 558 - Province0558
+# 558 - Shiva
 
 # County Title
-title = c_province0558
+title = c_shiva
 
 # Settlements
 max_settlements = 5
-b_barony0558` = tribal
-b_barony0558a = temple
+b_illyriaqum = tribal
+b_k_avor = tribal
+b_t_syriel_tribes = tribal
 
 # Misc
-culture = uncultured_swine
+culture = t_syriel
 religion = pagan
 
 # History

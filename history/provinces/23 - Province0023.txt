@@ -1,12 +1,11 @@
-# 23 - Province0023
+# 23 - Kariek
 
 # County Title
-title = c_province0023
+title = c_kariek
 
 # Settlements
 max_settlements = 6
-b_barony0023` = tribal
-b_barony0023a = temple
+b_kariek = tribal
 
 # Misc
 culture = uncultured_swine

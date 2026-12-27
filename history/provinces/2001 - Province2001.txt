@@ -1,15 +1,14 @@
-# 2001 - Province2001
+# 2001 - Chiron
 
 # County Title
-title = c_province2001
+title = c_chiron
 
 # Settlements
 max_settlements = 6
-b_barony2001` = tribal
-b_barony2001a = temple
+b_chiron = tribal
 
 # Misc
-culture = uncultured_swine
+culture = chironian
 religion = pagan
 
 # History

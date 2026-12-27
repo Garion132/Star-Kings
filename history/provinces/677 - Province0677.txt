@@ -1,12 +1,11 @@
-# 677 - Province0677
+# 677 - Corphelion
 
 # County Title
-title = c_province0677
+title = c_corphelion
 
 # Settlements
 max_settlements = 3
-b_barony0677` = tribal
-b_barony0677a = temple
+b_corphelion = tribal
 
 # Misc
 culture = uncultured_swine

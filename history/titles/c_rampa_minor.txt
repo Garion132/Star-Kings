@@ -1,0 +1,10 @@
+1.1.1 = {
+	liege = d_baxel_sector
+}
+996.1.1 = {
+	liege = ""
+}
+996.3.1 = {
+	liege = d_baxel_sector
+	holder = 52061
+}

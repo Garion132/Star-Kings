@@ -1,15 +1,14 @@
-# 1430 - Province1430
+# 1430 - Carosi
 
 # County Title
-title = c_province1430
+title = c_carosi
 
 # Settlements
 max_settlements = 2
-b_barony1430` = tribal
-b_barony1430a = temple
+b_carosi = tribal
 
 # Misc
-culture = uncultured_swine
+culture = carosite
 religion = pagan
 
 # History

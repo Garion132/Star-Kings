@@ -1,12 +1,11 @@
-# 588 - Province0588
+# 588 - Besberra
 
 # County Title
-title = c_province0588
+title = c_besberra
 
 # Settlements
 max_settlements = 5
-b_barony0588` = tribal
-b_barony0588a = temple
+b_besberra = tribal
 
 # Misc
 culture = uncultured_swine

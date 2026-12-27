@@ -1,12 +1,11 @@
-# 467 - Province0467
+# 467 - Immalia
 
 # County Title
-title = c_province0467
+title = c_immalia
 
 # Settlements
 max_settlements = 3
-b_barony0467` = tribal
-b_barony0467a = temple
+b_immalia = tribal
 
 # Misc
 culture = uncultured_swine

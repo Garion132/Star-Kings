@@ -1,12 +1,11 @@
-# 1940 - Province1940
+# 1940 - Dellalt
 
 # County Title
-title = c_province1940
+title = c_dellalt
 
 # Settlements
 max_settlements = 5
-b_barony1940` = tribal
-b_barony1940a = temple
+b_dellalt = tribal
 
 # Misc
 culture = uncultured_swine

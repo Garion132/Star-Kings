@@ -1,15 +1,14 @@
-# 1989 - Province1989
+# 1989 - Eridicon
 
 # County Title
-title = c_province1989
+title = c_eridicon
 
 # Settlements
 max_settlements = 6
-b_barony1989` = tribal
-b_barony1989a = temple
+b_eridicon = tribal
 
 # Misc
-culture = uncultured_swine
+culture = quarren
 religion = pagan
 
 # History

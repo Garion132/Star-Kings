@@ -1,12 +1,11 @@
-# 2028 - Province2028
+# 2028 - Solay
 
 # County Title
-title = c_province2028
+title = c_solay
 
 # Settlements
 max_settlements = 7
-b_barony2028` = tribal
-b_barony2028a = temple
+b_solay = tribal
 
 # Misc
 culture = uncultured_swine

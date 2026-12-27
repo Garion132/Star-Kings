@@ -1,0 +1,27 @@
+1.1.1 = {
+	liege = e_gal_republic
+}
+948.1.1 = {
+	holder = 52000 #Sheev Palpatine
+}
+968.10.1 = {
+	holder = 55150 #Janus Greejatus
+}
+970.1.1 = {
+	holder = 55151 #Horace Vancil
+}
+976.1.1 = {
+	holder = 40001 #Padmé Amidala
+}
+981.1.1 = {
+	holder = 60632 #Jar Jar Binks
+}
+994.1.1 = {
+	#holder = 51046 #Pooja Naberrie
+}
+1000.1.1 = {
+	holder = 55152 #Quarsh Panaka
+}
+1006.1.1 = {
+	holder = 60633 #Booma
+}

@@ -1,15 +1,14 @@
-# 2022 - Province2022
+# 2022 - Mantan
 
 # County Title
-title = c_province2022
+title = c_mantan
 
 # Settlements
 max_settlements = 6
-b_barony2022` = tribal
-b_barony2022a = temple
+b_mantan = tribal
 
 # Misc
-culture = uncultured_swine
+culture = mon_calamari
 religion = pagan
 
 # History

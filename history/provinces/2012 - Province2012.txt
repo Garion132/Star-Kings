@@ -1,12 +1,11 @@
-# 2012 - Province2012
+# 2012 - Teth
 
 # County Title
-title = c_province2012
+title = c_teth
 
 # Settlements
 max_settlements = 6
-b_barony2012` = tribal
-b_barony2012a = temple
+b_teth = tribal
 
 # Misc
 culture = uncultured_swine

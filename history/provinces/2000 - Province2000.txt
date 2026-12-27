@@ -1,12 +1,11 @@
-# 2000 - Province2000
+# 2000 - Droxu
 
 # County Title
-title = c_province2000
+title = c_droxu
 
 # Settlements
 max_settlements = 1
-b_barony2000` = tribal
-b_barony2000a = temple
+b_droxu = tribal
 
 # Misc
 culture = uncultured_swine

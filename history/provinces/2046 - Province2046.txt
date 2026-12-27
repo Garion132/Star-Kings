@@ -1,15 +1,14 @@
-# 2046 - Province2046
+# 2046 - Krinemonen
 
 # County Title
-title = c_province2046
+title = c_krinemonen
 
 # Settlements
 max_settlements = 7
-b_barony2046` = tribal
-b_barony2046a = temple
+b_krinemonen = tribal
 
 # Misc
-culture = uncultured_swine
+culture = mon_calamari
 religion = pagan
 
 # History

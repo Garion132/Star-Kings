@@ -52,7 +52,7 @@
 }
 1012 = {
 	name= "Dooku" # Count Dooku
-	dynasty = 51
+	dynasty = 51 #Going with House Serenno than House Dooku
 	religion = pagan
 	culture = core_worlder
 	father = 1010
@@ -270,28 +270,244 @@
 		death=yes
 	}
 }
+2028 = {
+	name= "" #
+	#dynasty = 4 #Mothma
+	religion = pagan
+	culture = core_worlder
+	martial = 10
+	add_trait = just #Arbiter General
+	952.1.1={
+		birth=yes
+	}
+	949.1.1={
+		add_matrilineal_spouse = 2029 #seems like dynasty runs down the female line in chandrilla
+	}
+	968.1.1={
+		death=yes
+	}
+}
+2029 = {
+	name= "Tanis" #
+	dynasty = 4 #Mothma
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	934.1.1={
+		birth=yes
+	}
+	980.1.1={
+		death=yes
+	}
+}
 2030 = {
 	name= "Mon" # Yes, That Mon Mothma
 	dynasty = 4 #Mothma
 	religion = pagan
 	culture = core_worlder
 	female = yes
+	mother = 2029
+	father = 2028
+	diplomacy = 11
+	add_trait = grey_eminence
 	952.1.1={
 		birth=yes
+	}
+	967.1.1={
+		add_matrilineal_spouse = 2031 #married at 15
 	}
 	1024.1.1={
 		death=yes
 	}
 }
-2040 = {
-	name= "Nemrileo"
-	dynasty = 6 #irm-Drocubac
+2031 = {
+	name= "Perrin" #
+	dynasty = 202 #Fertha
 	religion = pagan
 	culture = core_worlder
+	952.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+2032 = {
+	name= "Jobin" #
+	dynasty = 4 #Mothma
+	religion = pagan
+	culture = core_worlder
+	mother = 2030
+	father = 2031
+	980.1.1={
+		birth=yes
+	}
+	1003.1.1={
+		death=yes #dies on hoth
+	}
+}
+2033 = {
+	name= "Lieda" #
+	dynasty = 4 #Mothma
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	mother = 2030
+	father = 2031
+	982.1.1={
+		birth=yes
+	}
+	997.1.1={
+		add_matrilineal_spouse = 2036 #married at 15
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+2034 = {
+	name= "Davo" #
+	dynasty = 203 #Sculdun
+	religion = pagan
+	culture = core_worlder
+	stewardship = 9
+	intrigue = 8
 	949.1.1={
 		birth=yes
 	}
-	978.1.1={
+	1030.1.1={
+		death=yes
+	}
+}
+2035 = {
+	name= "Runai" #
+	#dynasty = 203 #Sculdun
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	961.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+2036 = {
+	name= "Stekan" #
+	dynasty = 203 #Sculdun
+	religion = pagan
+	culture = core_worlder
+	mother = 2035
+	father = 2034
+	981.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+2042 = {
+	name= ""
+	dynasty = 8 #Tagge
+	religion = pagan
+	culture = core_worlder
+	father = 2043
+	873.1.1={
+		birth=yes
+	}
+	941.1.1={
+		death=yes
+	}
+}
+2043 = {
+	name= ""
+	dynasty = 8 #Tagge
+	religion = pagan
+	culture = core_worlder
+	father = 2042
+	900.1.1={
+		birth=yes
+	}
+	954.1.1={
+		death=yes
+	}
+}
+2044 = {
+	name= ""
+	dynasty = 8 #Tagge
+	religion = pagan
+	culture = core_worlder
+	father = 2043
+	931.1.1={
+		birth=yes
+	}
+	959.1.1={
+		death=yes
+	}
+}
+2045 = {
+	name= "Massimo"
+	dynasty = 8 #Tagge
+	religion = pagan
+	culture = core_worlder
+	father = 2044
+	949.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+2046 = {
+	name= "Felix"
+	#dynasty = 8 #Tagge
+	religion = pagan
+	culture = core_worlder
+	958.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+2047 = {
+	name= "Adelaide"
+	dynasty = 8 #Tagge
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	father = 2044
+	960.1.1={
+		birth=yes
+	}
+	980.1.1={
+		add_matrilineal_spouse = 2046
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+2048 = {
+	name= "Ronen"
+	dynasty = 8 #Tagge
+	religion = pagan
+	culture = core_worlder
+	mother = 2047
+	father = 2046
+	983.1.1={
+		birth=yes
+	}
+	1004.1.1={
+		death=yes
+	}
+}
+2049 = {
+	name= "Killian"
+	religion = pagan
+	culture = core_worlder
+	929.1.1={
+		birth=yes
+	}
+	981.1.1={
 		death=yes
 	}
 }
@@ -301,8 +517,12 @@
 	religion = pagan
 	culture = core_worlder
 	female = yes
-	910.1.1={
+	father = 2043
+	930.1.1={
 		birth=yes
+	}
+	960.1.1={
+		add_matrilineal_spouse = 2049
 	}
 	979.1.1={
 		death=yes
@@ -314,6 +534,7 @@
 	religion = pagan
 	culture = core_worlder
 	mother = 2050
+	father = 2049
 	962.1.1={
 		birth=yes
 	}
@@ -327,6 +548,7 @@
 	religion = pagan
 	culture = core_worlder
 	mother = 2050
+	father = 2049
 	967.1.1={
 		birth=yes
 	}
@@ -340,11 +562,94 @@
 	religion = pagan
 	culture = core_worlder
 	mother = 2050
+	father = 2049
 	female = yes
 	978.1.1={
 		birth=yes
 	}
 	1020.1.1={
+		death=yes
+	}
+}
+2054 = {
+	name= "Cassio"
+	dynasty = 8 #Tagge
+	religion = pagan
+	culture = core_worlder
+	mother = 2050
+	father = 2049
+	965.1.1={
+		birth=yes
+	}
+	1000.1.1={
+		death=yes
+	}
+}
+2055 = {
+	name= "Silas"
+	dynasty = 8 #Tagge
+	religion = pagan
+	culture = core_worlder
+	mother = 2050
+	father = 2049
+	968.1.1={
+		birth=yes
+	}
+	1003.1.1={
+		death=yes
+	}
+}
+2056 = {
+	name= ""
+	dynasty = 8 #Tagge
+	religion = pagan
+	culture = core_worlder
+	father = 2043
+	female = yes
+	941.1.1={
+		birth=yes
+	}
+	991.1.1={
+		death=yes
+	}
+}
+2057 = {
+	name= "Brace"
+	dynasty = 201 #Tagge-Faulken
+	religion = pagan
+	culture = core_worlder
+	mother = 2056
+	966.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+2058 = {
+	name= "Layla"
+	dynasty = 201 #Tagge-Faulken
+	religion = pagan
+	culture = core_worlder
+	mother = 2056
+	female = yes
+	968.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+2059 = {
+	name= "Forthe"
+	dynasty = 201 #Tagge-Faulken
+	religion = pagan
+	culture = core_worlder
+	mother = 2058
+	986.1.1={
+		birth=yes
+	}
+	1030.1.1={
 		death=yes
 	}
 }
@@ -354,8 +659,12 @@
 	religion = pagan
 	culture = core_worlder
 	mother = 2061
+	father = 2064
 	933.1.1={
 		birth=yes
+	}
+	967.1.1={
+		add_spouse = 2382
 	}
 	1000.1.1={
 		death=yes
@@ -367,11 +676,189 @@
 	religion = pagan
 	culture = core_worlder
 	female = yes
+	father = 2062
 	914.1.1={
 		birth=yes
 	}
 	968.1.1={
 		death=yes
+	}
+}
+2062 = {
+	name= ""
+	dynasty = 11 #Mandirly
+	religion = pagan
+	culture = core_worlder
+	897.1.1={
+		birth=yes
+	}
+	952.1.1={
+		death=yes
+	}
+}
+2063 = {
+	name= "Tayvor"
+	dynasty = 11 #Mandirly
+	religion = pagan
+	culture = core_worlder
+	911.1.1={
+		birth=yes
+	}
+	962.1.1={
+		death=yes
+	}
+}
+2064 = {
+	name= "" #
+	dynasty = 10 #Organa
+	religion = pagan
+	culture = core_worlder
+	909.1.1={
+		birth=yes
+	}
+	941.1.1={
+		add_spouse = 2061
+	}
+	965.1.1={
+		death=yes
+	}
+}
+2065 = {
+	name= "Rouge" 
+	dynasty = 10 #Organa
+	religion = pagan
+	culture = core_worlder
+	mother = 2061
+	father = 2064
+	female = yes
+	937.1.1={
+		birth=yes
+	}
+	1000.1.1={
+		death=yes
+	}
+}
+2066 = {
+	name= "Celly" 
+	dynasty = 10 #Organa
+	religion = pagan
+	culture = core_worlder
+	mother = 2061
+	father = 2064
+	female = yes
+	941.1.1={
+		birth=yes
+	}
+	978.1.1={
+		add_matrilineal_spouse = 2067
+	}
+	1000.1.1={
+		death=yes
+	}
+}
+2067 = {
+	name= "Kayo" 
+	religion = pagan
+	culture = core_worlder
+	934.1.1={
+		birth=yes
+	}
+	1000.1.1={
+		death=yes
+	}
+}
+2068 = {
+	name= "Niano" 
+	dynasty = 10 #Organa
+	religion = pagan
+	culture = core_worlder
+	mother = 2066
+	father = 2067
+	979.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+2069 = {
+	name= "Tia" 
+	dynasty = 10 #Organa
+	religion = pagan
+	culture = core_worlder
+	mother = 2061
+	father = 2064
+	female = yes
+	942.1.1={
+		birth=yes
+	}
+	978.1.1={
+		add_matrilineal_spouse = 2072
+	}
+	1000.1.1={
+		death=yes
+	}
+}
+2070 = {
+	name= "Ean" 
+	dynasty = 237 #Ventor
+	religion = pagan
+	culture = core_worlder
+	915.1.1={
+		birth=yes
+	}
+	968.1.1={
+		death=yes
+	}
+}
+2071 = {
+	name= "Zollet" 
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	921.1.1={
+		birth=yes
+	}
+	968.1.1={
+		death=yes
+	}
+}
+2072 = {
+	name= "Halagad" 
+	dynasty = 237 #Ventor
+	religion = pagan
+	culture = core_worlder
+	953.1.1={
+		birth=yes
+	}
+	1002.1.1={
+		death=yes
+	}
+}
+2073 = {
+	name= "Nail" 
+	dynasty = 10 #Organa
+	religion = pagan
+	culture = core_worlder
+	mother = 2069
+	father = 2072
+	980.1.1={
+		birth=yes
+	}
+	1000.1.1={
+		death=yes
+	}
+}
+2375 = {
+	name= "Agrippa" 
+	religion = pagan
+	culture = core_worlder
+	dynasty = 239 #Alderte
+	921.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes 
 	}
 }
 2080 = {
@@ -484,6 +971,19 @@
 		birth=yes
 	}
 	1021.1.1={
+		death=yes
+	}
+}
+2122 = {
+	name = "Shyla"
+	dynasty = 235 #Merricope
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	931.1.1={
+		birth=yes
+	}
+	1002.1.1={
 		death=yes
 	}
 }
@@ -854,5 +1354,261 @@
 	}
 	1070.1.1={
 		death=yes
+	}
+}
+2330 = {
+	name = "Foga"
+	dynasty = 197 #Brill
+	religion = pagan
+	culture = core_worlder #Taris
+	960.1.1={#
+		birth=yes
+	}
+	1018.1.1={
+		death=yes
+	}
+}
+2331 = {
+	name = "Cinzero"
+	dynasty = 198 #Gann
+	religion = pagan
+	culture = core_worlder #
+	953.1.1={#
+		birth=yes
+	}
+	1020.1.1={
+		death=yes
+	}
+}
+2332 = {
+	name = "Malfkia"
+	dynasty = 199 #Yzu
+	religion = pagan
+	culture = core_worlder #
+	968.1.1={#
+		birth=yes
+	}
+	1012.1.1={
+		death = {
+			death_reason = death_murder #Tsoss Station
+			killer = 52100 # Natasi Daala
+		}
+	}
+}
+2340 = {
+	name= "Nemrileo"
+	dynasty = 6 #irm-Drocubac
+	religion = pagan
+	culture = core_worlder
+	949.1.1={
+		birth=yes
+	}
+	978.1.1={
+		death=yes
+	}
+}
+2350 = {
+	name= "Hancc"
+	dynasty = 210 #Rellow
+	religion = pagan
+	culture = core_worlder
+	949.1.1={
+		birth=yes
+	}
+	1000.1.1={
+		death=yes #Candorian Plague
+	}
+}
+2351 = {
+	name= "Taliff"
+	#dynasty = 210 #Rellow
+	religion = pagan
+	culture = core_worlder
+	961.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes 
+	}
+}
+2360 = {
+	name= "Chelo"
+	religion = pagan
+	culture = core_worlder
+	949.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes 
+	}
+}
+2370 = {
+	name= "Marcellin" #G. Moff
+	religion = pagan
+	culture = core_worlder
+	dynasty = 213 #Wessel
+	949.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes 
+	}
+}
+2371 = {
+	name= "Redd"
+	religion = pagan
+	culture = core_worlder
+	dynasty = 213 #Wessel
+	father = 2370
+	969.1.1={
+		birth=yes
+	}
+	1011.1.1={
+		death=yes 
+	}
+}
+2380 = {
+	name= "" 
+	religion = pagan
+	culture = core_worlder
+	dynasty = 12 #Antilles
+	949.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes 
+	}
+}
+2381 = {
+	name= "Bail" 
+	religion = pagan
+	culture = core_worlder
+	dynasty = 12 #Antilles
+	father = 2380
+	929.1.1={
+		birth=yes
+	}
+	1000.1.1={
+		death=yes 
+	}
+}
+2382 = {
+	name = "Breha" 
+	religion = pagan
+	culture = core_worlder
+	dynasty = 12 #Antilles
+	father = 2381
+	female = yes
+	946.1.1={
+		birth=yes
+	}
+	1000.1.1={
+		death=yes 
+	}
+}
+2383 = {
+	name = "Deara" 
+	religion = pagan
+	culture = core_worlder
+	dynasty = 12 #Antilles
+	father = 2381
+	female = yes
+	978.1.1={
+		birth=yes
+	}
+	1007.1.1={
+		death=yes 
+	}
+}
+2384 = {
+	name= "" 
+	religion = pagan
+	culture = core_worlder
+	dynasty = 12 #Antilles
+	father = 2380
+	931.1.1={
+		birth=yes
+	}
+	1000.1.1={
+		death=yes 
+	}
+}
+2385 = {
+	name= "Raymus" 
+	religion = pagan
+	culture = core_worlder
+	dynasty = 12 #Antilles
+	father = 2380
+	958.1.1={
+		birth=yes
+	}
+	1000.1.1={
+		death=yes 
+	}
+}
+2386 = {
+	name= "" 
+	religion = pagan
+	culture = core_worlder
+	dynasty = 12 #Antilles
+	father = 2385
+	female = yes
+	978.1.1={
+		birth=yes
+	}
+	1007.1.1={
+		death=yes 
+	}
+}
+2387 = {
+	name= "" 
+	religion = pagan
+	culture = core_worlder
+	dynasty = 12 #Antilles
+	father = 2380
+	female = yes
+	961.1.1={
+		birth=yes
+	}
+	1000.1.1={
+		death=yes 
+	}
+}
+2388 = {
+	name= "Corla" 
+	religion = pagan
+	culture = core_worlder
+	dynasty = 238 #Metonae
+	mother = 2387
+	female = yes
+	981.1.1={
+		birth=yes
+	}
+	1000.1.1={
+		death=yes 
+	}
+}
+2390 = {
+	name= "Cal" 
+	religion = pagan
+	culture = core_worlder
+	dynasty = 240 #Omas
+	981.1.1={
+		birth=yes
+	}
+	1040.1.1={
+		death=yes 
+	}
+}
+2400 = {
+	name= "Tyber" 
+	religion = pagan
+	culture = core_worlder
+	dynasty = 247 #Zann
+	966.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes 
 	}
 }

@@ -1,12 +1,11 @@
-# 1682 - Province1682
+# 1682 - Kormoran
 
 # County Title
-title = c_province1682
+title = c_kormoran
 
 # Settlements
 max_settlements = 5
-b_barony1682` = tribal
-b_barony1682a = temple
+b_kormoran = tribal
 
 # Misc
 culture = uncultured_swine

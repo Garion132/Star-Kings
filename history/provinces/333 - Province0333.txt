@@ -1,12 +1,11 @@
-# 333 - Province0333
+# 333 - Odik
 
 # County Title
-title = c_province0333
+title = c_odik
 
 # Settlements
 max_settlements = 4
-b_barony0333` = tribal
-b_barony0333a = temple
+b_odik = tribal
 
 # Misc
 culture = uncultured_swine

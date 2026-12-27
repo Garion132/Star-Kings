@@ -1,14 +1,14 @@
-# 792 - Province0792
+# 792 - Lontar
 
 # County Title
-title = c_province0792
+title = c_lontar
 
 # Settlements
 max_settlements = 1
-b_barony0792` = tribal
+b_lontar = tribal
 
 # Misc
-culture = uncultured_swine
+culture = lontar
 religion = pagan
 
 # History

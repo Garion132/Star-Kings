@@ -1,0 +1,12 @@
+1.1.1 = {
+	liege = d_calamari_sector
+}
+968.1.1 = {
+	holder = 60591
+}
+976.1.1 = {
+	liege = d_quarren_isolation_league
+}
+981.6.1 = {
+	liege = d_calamari_sector
+}

@@ -1,12 +1,11 @@
-# 541 - Province0541
+# 541 - Thomork
 
 # County Title
-title = c_province0541
+title = c_thomork
 
 # Settlements
 max_settlements = 5
-b_barony0541` = tribal
-b_barony0541a = temple
+b_thomork = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,0 +1,14 @@
+# 2050 - Buchich
+
+# County Title
+title = c_buchich
+
+# Settlements
+max_settlements = 7
+b_buchich = tribal
+
+# Misc
+culture = quarren
+religion = pagan
+
+# History

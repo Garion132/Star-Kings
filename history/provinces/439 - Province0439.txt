@@ -1,12 +1,11 @@
-# 439 - Province0439
+# 439 - Thracior
 
 # County Title
-title = c_province0439
+title = c_thracior
 
 # Settlements
 max_settlements = 4
-b_barony0439` = tribal
-b_barony0439a = temple
+b_thracior = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,12 +1,11 @@
-# 698 - Province0698
+# 698 - Ilimardon
 
 # County Title
-title = c_province0698
+title = c_ilimardon
 
 # Settlements
 max_settlements = 1
-b_barony0698` = tribal
-b_barony0698a = temple
+b_ilimardon = tribal
 
 # Misc
 culture = uncultured_swine

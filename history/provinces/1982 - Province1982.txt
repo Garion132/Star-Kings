@@ -1,15 +1,14 @@
-# 1982 - Province1982
+# 1982 - Kubindi
 
 # County Title
-title = c_province1982
+title = c_kubindi
 
 # Settlements
 max_settlements = 6
-b_barony1982` = tribal
-b_barony1982a = temple
+b_kubindi = tribal
 
 # Misc
-culture = uncultured_swine
+culture = kubaz
 religion = pagan
 
 # History

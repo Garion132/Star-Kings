@@ -1,12 +1,11 @@
-# 96 - Province0096
+# 96 - Rhand
 
 # County Title
-title = c_province0096
+title = c_rhand
 
 # Settlements
 max_settlements = 4
-b_barony0096` = tribal
-b_barony0096a = temple
+b_rhand = tribal
 
 # Misc
 culture = uncultured_swine

@@ -8,7 +8,7 @@
 	holder = 1031 #Thoris Darus
 }
 948.1.1 = {
-	holder = 10140# using disney's canon Kirames Kaj over Frix as Frix doesn't have a first name
+	holder = 10140#Kirames Kaj, using disney's canon over Frix as Frix doesn't have a first name
 }
 952.1.1 = {
 	holder = 1030 #Skor Kalpana
@@ -19,16 +19,38 @@
 968.10.1 = {
 	holder = 52000 #Sheev Palpatine
 }
+981.9.1 = {#The Republic will be reorganised, into the First. Galatic. Empire.
+	name = GAL_EMPIRE
+	adjective = GAL_EMPIRE_ADJ
+	effect = { set_coa = e_gal_empire }
+}
 1004.1.1={
 	holder = 51400 # Sate Pestage
 }
 #Messy succession from here
 1005.1.1={
-	holder = 2211 #Issard or Trioculus? Issard is defacto but looses coruscant and Trioculus is the public heir 
+	holder = 2211 #Issard or Trioculus? Issard is defacto but looses coruscant and Trioculus is the public dejure heir 
 }
 1007.7.1={
-	holder = 52007
+	holder = 52007 #Ederlathh Pallopides
 }
 1007.9.1={
+	holder = 0
+}
+#Dark Empire
+1010.10.1 = {
+	holder = 52000 #Sheev Palpatine
+}
+#Crimson Empire
+1011.1.1 = {
+	holder = 52091 #Carnor Jax
+}
+1011.3.1 = {
+	holder = 52092 #Burr Nolyds
+}
+1011.6.1 = {
+	holder = 52093 #Xandel Carivus
+}
+1011.8.1 = {
 	holder = 0
 }

@@ -1,15 +1,14 @@
-# 887 - Province0887
+# 887 - Malata
 
 # County Title
-title = c_province0887
+title = c_malata
 
 # Settlements
 max_settlements = 3
-b_barony0887` = tribal
-b_barony0887a = temple
+b_malata = tribal
 
 # Misc
-culture = uncultured_swine
+culture = rakata
 religion = pagan
 
 # History

@@ -1,12 +1,11 @@
-# 513 - Province0513
+# 513 - Mayvitch
 
 # County Title
-title = c_province0513
+title = c_mayvitch
 
 # Settlements
 max_settlements = 4
-b_barony0513` = tribal
-b_barony0513a = temple
+b_mayvitch = tribal
 
 # Misc
 culture = uncultured_swine

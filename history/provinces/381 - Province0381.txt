@@ -1,11 +1,11 @@
-# 381 - Province0381
+# 381 - Byss
 
 # County Title
-title = c_province0381
+title = c_byss
 
 # Settlements
 max_settlements = 1
-b_barony0381` = tribal
+b_byss = tribal
 b_barony0381a = temple
 
 # Misc

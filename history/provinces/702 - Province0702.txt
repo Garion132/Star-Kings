@@ -1,12 +1,11 @@
-# 702 - Province0702
+# 702 - Tartaglia
 
 # County Title
-title = c_province0702
+title = c_tartaglia
 
 # Settlements
 max_settlements = 3
-b_barony0702` = tribal
-b_barony0702a = temple
+b_tartaglia = tribal
 
 # Misc
 culture = uncultured_swine

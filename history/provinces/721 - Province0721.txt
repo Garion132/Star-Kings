@@ -1,15 +1,14 @@
-# 721 - Province0721
+# 721 - Tedel
 
 # County Title
-title = c_province0721
+title = c_tedel
 
 # Settlements
 max_settlements = 3
-b_barony0721` = tribal
-b_barony0721a = temple
+b_tedel = tribal
 
 # Misc
-culture = uncultured_swine
+culture = togruta
 religion = pagan
 
 # History

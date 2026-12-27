@@ -1,15 +1,14 @@
-# 795 - Province0795
+# 795 - Sarm
 
 # County Title
-title = c_province0795
+title = c_sarm
 
 # Settlements
 max_settlements = 3
-b_barony0795` = tribal
-b_barony0795a = temple
+b_sarm = tribal
 
 # Misc
-culture = uncultured_swine
+culture = killik
 religion = pagan
 
 # History

@@ -2,5 +2,5 @@
 	liege = e_gal_republic
 }
 950.1.1={
-	holder = 2040
+	holder = 2340
 }

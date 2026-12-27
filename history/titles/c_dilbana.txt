@@ -1,0 +1,8 @@
+968.1.1 = {
+	liege = d_desilijic
+	holder = 70004
+}
+999.1.1 = {
+	liege = d_besadii
+	holder = 70031
+}

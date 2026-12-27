@@ -1,14 +1,14 @@
-# 820 - Province0820
+# 820 - Rapacc
 
 # County Title
-title = c_province0820
+title = c_rapacc
 
 # Settlements
 max_settlements = 1
-b_barony0820` = tribal
+b_rapacc = tribal
 
 # Misc
-culture = uncultured_swine
+culture = paccosh
 religion = pagan
 
 # History

@@ -1,15 +1,14 @@
-# 79 - Province0079
+# 79 - Vagar Praxut
 
 # County Title
-title = c_province0079
+title = c_vagar_praxut
 
 # Settlements
 max_settlements = 4
-b_barony0079` = tribal
-b_barony0079a = temple
+b_vagar_praxut = tribal
 
 # Misc
-culture = uncultured_swine
+culture = vagaari
 religion = pagan
 
 # History

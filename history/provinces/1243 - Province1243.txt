@@ -1,12 +1,11 @@
-# 1243 - Province1243
+# 1243 - Silken
 
 # County Title
-title = c_province1243
+title = c_silken
 
 # Settlements
 max_settlements = 4
-b_barony1243` = tribal
-b_barony1243a = temple
+b_silken = tribal
 
 # Misc
 culture = uncultured_swine

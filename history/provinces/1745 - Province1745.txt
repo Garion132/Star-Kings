@@ -1,15 +1,14 @@
-# 1745 - Province1745
+# 1745 - Pypin
 
 # County Title
-title = c_province1745
+title = c_pypin
 
 # Settlements
 max_settlements = 1
-b_barony1745` = tribal
-b_barony1745a = temple
+b_pypin = tribal
 
 # Misc
-culture = uncultured_swine
+culture = trianii
 religion = pagan
 
 # History

@@ -1,15 +1,14 @@
-# 197 - Province0197
+# 197 - Batorine
 
 # County Title
-title = c_province0197
+title = c_batorine
 
 # Settlements
 max_settlements = 1
-b_barony0197` = tribal
-b_barony0197a = temple
+b_batorine = tribal
 
 # Misc
-culture = uncultured_swine
+culture = blood_carver
 religion = pagan
 
 # History

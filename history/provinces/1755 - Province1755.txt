@@ -1,11 +1,11 @@
-# 1755 - Province1755
+# 1755 - Vanqor
 
 # County Title
-title = c_province1755
+title = c_vanqor
 
 # Settlements
 max_settlements = 2
-b_barony1755` = tribal
+b_vanqor = tribal
 
 # Misc
 culture = uncultured_swine

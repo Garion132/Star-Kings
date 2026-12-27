@@ -8,7 +8,7 @@ max_settlements = 3
 b_lamuir = tribal
 
 # Misc
-culture = uncultured_swine
+culture = herglic
 religion = pagan
 
 # History

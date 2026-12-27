@@ -1,12 +1,11 @@
-# 870 - Province0870
+# 870 - Arized
 
 # County Title
-title = c_province0870
+title = c_arized
 
 # Settlements
 max_settlements = 2
-b_barony0870` = tribal
-b_barony0870a = temple
+b_arized = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,15 +1,14 @@
-# 849 - Province0849
+# 849 - Fitomp
 
 # County Title
-title = c_province0849
+title = c_fitomp
 
 # Settlements
 max_settlements = 3
-b_barony0849` = tribal
-b_barony0849a = temple
+b_fitomp = tribal
 
 # Misc
-culture = uncultured_swine
+culture = rakata
 religion = pagan
 
 # History

@@ -1,12 +1,11 @@
-# 211 - Province0211
+# 211 - Reecee
 
 # County Title
-title = c_province0211
+title = c_reecee
 
 # Settlements
 max_settlements = 3
-b_barony0211` = tribal
-b_barony0211a = temple
+b_reecee = tribal
 
 # Misc
 culture = uncultured_swine

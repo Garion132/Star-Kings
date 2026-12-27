@@ -1,15 +1,14 @@
-# 897 - Province0897
+# 897 - Djurmo
 
 # County Title
-title = c_province0897
+title = c_djurmo
 
 # Settlements
 max_settlements = 3
-b_barony0897` = tribal
-b_barony0897a = temple
+b_djurmo = tribal
 
 # Misc
-culture = uncultured_swine
+culture = huralok
 religion = pagan
 
 # History

@@ -1,15 +1,14 @@
-# 840 - Province0840
+# 840 - Hewett
 
 # County Title
-title = c_province0840
+title = c_hewett
 
 # Settlements
 max_settlements = 3
-b_barony0840` = tribal
-b_barony0840a = temple
+b_hewett = tribal
 
 # Misc
-culture = uncultured_swine
+culture = hewett
 religion = pagan
 
 # History

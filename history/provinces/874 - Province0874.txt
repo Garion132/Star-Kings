@@ -8,7 +8,7 @@ max_settlements = 3
 b_duro = tribal
 
 # Misc
-culture = uncultured_swine
+culture = duros
 religion = pagan
 
 # History

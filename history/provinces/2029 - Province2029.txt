@@ -1,15 +1,14 @@
-# 2029 - Province2029
+# 2029 - New Heurkea
 
 # County Title
-title = c_province2029
+title = c_new_heurkea
 
 # Settlements
 max_settlements = 7
-b_barony2029` = tribal
-b_barony2029a = temple
+b_new_heurkea = tribal
 
 # Misc
-culture = uncultured_swine
+culture = mon_calamari
 religion = pagan
 
 # History

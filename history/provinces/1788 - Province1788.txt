@@ -1,12 +1,11 @@
-# 1788 - Province1788
+# 1788 - Lythos
 
 # County Title
-title = c_province1788
+title = c_lythos
 
 # Settlements
 max_settlements = 5
-b_barony1788` = tribal
-b_barony1788a = temple
+b_lythos = tribal
 
 # Misc
 culture = uncultured_swine

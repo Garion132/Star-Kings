@@ -1,12 +1,11 @@
-# 680 - Province0680
+# 680 - Belukat
 
 # County Title
-title = c_province0680
+title = c_belukat
 
 # Settlements
 max_settlements = 1
-b_barony0680` = tribal
-b_barony0680a = temple
+b_belukat = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,15 +1,14 @@
-# 866 - Province0866
+# 866 - Tulpaa
 
 # County Title
-title = c_province0866
+title = c_tulpaa
 
 # Settlements
 max_settlements = 2
-b_barony0866` = tribal
-b_barony0866a = temple
+b_tulpaa = tribal
 
 # Misc
-culture = uncultured_swine
+culture = rakata
 religion = pagan
 
 # History

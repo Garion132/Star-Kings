@@ -1,15 +1,14 @@
-# 1876 - Province1876
+# 1876 - Morellia
 
 # County Title
-title = c_province1876
+title = c_morellia
 
 # Settlements
 max_settlements = 2
-b_barony1876` = tribal
-b_barony1876a = temple
+b_morellia = tribal
 
 # Misc
-culture = uncultured_swine
+culture = morellian
 religion = pagan
 
 # History

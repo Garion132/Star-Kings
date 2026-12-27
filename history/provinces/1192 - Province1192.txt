@@ -1,12 +1,11 @@
-# 1192 - Province1192
+# 1192 - Sanbra
 
 # County Title
-title = c_province1192
+title = c_sanbra
 
 # Settlements
 max_settlements = 4
-b_barony1192` = tribal
-b_barony1192a = temple
+b_sanbra = tribal
 
 # Misc
 culture = uncultured_swine

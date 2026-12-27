@@ -1,15 +1,14 @@
-# 830 - Province0830
+# 830 - Bardram Scoft
 
 # County Title
-title = c_province0830
+title = c_bardram_scoft
 
 # Settlements
 max_settlements = 1
-b_barony0830` = tribal
-b_barony0830a = temple
+b_bardram_scoft = tribal
 
 # Misc
-culture = uncultured_swine
+culture = scofti
 religion = pagan
 
 # History

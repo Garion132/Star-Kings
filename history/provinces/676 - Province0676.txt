@@ -1,12 +1,11 @@
-# 676 - Province0676
+# 676 - Ulicia
 
 # County Title
-title = c_province0676
+title = c_ulicia
 
 # Settlements
 max_settlements = 2
-b_barony0676` = tribal
-b_barony0676a = temple
+b_ulicia = tribal
 
 # Misc
 culture = uncultured_swine

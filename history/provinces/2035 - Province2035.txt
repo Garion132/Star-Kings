@@ -1,15 +1,14 @@
-# 2035 - Province2035
+# 2035 - Pinperu
 
 # County Title
-title = c_province2035
+title = c_pinperu
 
 # Settlements
 max_settlements = 7
-b_barony2035` = tribal
-b_barony2035a = temple
+b_pinperu = tribal
 
 # Misc
-culture = uncultured_swine
+culture = mon_calamari
 religion = pagan
 
 # History

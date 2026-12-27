@@ -1,15 +1,14 @@
-# 5 - Province0005
+# 5 - Nikardun
 
 # County Title
-title = c_province0005
+title = c_nikardun
 
 # Settlements
 max_settlements = 3
-b_barony0005` = tribal
-b_barony0005a = temple
+b_nikardun = tribal
 
 # Misc
-culture = uncultured_swine
+culture = nikardun
 religion = pagan
 
 # History

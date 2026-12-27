@@ -1,15 +1,14 @@
-# 105 - Province0105
+# 105 - Tenupe
 
 # County Title
-title = c_province0105
+title = c_tenupe
 
 # Settlements
 max_settlements = 4
-b_barony0105` = tribal
-b_barony0105a = temple
+b_tenupe = tribal
 
 # Misc
-culture = uncultured_swine
+culture = killik
 religion = pagan
 
 # History

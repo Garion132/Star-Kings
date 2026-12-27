@@ -1,12 +1,11 @@
-# 1746 - Province1746
+# 1746 - Drog
 
 # County Title
-title = c_province1746
+title = c_drog
 
 # Settlements
 max_settlements = 5
-b_barony1746` = tribal
-b_barony1746a = temple
+b_drog = tribal
 
 # Misc
 culture = uncultured_swine

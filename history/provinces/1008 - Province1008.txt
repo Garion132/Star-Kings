@@ -1,12 +1,11 @@
-# 1008 - Province1008
+# 1008 - Pallaxides
 
 # County Title
-title = c_province1008
+title = c_pallaxides
 
 # Settlements
 max_settlements = 3
-b_barony1008` = tribal
-b_barony1008a = temple
+b_pallaxides = tribal
 
 # Misc
 culture = uncultured_swine

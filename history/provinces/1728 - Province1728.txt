@@ -1,15 +1,14 @@
-# 1728 - Province1728
+# 1728 - Trian
 
 # County Title
-title = c_province1728
+title = c_trian
 
 # Settlements
 max_settlements = 5
-b_barony1728` = tribal
-b_barony1728a = temple
+b_trian = tribal
 
 # Misc
-culture = uncultured_swine
+culture = trianii
 religion = pagan
 
 # History

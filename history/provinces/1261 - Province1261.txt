@@ -1,12 +1,11 @@
-# 1261 - Province1261
+# 1261 - Svivren
 
 # County Title
-title = c_province1261
+title = c_svivren
 
 # Settlements
 max_settlements = 4
-b_barony1261` = tribal
-b_barony1261a = temple
+b_svivren = tribal
 
 # Misc
 culture = uncultured_swine

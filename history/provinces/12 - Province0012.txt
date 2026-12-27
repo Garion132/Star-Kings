@@ -1,15 +1,14 @@
-# 12 - Province0012
+# 12 - Primea
 
 # County Title
-title = c_province0012
+title = c_primea
 
 # Settlements
 max_settlements = 4
-b_barony0012` = tribal
-b_barony0012a = temple
+b_primea = tribal
 
 # Misc
-culture = uncultured_swine
+culture = vak
 religion = pagan
 
 # History

@@ -1,12 +1,11 @@
-# 428 - Province0428
+# 428 - Ord Cantrell
 
 # County Title
-title = c_province0428
+title = c_ord_cantrell
 
 # Settlements
 max_settlements = 4
-b_barony0428` = tribal
-b_barony0428a = temple
+b_ord_cantrell = tribal
 
 # Misc
 culture = uncultured_swine

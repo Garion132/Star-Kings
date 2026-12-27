@@ -1,12 +1,11 @@
-# 1975 - Province1975
+# 1975 - Shaylin
 
 # County Title
-title = c_province1975
+title = c_shaylin
 
 # Settlements
 max_settlements = 6
-b_barony1975` = tribal
-b_barony1975a = temple
+b_shaylin = tribal
 
 # Misc
 culture = uncultured_swine

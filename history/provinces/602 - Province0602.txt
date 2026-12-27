@@ -1,12 +1,11 @@
-# 602 - Province0602
+# 602 - Golden Nyss
 
 # County Title
-title = c_province0602
+title = c_golden_nyss
 
 # Settlements
 max_settlements = 1
-b_barony0602` = tribal
-b_barony0602a = temple
+b_golden_nyss = tribal
 
 # Misc
 culture = uncultured_swine

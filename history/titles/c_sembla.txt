@@ -1,0 +1,6 @@
+968.1.1 = {
+	holder = 60560
+}
+980.8.1 = {
+	liege = e_gal_republic
+}

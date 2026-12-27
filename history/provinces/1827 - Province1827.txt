@@ -1,12 +1,11 @@
-# 1827 - Province1827
+# 1827 - Mytus
 
 # County Title
-title = c_province1827
+title = c_mytus
 
 # Settlements
 max_settlements = 5
-b_barony1827` = tribal
-b_barony1827a = temple
+b_mytus = tribal
 
 # Misc
 culture = uncultured_swine

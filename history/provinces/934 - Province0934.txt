@@ -1,15 +1,14 @@
-# 934 - Province0934
+# 934 - Xorrn
 
 # County Title
-title = c_province0934
+title = c_xorrn
 
 # Settlements
 max_settlements = 3
-b_barony0934` = tribal
-b_barony0934a = temple
+b_xorrn = tribal
 
 # Misc
-culture = uncultured_swine
+culture = geonosian
 religion = pagan
 
 # History

@@ -1,12 +1,11 @@
-# 683 - Province0683
+# 683 - Mapuzo
 
 # County Title
-title = c_province0683
+title = c_mapuzo
 
 # Settlements
 max_settlements = 3
-b_barony0683` = tribal
-b_barony0683a = temple
+b_mapuzo = tribal
 
 # Misc
 culture = uncultured_swine

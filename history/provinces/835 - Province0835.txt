@@ -1,15 +1,14 @@
-# 835 - Province0835
+# 835 - Agbui
 
 # County Title
-title = c_province0835
+title = c_agbui
 
 # Settlements
 max_settlements = 3
-b_barony0835` = tribal
-b_barony0835a = temple
+b_agbui = tribal
 
 # Misc
-culture = uncultured_swine
+culture = agbui
 religion = pagan
 
 # History

@@ -1,12 +1,11 @@
-# 546 - Province0546
+# 546 - Ord Lithone
 
 # County Title
-title = c_province0546
+title = c_ord_lithone
 
 # Settlements
 max_settlements = 5
-b_barony0546` = tribal
-b_barony0546a = temple
+b_ord_lithone = tribal
 
 # Misc
 culture = uncultured_swine

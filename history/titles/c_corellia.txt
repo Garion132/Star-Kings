@@ -1,9 +1,24 @@
 1.1.1 = {
 	liege = d_corellian_sector
 }
+661.1.1={
+	holder = 40020
+}
+692.1.1={
+	holder = 0 #Empire ends
+}
 964.1.1={
+	holder = 2122
+}
+980.1.1={
 	holder = 2120
 }
 1002.1.1={
 	holder = 2121
+}
+1012.1.1={
+	holder = 10180
+}
+1018.1.1={
+	holder = 40032
 }

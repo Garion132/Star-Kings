@@ -1,15 +1,14 @@
-# 1796 - Province1796
+# 1796 - Hiit
 
 # County Title
-title = c_province1796
+title = c_hiit
 
 # Settlements
 max_settlements = 2
-b_barony1796` = tribal
-b_barony1796a = temple
+b_hiit = tribal
 
 # Misc
-culture = uncultured_swine
+culture = hiitian
 religion = pagan
 
 # History

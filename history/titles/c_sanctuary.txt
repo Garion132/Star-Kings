@@ -1,0 +1,24 @@
+1.1.1={
+	liege = e_gal_republic
+}
+844.1.1 = {
+	holder = 120300
+}
+912.1.1 = {
+	holder = 120301
+}
+946.1.1 = {
+	holder = 120302
+}
+963.1.1 = {
+	holder = 120305
+}
+983.1.1 = {
+	liege = ""
+}
+997.1.1={
+	#liege = e_reb_alliance
+}
+1004.1.1={
+	liege = e_new_republic
+}

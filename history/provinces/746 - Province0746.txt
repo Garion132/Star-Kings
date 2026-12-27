@@ -1,12 +1,11 @@
-# 746 - Province0746
+# 746 - Lafra
 
 # County Title
-title = c_province0746
+title = c_lafra
 
 # Settlements
 max_settlements = 3
-b_barony0746` = tribal
-b_barony0746a = temple
+b_lafra = tribal
 
 # Misc
 culture = uncultured_swine

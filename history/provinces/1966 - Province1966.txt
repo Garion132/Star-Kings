@@ -1,12 +1,11 @@
-# 1966 - Province1966
+# 1966 - Pakuuni
 
 # County Title
-title = c_province1966
+title = c_pakuuni
 
 # Settlements
 max_settlements = 6
-b_barony1966` = tribal
-b_barony1966a = temple
+b_pakuuni = tribal
 
 # Misc
 culture = uncultured_swine

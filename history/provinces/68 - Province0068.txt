@@ -1,15 +1,14 @@
-# 68 - Province0068
+# 68 - Umaren'k
 
 # County Title
-title = c_province0068
+title = c_umarenk
 
 # Settlements
 max_settlements = 4
-b_barony0068` = tribal
-b_barony0068a = temple
+b_umarenk = tribal
 
 # Misc
-culture = uncultured_swine
+culture = umaren_k_sa
 religion = pagan
 
 # History

@@ -1,0 +1,6 @@
+600.1.1={
+	liege = e_gal_republic
+}
+800.1.1={
+	liege = k_trade_federation
+}

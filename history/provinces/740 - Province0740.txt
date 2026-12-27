@@ -1,12 +1,11 @@
-# 740 - Province0740
+# 740 - Rivvidu
 
 # County Title
-title = c_province0740
+title = c_rivvidu
 
 # Settlements
 max_settlements = 3
-b_barony0740` = tribal
-b_barony0740a = temple
+b_rivvidu = tribal
 
 # Misc
 culture = uncultured_swine

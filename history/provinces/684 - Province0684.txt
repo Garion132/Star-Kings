@@ -1,12 +1,11 @@
-# 684 - Province0684
+# 684 - Tarchalia
 
 # County Title
-title = c_province0684
+title = c_tarchalia
 
 # Settlements
 max_settlements = 3
-b_barony0684` = tribal
-b_barony0684a = temple
+b_tarchalia = tribal
 
 # Misc
 culture = uncultured_swine

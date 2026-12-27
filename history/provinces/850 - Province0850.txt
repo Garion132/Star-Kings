@@ -1,15 +1,14 @@
-# 850 - Province0850
+# 850 - Hilak
 
 # County Title
-title = c_province0850
+title = c_hilak
 
 # Settlements
 max_settlements = 3
-b_barony0850` = tribal
-b_barony0850a = temple
+b_hilak = tribal
 
 # Misc
-culture = uncultured_swine
+culture = rakata
 religion = pagan
 
 # History

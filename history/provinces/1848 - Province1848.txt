@@ -1,12 +1,11 @@
-# 1848 - Province1848
+# 1848 - Oslumpex
 
 # County Title
-title = c_province1848
+title = c_oslumpex
 
 # Settlements
 max_settlements = 5
-b_barony1848` = tribal
-b_barony1848a = temple
+b_oslumpex = tribal
 
 # Misc
 culture = uncultured_swine

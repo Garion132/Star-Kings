@@ -1,0 +1,9 @@
+1.1.1 = {
+	liege = e_gal_republic
+}
+952.1.1 = {
+	liege = e_hutt_cartel
+}
+984.1.1 = {
+	liege = e_gal_republic
+}

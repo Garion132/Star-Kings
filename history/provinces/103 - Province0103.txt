@@ -1,15 +1,14 @@
-# 103 - Province0103
+# 103 - Geroon
 
 # County Title
-title = c_province0103
+title = c_geroon
 
 # Settlements
 max_settlements = 4
-b_barony0103` = tribal
-b_barony0103a = temple
+b_geroon = tribal
 
 # Misc
-culture = uncultured_swine
+culture = geroons
 religion = pagan
 
 # History

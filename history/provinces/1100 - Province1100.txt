@@ -1,15 +1,14 @@
-# 1100 - Province1100
+# 1100 - Vestar
 
 # County Title
-title = c_province1100
+title = c_vestar
 
 # Settlements
 max_settlements = 4
-b_barony1100` = tribal
-b_barony1100a = temple
+b_vestar = tribal
 
 # Misc
-culture = uncultured_swine
+culture = icarii
 religion = pagan
 
 # History

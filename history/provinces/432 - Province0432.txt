@@ -1,12 +1,11 @@
-# 432 - Province0432
+# 432 - Kruskan
 
 # County Title
-title = c_province0432
+title = c_kruskan
 
 # Settlements
 max_settlements = 4
-b_barony0432` = tribal
-b_barony0432a = temple
+b_kruskan = tribal
 
 # Misc
 culture = uncultured_swine

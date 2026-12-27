@@ -1,15 +1,14 @@
-# 930 - Province0930
+# 930 - Zaadja
 
 # County Title
-title = c_province0930
+title = c_zaadja
 
 # Settlements
 max_settlements = 1
-b_barony0930` = tribal
-b_barony0930a = temple
+b_zaadja = tribal
 
 # Misc
-culture = uncultured_swine
+culture = geonosian
 religion = pagan
 
 # History

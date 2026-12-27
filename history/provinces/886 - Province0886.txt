@@ -1,14 +1,14 @@
-# 886 - Province0886
+# 886 - Griwstrick
 
 # County Title
-title = c_province0886
+title = c_griwstrick
 
 # Settlements
 max_settlements = 1
-b_barony0886` = tribal
+b_griwstrick = tribal
 
 # Misc
-culture = uncultured_swine
+culture = rakata
 religion = pagan
 
 # History

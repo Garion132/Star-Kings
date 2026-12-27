@@ -1,15 +1,14 @@
-# 879 - Province0879
+# 879 - Priva
 
 # County Title
-title = c_province0879
+title = c_priva
 
 # Settlements
 max_settlements = 3
-b_barony0879` = tribal
-b_barony0879a = temple
+b_shalla = tribal
 
 # Misc
-culture = uncultured_swine
+culture = altiri
 religion = pagan
 
 # History

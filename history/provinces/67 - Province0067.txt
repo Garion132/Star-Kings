@@ -1,15 +1,14 @@
-# 67 - Province0067
+# 67 - Crakull
 
 # County Title
-title = c_province0067
+title = c_crakull
 
 # Settlements
 max_settlements = 4
-b_barony0067` = tribal
-b_barony0067a = temple
+b_crakull = tribal
 
 # Misc
-culture = uncultured_swine
+culture = croke
 religion = pagan
 
 # History

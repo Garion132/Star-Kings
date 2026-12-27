@@ -1,12 +1,11 @@
-# 470 - Province0470
+# 470 - Dentaal
 
 # County Title
-title = c_province0470
+title = c_dentaal
 
 # Settlements
 max_settlements = 4
-b_barony0470` = tribal
-b_barony0470a = temple
+b_dentaal = tribal
 
 # Misc
 culture = uncultured_swine

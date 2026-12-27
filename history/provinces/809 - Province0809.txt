@@ -1,15 +1,14 @@
-# 809 - Province0809
+# 809 - Snevu
 
 # County Title
-title = c_province0809
+title = c_snevu
 
 # Settlements
 max_settlements = 3
-b_barony0809` = tribal
-b_barony0809a = temple
+b_snevu = tribal
 
 # Misc
-culture = uncultured_swine
+culture = killik
 religion = pagan
 
 # History

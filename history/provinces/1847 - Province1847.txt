@@ -1,11 +1,11 @@
-# 1847 - Province1847
+# 1847 - Bonadan
 
 # County Title
-title = c_province1847
+title = c_bonadan
 
 # Settlements
 max_settlements = 1
-b_barony1847` = tribal
+b_bonadan = tribal
 
 # Misc
 culture = uncultured_swine

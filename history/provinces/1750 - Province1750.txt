@@ -1,11 +1,11 @@
-# 1750 - Province1750
+# 1750 - Craci
 
 # County Title
-title = c_province1750
+title = c_craci
 
 # Settlements
 max_settlements = 1
-b_barony1750` = tribal
+b_craci = tribal
 
 # Misc
 culture = uncultured_swine

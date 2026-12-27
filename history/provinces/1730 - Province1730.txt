@@ -1,12 +1,11 @@
-# 1730 - Province1730
+# 1730 - Davirien
 
 # County Title
-title = c_province1730
+title = c_davirien
 
 # Settlements
 max_settlements = 5
-b_barony1730` = tribal
-b_barony1730a = temple
+b_davirien = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,14 +1,14 @@
-# 890 - Province0890
+# 890 - Persappa
 
 # County Title
-title = c_province0890
+title = c_persappa
 
 # Settlements
 max_settlements = 1
-b_barony0890` = tribal
+b_persappa = tribal
 
 # Misc
-culture = uncultured_swine
+culture = rakata
 religion = pagan
 
 # History

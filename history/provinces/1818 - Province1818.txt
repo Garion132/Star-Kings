@@ -1,15 +1,15 @@
-# 1818 - Province1818
+# 1818 - Etti
 
 # County Title
-title = c_province1818
+title = c_etti
 
 # Settlements
 max_settlements = 5
-b_barony1818` = tribal
-b_barony1818a = temple
+b_mondder = tribal
+b_cybot_headquarters = city
 
 # Misc
-culture = uncultured_swine
+culture = etti
 religion = pagan
 
 # History

@@ -1,15 +1,14 @@
-# 2033 - Province2033
+# 2033 - Damendine
 
 # County Title
-title = c_province2033
+title = c_damendine
 
 # Settlements
 max_settlements = 7
-b_barony2033` = tribal
-b_barony2033a = temple
+b_damendine = tribal
 
 # Misc
-culture = uncultured_swine
+culture = mon_calamari
 religion = pagan
 
 # History

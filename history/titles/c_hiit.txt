@@ -1,0 +1,15 @@
+850.1.1 = {
+	holder = 117960
+}
+929.1.1 = {
+	holder = 117961
+}
+966.1.1 = {
+	holder = 117962
+}
+967.1.1 = {
+	holder = 117965
+}
+995.1.1={
+	liege = k_corporate_sector_authority
+}

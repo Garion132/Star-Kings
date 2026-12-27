@@ -1,15 +1,14 @@
-# 2011 - Province2011
+# 2011 - Lowick
 
 # County Title
-title = c_province2011
+title = c_lowick
 
 # Settlements
 max_settlements = 6
-b_barony2011` = tribal
-b_barony2011a = temple
+b_lowick = tribal
 
 # Misc
-culture = uncultured_swine
+culture = pa_lowick
 religion = pagan
 
 # History

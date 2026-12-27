@@ -1,0 +1,22 @@
+942.1.1={
+	liege = e_gal_republic
+}
+953.1.1 = {
+	holder = 60550
+}
+965.1.1 = {
+	holder = 60551
+}
+967.4.1={
+	liege = ""
+}
+968.1.1 = {#Republic Interdiction
+	set_tribute_suzerain = {
+		who = e_gal_republic
+		type = permanent 
+	}
+}
+1003.1.1 = {
+	liege = e_gal_republic
+	holder = 2370
+}

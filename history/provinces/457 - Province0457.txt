@@ -1,12 +1,11 @@
-# 457 - Province0457
+# 457 - Gerrard
 
 # County Title
-title = c_province0457
+title = c_gerrard
 
 # Settlements
 max_settlements = 2
-b_barony0457` = tribal
-b_barony0457a = temple
+b_gerrard = tribal
 
 # Misc
 culture = uncultured_swine

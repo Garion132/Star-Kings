@@ -1,12 +1,11 @@
-# 443 - Province0443
+# 443 - Belgaroth
 
 # County Title
-title = c_province0443
+title = c_belgaroth
 
 # Settlements
 max_settlements = 4
-b_barony0443` = tribal
-b_barony0443a = temple
+b_belgaroth = tribal
 
 # Misc
 culture = uncultured_swine

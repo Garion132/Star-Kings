@@ -1,12 +1,11 @@
-# 634 - Province0634
+# 634 - Milvayne
 
 # County Title
-title = c_province0634
+title = c_milvayne
 
 # Settlements
 max_settlements = 3
-b_barony0634` = tribal
-b_barony0634a = temple
+b_milvayne = tribal
 
 # Misc
 culture = uncultured_swine

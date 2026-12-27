@@ -1,0 +1,6 @@
+1.1.1={
+	liege = d_twelve_tribes_of_tsyriel
+}
+968.1.1={
+	holder = 60680
+}

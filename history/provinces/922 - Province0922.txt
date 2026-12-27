@@ -1,12 +1,11 @@
-# 922 - Province0922
+# 922 - Spillwater
 
 # County Title
-title = c_province0922
+title = c_spillwater
 
 # Settlements
 max_settlements = 3
-b_barony0922` = tribal
-b_barony0922a = temple
+b_spillwater = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,12 +1,11 @@
-# 1020 - Province1020
+# 1020 - Corva Yag
 
 # County Title
-title = c_province1020
+title = c_corva_yag
 
 # Settlements
 max_settlements = 3
-b_barony1020` = tribal
-b_barony1020a = temple
+b_corva_yag = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,15 +1,14 @@
-# 71 - Province0071
+# 71 - Explume Minor
 
 # County Title
-title = c_province0071
+title = c_explume_minor
 
 # Settlements
 max_settlements = 4
-b_barony0071` = tribal
-b_barony0071a = temple
+b_explume_minor = tribal
 
 # Misc
-culture = uncultured_swine
+culture = lugubraa
 religion = pagan
 
 # History

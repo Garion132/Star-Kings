@@ -1,15 +1,14 @@
-# 1784 - Province1784
+# 1784 - Brochiib
 
 # County Title
-title = c_province1784
+title = c_brochiib
 
 # Settlements
 max_settlements = 1
-b_barony1784` = tribal
-b_barony1784a = temple
+b_brochiib = tribal
 
 # Misc
-culture = uncultured_swine
+culture = trianii
 religion = pagan
 
 # History

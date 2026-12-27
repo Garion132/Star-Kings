@@ -14,7 +14,7 @@
 	liege = e_gal_republic
 }
 1004.1.1={
-	#liege = e_new_republic
+	liege = e_new_republic
 }
 1010.1.1 = {
 	holder = 60385

@@ -1,0 +1,14 @@
+# 2048 - Baros
+
+# County Title
+title = c_baros
+
+# Settlements
+max_settlements = 7
+b_baros = tribal
+
+# Misc
+culture = brubbs
+religion = pagan
+
+# History

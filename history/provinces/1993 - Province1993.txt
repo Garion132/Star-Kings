@@ -1,12 +1,11 @@
-# 1993 - Province1993
+# 1993 - Nar Haaska
 
 # County Title
-title = c_province1993
+title = c_nar_haaska
 
 # Settlements
 max_settlements = 6
-b_barony1993` = tribal
-b_barony1993a = temple
+b_nar_haaska = tribal
 
 # Misc
 culture = uncultured_swine

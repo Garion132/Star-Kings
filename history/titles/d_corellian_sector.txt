@@ -1,9 +1,37 @@
 1.1.1 = {
 	liege = e_gal_republic
 }
+661.1.1={
+	holder = 40020
+}
+692.1.1={
+	holder = 0 #Empire ends
+}
 964.1.1={
+	holder = 2122
+}
+978.1.1={
+	liege = 0 #Contemplanys Hermi
+}
+980.1.1={
 	holder = 2120
+}
+981.12.1={
+	set_tribute_suzerain = {
+		who = e_gal_republic
+		type = permanent 
+	}
 }
 1002.1.1={
 	holder = 2121
+}
+1007.1.1={
+	clear_tribute_suzerain = yes
+}
+1012.1.1={
+	holder = 10180
+	liege = e_new_republic
+}
+1018.1.1={
+	holder = 40032
 }

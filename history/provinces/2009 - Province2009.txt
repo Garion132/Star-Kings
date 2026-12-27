@@ -1,15 +1,14 @@
-# 2009 - Province2009
+# 2009 - Poseidenna
 
 # County Title
-title = c_province2009
+title = c_poseidenna
 
 # Settlements
 max_settlements = 6
-b_barony2009` = tribal
-b_barony2009a = temple
+b_poseidenna = tribal
 
 # Misc
-culture = uncultured_swine
+culture = mon_calamari
 religion = pagan
 
 # History

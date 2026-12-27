@@ -1,12 +1,11 @@
-# 1079 - Province1079
+# 1079 - Dravian Starport
 
 # County Title
-title = c_province1079
+title = c_dravian_starport
 
 # Settlements
 max_settlements = 4
-b_barony1079` = tribal
-b_barony1079a = temple
+b_dravian_starport = tribal
 
 # Misc
 culture = uncultured_swine

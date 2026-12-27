@@ -1,15 +1,14 @@
-# 13 - Province0013
+# 13 - Dioya
 
 # County Title
-title = c_province0013
+title = c_dioya
 
 # Settlements
 max_settlements = 4
-b_barony0013` = tribal
-b_barony0013a = temple
+b_dioya = tribal
 
 # Misc
-culture = uncultured_swine
+culture = chiss
 religion = pagan
 
 # History

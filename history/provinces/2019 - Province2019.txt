@@ -1,12 +1,11 @@
-# 2019 - Province2019
+# 2019 - Rampa Minor
 
 # County Title
-title = c_province2019
+title = c_rampa_minor
 
 # Settlements
 max_settlements = 6
-b_barony2019` = tribal
-b_barony2019a = temple
+b_rampa_minor = tribal
 
 # Misc
 culture = uncultured_swine

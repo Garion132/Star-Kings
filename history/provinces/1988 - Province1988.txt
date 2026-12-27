@@ -1,12 +1,11 @@
-# 1988 - Province1988
+# 1988 - Turkana
 
 # County Title
-title = c_province1988
+title = c_turkana
 
 # Settlements
 max_settlements = 6
-b_barony1988` = tribal
-b_barony1988a = temple
+b_turkana = tribal
 
 # Misc
 culture = uncultured_swine

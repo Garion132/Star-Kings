@@ -1,12 +1,11 @@
-# 390 - Province0390
+# 390 - Prakith
 
 # County Title
-title = c_province0390
+title = c_prakith
 
 # Settlements
 max_settlements = 4
-b_barony0390` = tribal
-b_barony0390a = temple
+b_prakith = tribal
 
 # Misc
 culture = uncultured_swine

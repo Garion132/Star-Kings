@@ -1,12 +1,11 @@
-# 348 - Province0348
+# 348 - Baltizaar
 
 # County Title
-title = c_province0348
+title = c_baltizaar
 
 # Settlements
 max_settlements = 1
-b_barony0348` = tribal
-b_barony0348a = temple
+b_baltizaar = tribal
 
 # Misc
 culture = uncultured_swine

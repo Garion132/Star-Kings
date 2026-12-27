@@ -1,12 +1,11 @@
-# 1834 - Province1834
+# 1834 - Atchorb
 
 # County Title
-title = c_province1834
+title = c_atchorb
 
 # Settlements
 max_settlements = 5
-b_barony1834` = tribal
-b_barony1834a = temple
+b_atchorb = tribal
 
 # Misc
 culture = uncultured_swine

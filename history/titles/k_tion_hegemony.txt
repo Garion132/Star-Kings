@@ -13,3 +13,9 @@
 961.1.1 = {
 	holder = 118025
 }
+978.1.1={
+	liege = e_CIS
+}
+982.1.1={
+	liege = e_gal_republic
+}

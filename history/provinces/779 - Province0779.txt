@@ -1,12 +1,11 @@
-# 779 - Province0779
+# 779 - Chommell Minor
 
 # County Title
-title = c_province0779
+title = c_chommell_minor
 
 # Settlements
 max_settlements = 3
-b_barony0779` = tribal
-b_barony0779a = temple
+b_chommell_minor = tribal
 
 # Misc
 culture = uncultured_swine

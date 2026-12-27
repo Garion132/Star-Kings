@@ -1,15 +1,14 @@
-# 20 - Province0020
+# 20 - Pleknok
 
 # County Title
-title = c_province0020
+title = c_pleknok
 
 # Settlements
 max_settlements = 5
-b_barony0020` = tribal
-b_barony0020a = temple
+b_pleknok = tribal
 
 # Misc
-culture = uncultured_swine
+culture = paataatus
 religion = pagan
 
 # History

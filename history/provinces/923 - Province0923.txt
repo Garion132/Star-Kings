@@ -1,15 +1,14 @@
-# 923 - Province0923
+# 923 - Lakra
 
 # County Title
-title = c_province0923
+title = c_lakra
 
 # Settlements
 max_settlements = 3
-b_barony0923` = tribal
-b_barony0923a = temple
+b_lakra = tribal
 
 # Misc
-culture = uncultured_swine
+culture = lakran
 religion = pagan
 
 # History

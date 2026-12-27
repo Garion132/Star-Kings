@@ -1,14 +1,14 @@
-# 872 - Province0872
+# 872 - Hoxim
 
 # County Title
-title = c_province0872
+title = c_hoxim
 
 # Settlements
 max_settlements = 1
-b_barony0872` = tribal
+b_hoxim = tribal
 
 # Misc
-culture = uncultured_swine
+culture = agbui
 religion = pagan
 
 # History

@@ -1,15 +1,14 @@
-# 7 - Province0007
+# 7 - Nettehi
 
 # County Title
-title = c_province0007
+title = c_nettehi
 
 # Settlements
 max_settlements = 4
-b_barony0007` = tribal
-b_barony0007a = temple
+b_nettehi = tribal
 
 # Misc
-culture = uncultured_swine
+culture = paataatus
 religion = pagan
 
 # History

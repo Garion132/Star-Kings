@@ -1,15 +1,14 @@
-# 2007 - Province2007
+# 2007 - Minntooine
 
 # County Title
-title = c_province2007
+title = c_minntooine
 
 # Settlements
 max_settlements = 2
-b_barony2007` = tribal
-b_barony2007a = temple
+b_minntooine = tribal
 
 # Misc
-culture = uncultured_swine
+culture = quarren
 religion = pagan
 
 # History

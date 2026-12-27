@@ -1,12 +1,11 @@
-# 74 - Province0074
+# 74 - Ilum
 
 # County Title
-title = c_province0074
+title = c_ilum
 
 # Settlements
 max_settlements = 4
-b_barony0074` = tribal
-b_barony0074a = temple
+b_ilum = tribal
 
 # Misc
 culture = uncultured_swine

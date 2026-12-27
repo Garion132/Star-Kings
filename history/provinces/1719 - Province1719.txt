@@ -1,12 +1,11 @@
-# 1719 - Province1719
+# 1719 - Reltooine
 
 # County Title
-title = c_province1719
+title = c_reltooine
 
 # Settlements
 max_settlements = 1
-b_barony1719` = tribal
-b_barony1719a = temple
+b_reltooine = tribal
 
 # Misc
 culture = uncultured_swine

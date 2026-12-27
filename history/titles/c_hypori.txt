@@ -1,0 +1,8 @@
+967.1.1={
+	liege = k_techno_union
+	holder = 60691
+}
+998.1.1={
+	liege = k_zann_consortium
+	holder = 2400
+}

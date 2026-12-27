@@ -1,12 +1,11 @@
-# 781 - Province0781
+# 781 - Delaya
 
 # County Title
-title = c_province0781
+title = c_delaya
 
 # Settlements
 max_settlements = 3
-b_barony0781` = tribal
-b_barony0781a = temple
+b_delaya = tribal
 
 # Misc
 culture = uncultured_swine

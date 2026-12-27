@@ -1,12 +1,11 @@
-# 1855 - Province1855
+# 1855 - Hull's Star
 
 # County Title
-title = c_province1855
+title = c_hulls_star
 
 # Settlements
 max_settlements = 3
-b_barony1855` = tribal
-b_barony1855a = temple
+b_hulls_star = tribal
 
 # Misc
 culture = uncultured_swine

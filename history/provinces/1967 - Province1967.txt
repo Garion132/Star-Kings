@@ -1,12 +1,11 @@
-# 1967 - Province1967
+# 1967 - Refnar
 
 # County Title
-title = c_province1967
+title = c_refnar
 
 # Settlements
 max_settlements = 6
-b_barony1967` = tribal
-b_barony1967a = temple
+b_refnar = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,12 +1,11 @@
-# 1811 - Province1811
+# 1811 - Ession
 
 # County Title
-title = c_province1811
+title = c_ession
 
 # Settlements
 max_settlements = 2
-b_barony1811` = tribal
-b_barony1811a = temple
+b_ession = tribal
 
 # Misc
 culture = uncultured_swine

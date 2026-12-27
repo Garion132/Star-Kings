@@ -1,15 +1,14 @@
-# 1582 - Province1582
+# 1582 - Ruuria
 
 # County Title
-title = c_province1582
+title = c_ruuria
 
 # Settlements
 max_settlements = 1
-b_barony1582` = tribal
-b_barony1582a = temple
+b_ruuria = tribal
 
 # Misc
-culture = uncultured_swine
+culture = ruurian
 religion = pagan
 
 # History

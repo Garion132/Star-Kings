@@ -1,0 +1,10 @@
+983.1.1 = {
+	liege = d_seswenna_sector
+	holder = 51560
+}
+997.1.1={
+	holder = 52100
+}
+1000.1.1={
+	liege = "" #while remaining a part of the empire, Daala doesn't know its gone yet
+}

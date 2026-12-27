@@ -1,14 +1,14 @@
-# 2006 - Province2006
+# 2006 - Ruisto
 
 # County Title
-title = c_province2006
+title = c_ruisto
 
 # Settlements
 max_settlements = 1
-b_barony2006` = tribal
+b_ruisto = tribal
 
 # Misc
-culture = uncultured_swine
+culture = mon_calamari
 religion = pagan
 
 # History

@@ -1,12 +1,11 @@
-# 1754 - Province1754
+# 1754 - Yutusk
 
 # County Title
-title = c_province1754
+title = c_yutusk
 
 # Settlements
 max_settlements = 1
-b_barony1754` = tribal
-b_barony1754a = temple
+b_yutusk = tribal
 
 # Misc
 culture = uncultured_swine

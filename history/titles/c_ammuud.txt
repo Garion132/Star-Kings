@@ -1,0 +1,9 @@
+1.1.1={
+	liege = k_corporate_sector_authority
+}
+968.1.1={
+	holder = 52080
+}
+998.1.1={
+	holder = 52081
+}

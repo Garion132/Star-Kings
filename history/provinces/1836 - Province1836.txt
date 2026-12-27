@@ -1,12 +1,11 @@
-# 1836 - Province1836
+# 1836 - Kalla
 
 # County Title
-title = c_province1836
+title = c_kalla
 
 # Settlements
 max_settlements = 5
-b_barony1836` = tribal
-b_barony1836a = temple
+b_kalla = tribal
 
 # Misc
 culture = uncultured_swine

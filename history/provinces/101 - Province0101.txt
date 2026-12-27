@@ -1,15 +1,14 @@
-# 101 - Province0101
+# 101 - The Redoubt
 
 # County Title
-title = c_province0101
+title = c_the_redoubt
 
 # Settlements
 max_settlements = 4
-b_barony0101` = tribal
-b_barony0101a = temple
+b_the_redoubt = tribal
 
 # Misc
-culture = uncultured_swine
+culture = chiss
 religion = pagan
 
 # History

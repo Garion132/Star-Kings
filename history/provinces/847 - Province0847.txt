@@ -1,15 +1,15 @@
-# 847 - Province0847
+# 847 - Massoss
 
 # County Title
-title = c_province0847
+title = c_massoss
 
 # Settlements
 max_settlements = 3
-b_barony0847` = tribal
+b_massoss = tribal
 b_barony0847a = temple
 
 # Misc
-culture = uncultured_swine
+culture = chiss
 religion = pagan
 
 # History

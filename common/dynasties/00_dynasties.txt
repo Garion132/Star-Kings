@@ -103,7 +103,7 @@
 	culture="core_worlder"
 }
 27={
-	name="Amidala"
+	name="Naberrie"
 	culture="core_worlder"
 }
 28={
@@ -596,7 +596,7 @@
 }
 150={
 	name="Damask"
-	culture="Muun"
+	culture="muun"
 }
 151={
 	name="Tadrin"
@@ -757,4 +757,261 @@
 190 = {
 	name="Kopatha"
 	culture="bothan"
+}
+191 = {
+	name="Shild"
+	culture="core_worlder"
+}
+192 = {
+	name="Orgege"
+	culture="core_worlder"
+}
+193 = {
+	name="Skynx"
+	culture="ruurian"
+}
+194 = {
+	name="Meplin"
+	culture="core_worlder"
+}
+195 = {
+	name="Glayyd"
+	culture="core_worlder"
+}
+196 = {
+	name="Yovet"
+	culture="togruta"
+}
+197 = {
+	name="Brill"
+	culture="core_worlder"
+}
+198 = {
+	name="Gann"
+	culture="core_worlder"
+}
+199 = {
+	name="Yzu"
+	culture="core_worlder"
+}
+200 = {
+	name="Daala"
+	culture="core_worlder"
+}
+201 = {
+	name="Tagge-Faulken"
+	culture="core_worlder"
+}
+202 = {
+	name="Fertha"
+	culture="core_worlder"
+}
+203 = {
+	name="Sculdun"
+	culture="core_worlder"
+}
+204 = {
+	name="Vorn"
+	culture="core_worlder"
+}
+205 = {
+	name="Jax"
+	culture="core_worlder"
+}
+206 = {
+	name="Nolyds"
+	culture="core_worlder"
+}
+207 = {
+	name="Carivus"
+	culture="core_worlder"
+}
+208 = {
+	name="Fel"
+	culture="core_worlder"
+}
+209 = {
+	name="Vane"
+	culture="core_worlder"
+}
+210 = {
+	name="Rellow"
+	culture="core_worlder"
+}
+211 = {
+	name="Miatamia"
+	culture="diamala"
+}
+212 = {
+	name="Dx'ono"
+	culture="ishori"
+}
+213 = {
+	name="Wessel"
+	culture="core_worlder"
+}
+214 = {
+	name="Girawn"
+	culture="core_worlder"
+}
+215 = {
+	name="Concorkill"
+	culture="vurk"
+}
+216 = {
+	name="Kolina"
+	culture="mon_calamari"
+}
+217 = {
+	name="Urtya"
+	culture="mon_calamari"
+}
+218 = {
+	name="Ri"
+	culture="quarren"
+}
+219 = {
+	name="Pryce"
+	culture="core_worlder"
+}
+220 = {
+	name="Azadi"
+	culture="core_worlder"
+}
+221 = {
+	name="Dowmeia"
+	culture="quarren"
+}
+222 = {
+	name="Rotramel"
+	culture="mon_calamari"
+}
+223 = {
+	name="Ackbar"
+	culture="mon_calamari"
+}
+224 = {
+	name="Tapalo"
+	culture="core_worlder"
+}
+225 = {
+	name="Veruna"
+	culture="core_worlder"
+}
+226 = {
+	name="Mairayni"
+	culture="core_worlder"
+}
+227 = {
+	name="Soruna"
+	culture="core_worlder"
+}
+228 = {
+	name="Greejatus"
+	culture="core_worlder"
+}
+229 = {
+	name="Vancil"
+	culture="core_worlder"
+}
+230 = {
+	name="Panaka"
+	culture="core_worlder"
+}
+231 = {
+	name="Nass"
+	culture="gungan"
+}
+232 = {
+	name="Binks"
+	culture="gungan"
+}
+233 = {
+	name="Thule"
+	culture="core_worlder"
+}
+234 = {
+	name="Janren"
+	culture="core_worlder"
+}
+235 = {
+	name="Merricope"
+	culture="core_worlder"
+}
+236 = {
+	name="Gavrisom"
+	culture="calibop"
+}
+237 = {
+	name="Ventor"
+	culture="core_worlder"
+}
+238 = {
+	name="Metonae"
+	culture="core_worlder"
+}
+239 = {
+	name="Alderte"
+	culture="core_worlder"
+}
+240 = {
+	name="Omas"
+	culture="core_worlder"
+}
+241 = {
+	name="Warren"
+	culture="morellian"
+}
+242 = {
+	name="Ferrouz"
+	culture="core_worlder"
+}
+243 = {
+	name="Rha"
+	culture="core_worlder"
+}
+244 = {
+	name="Peacebringer"
+	culture="calian"
+}
+245 = {
+	name="Longknife"
+	culture="t_syriel"
+}
+246 = {
+	name="Stalgasin"
+	culture="geonosian"
+}
+247 = {
+	name="Zann"
+	culture="core_worlder"
+}
+248 = {
+	name="Dellso"
+	culture="geonosian"
+}
+249 = {
+	name="Gogum"
+	culture="geonosian"
+}
+
+300 = {
+	name="Skywalker"
+	culture="core_worlder"
+}
+301 = {
+	name="Jade"
+	culture="core_worlder"
+}
+302 = {
+	name="Solo"
+	culture="core_worlder"
+}
+303 = {
+	name="Sal"
+	culture="core_worlder"
+}
+304 = {
+	name="Sal-Solo"
+	culture="core_worlder"
 }

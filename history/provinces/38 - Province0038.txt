@@ -1,15 +1,15 @@
-# 38 - Province0038
+# 38 - Altiria/Anarris
 
 # County Title
-title = c_province0038
+title = c_altiria_anarris
 
 # Settlements
 max_settlements = 3
-b_barony0038` = tribal
-b_barony0038a = temple
+b_cerdana = tribal
+b_rastar = tribal
 
 # Misc
-culture = uncultured_swine
+culture = anarrian
 religion = pagan
 
 # History

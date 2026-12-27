@@ -1,12 +1,11 @@
-# 615 - Province0615
+# 615 - Phaeda
 
 # County Title
-title = c_province0615
+title = c_phaeda
 
 # Settlements
 max_settlements = 6
-b_barony0615` = tribal
-b_barony0615a = temple
+b_phaeda = tribal
 
 # Misc
 culture = uncultured_swine

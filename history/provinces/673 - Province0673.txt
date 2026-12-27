@@ -1,15 +1,14 @@
-# 673 - Province0673
+# 673 - Saclas
 
 # County Title
-title = c_province0673
+title = c_saclas
 
 # Settlements
 max_settlements = 1
-b_barony0673` = tribal
-b_barony0673a = temple
+b_saclas = tribal
 
 # Misc
-culture = uncultured_swine
+culture = ocsinin
 religion = pagan
 
 # History

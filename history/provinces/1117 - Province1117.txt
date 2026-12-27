@@ -1,12 +1,11 @@
-# 1117 - Province1117
+# 1117 - Cotellier
 
 # County Title
-title = c_province1117
+title = c_cotellier
 
 # Settlements
 max_settlements = 2
-b_barony1117` = tribal
-b_barony1117a = temple
+b_cotellier = tribal
 
 # Misc
 culture = uncultured_swine

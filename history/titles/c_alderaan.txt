@@ -1,6 +1,13 @@
 1.1.1 = {
-	liege = e_gal_republic
+	liege = d_alderaan_sector
+}
+961.1.1
+	holder = 2061
 }
 968.1.1 = {
-	holder = 2060
+	holder = 2382
+}
+1000.1.1={
+	holder = 0
+	liege = ""
 }

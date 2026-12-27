@@ -8,7 +8,7 @@ max_settlements = 4
 b_fadden = tribal
 
 # Misc
-culture = duro
+culture = duros
 religion = pagan
 
 # History

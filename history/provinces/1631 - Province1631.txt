@@ -1,15 +1,14 @@
-# 1631 - Province1631
+# 1631 - Tiss'sharl
 
 # County Title
-title = c_province1631
+title = c_tiss_sharl
 
 # Settlements
 max_settlements = 1
-b_barony1631` = tribal
-b_barony1631a = temple
+b_tiss_sharl = tribal
 
 # Misc
-culture = uncultured_swine
+culture = tiss_shar
 religion = pagan
 
 # History

@@ -1,12 +1,11 @@
-# 1116 - Province1116
+# 1116 - Ma'ar Shaddam
 
 # County Title
-title = c_province1116
+title = c_maar_shaddam
 
 # Settlements
 max_settlements = 4
-b_barony1116` = tribal
-b_barony1116a = temple
+b_maar_shaddam = tribal
 
 # Misc
 culture = uncultured_swine
