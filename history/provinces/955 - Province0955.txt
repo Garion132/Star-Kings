@@ -1,12 +1,11 @@
-# 955 - Province0955
+# 955 - Dravione
 
 # County Title
-title = c_province0955
+title = c_dravione
 
 # Settlements
 max_settlements = 3
-b_barony0955` = tribal
-b_barony0955a = temple
+b_dravione = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,12 +1,11 @@
-# 943 - Province0943
+# 943 - Kampe
 
 # County Title
-title = c_province0943
+title = c_kampe
 
 # Settlements
 max_settlements = 2
-b_barony0943` = tribal
-b_barony0943a = temple
+b_kampe = tribal
 
 # Misc
 culture = uncultured_swine

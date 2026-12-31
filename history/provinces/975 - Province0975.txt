@@ -1,15 +1,14 @@
-# 975 - Province0975
+# 975 - Oben
 
 # County Title
-title = c_province0975
+title = c_oben
 
 # Settlements
 max_settlements = 3
-b_barony0975` = tribal
-b_barony0975a = temple
+b_oben = tribal
 
 # Misc
-culture = uncultured_swine
+culture = yamrii
 religion = pagan
 
 # History

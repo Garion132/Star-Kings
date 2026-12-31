@@ -1,3 +1,9 @@
 1.1.1 = {
 	liege = d_outer_javin_company
 }
+1000.1.1={
+	liege = d_anoat_sector
+}
+1005.1.1={
+	liege = e_new_republic
+}

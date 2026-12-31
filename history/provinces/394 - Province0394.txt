@@ -1,12 +1,11 @@
-# 394 - Province0394
+# 394 - Dulin
 
 # County Title
-title = c_province0394
+title = c_dulin
 
 # Settlements
 max_settlements = 4
-b_barony0394` = tribal
-b_barony0394a = temple
+b_dulin = tribal
 
 # Misc
 culture = uncultured_swine

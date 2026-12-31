@@ -1,12 +1,11 @@
-# 506 - Province0506
+# 506 - Eamus
 
 # County Title
-title = c_province0506
+title = c_eamus
 
 # Settlements
 max_settlements = 1
-b_barony0506` = tribal
-b_barony0506a = temple
+b_eamus = tribal
 
 # Misc
 culture = uncultured_swine

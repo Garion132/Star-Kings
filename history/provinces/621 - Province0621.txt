@@ -1,12 +1,11 @@
-# 621 - Province0621
+# 621 - Nkllon
 
 # County Title
-title = c_province0621
+title = c_nkllon
 
 # Settlements
 max_settlements = 1
-b_barony0621` = tribal
-b_barony0621a = temple
+b_nkllon = tribal
 
 # Misc
 culture = uncultured_swine

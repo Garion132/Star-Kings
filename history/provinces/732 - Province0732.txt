@@ -1,12 +1,11 @@
-# 732 - Province0732
+# 732 - Hemei
 
 # County Title
-title = c_province0732
+title = c_hemei
 
 # Settlements
 max_settlements = 3
-b_barony0732` = tribal
-b_barony0732a = temple
+b_hemei = tribal
 
 # Misc
 culture = uncultured_swine

@@ -301,6 +301,18 @@
 		death=yes
 	}
 }
+51092 = {
+	name= "Diedrich" #
+	dynasty = 42 #Greyshade
+	religion = pagan
+	culture = core_worlder
+	959.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
 51100 = {
 	name= "Adonai" #
 	dynasty = 43 #Kryze
@@ -1228,6 +1240,41 @@
 	}
 	
 	991.1.1={
+		death=yes
+	}
+}
+51567 = {
+	name= "Sander"
+	dynasty = 268 #Delvardus
+	religion = pagan
+	culture = core_worlder
+	950.1.1={
+		birth=yes
+	}
+	971.1.1={
+		add_spouse = 51564
+	}
+	992.1.1={
+		effect = {
+			add_lover = 51568 #
+		}
+	}
+	1012.1.1={
+		death=yes
+	}
+}
+51568 = {
+	name= "Seledra-Zin"
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	976.1.1={
+		birth=yes
+	}
+	998.1.1={
+		add_trait = incapable
+	}
+	1012.1.1={
 		death=yes
 	}
 }
@@ -3117,3 +3164,251 @@
 		death=yes
 	}
 }
+55200 = {
+	name= "Iaco" # This man, THE Stark hyperspace war Stark
+	dynasty = 255 #Stark
+	religion = pagan
+	culture = core_worlder
+	diplomacy = 10
+	932.1.1={
+		birth=yes
+	}
+	997.2.5={
+		death=yes
+	}
+}
+55201 = {
+	name= "Arris" # 
+	dynasty = 256 #Rossum
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	933.1.1={
+		birth=yes
+	}
+	970.1.1={
+		add_spouse = 55200
+	}
+	985.1.1={
+		death=yes
+	}
+}
+55202 = {
+	name= "Iaclyn" # 
+	dynasty = 255 #Stark
+	religion = pagan
+	culture = core_worlder
+	mother = 55201
+	father = 55200
+	972.1.1={
+		birth=yes
+	}
+	997.2.1={
+		death = {
+			death_reason = death_murder
+			killer = 55200
+		}
+	}
+}
+55203 = {
+	name= "Elli" # 
+	dynasty = 255 #Stark
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	mother = 55201
+	father = 55200
+	real_father = 0
+	975.1.1={
+		birth=yes
+	}
+	997.1.2={
+		add_lover = 2431
+	}
+	997.2.1={
+		add_trait = bastard
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+55204 = {
+	name= "Dah'lis" # 
+	religion = pagan
+	culture = nautolan
+	female = yes
+	967.1.1={
+		birth=yes
+	}
+	986.1.1={
+		add_spouse = 55200
+	}
+	997.1.1={
+		death = {
+			death_reason = death_murder
+			killer = 55202
+		}
+	}
+}
+55210 = {
+	name= "Dominic" # 
+	dynasty = 261 #Raynor
+	religion = pagan
+	culture = core_worlder
+	952.1.1={
+		birth=yes
+	}
+	989.1.1={
+		add_spouse = 55211
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+55211 = {
+	name= "Ymile" # 
+	religion = pagan
+	culture = core_worlder
+	968.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+55220 = {
+	name= "Master-Com" # 
+	religion = pagan
+	culture = droid
+	916.1.1={
+		birth=yes
+	}
+	1200.1.1={
+		death=yes
+	}
+}
+55230 = {
+	name= "Ellisa" # 
+	dynasty = 266 #Shallence
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	938.1.1={
+		birth=yes
+	}
+	1007.1.1={
+		death=yes
+	}
+}
+55240 = {
+	name= "Ubrik" # 
+	dynasty = 267 #Adelhard
+	religion = pagan
+	culture = core_worlder
+	958.1.1={
+		birth=yes
+	}
+	1005.1.1={
+		death=yes
+	}
+}
+55250 = {
+	name= "Ivan" # 
+	dynasty = 269 #Cronus
+	religion = pagan
+	culture = core_worlder
+	974.1.1={
+		birth=yes
+	}
+	1012.11.1={
+		death=yes
+	}
+}
+55260 = {
+	name= "Villis" # 
+	dynasty = 270 #Andal
+	religion = pagan
+	culture = core_worlder
+	961.1.1={
+		birth=yes
+	}
+	1030.11.1={
+		death=yes
+	}
+}
+55270 = {
+	name= "Gendal" # 
+	dynasty = 271 #Delan
+	religion = pagan
+	culture = core_worlder
+	937.1.1={
+		birth=yes
+	}
+	981.9.1={
+		death=yes
+	}
+}
+55271 = {
+	name= "Kolor" # 
+	dynasty = 271 #Delan
+	religion = pagan
+	culture = core_worlder
+	father = 55270
+	961.1.1={
+		birth=yes
+	}
+	1030.11.1={
+		death=yes
+	}
+}
+55280 = {
+	name= "Boganni" # 
+	dynasty = 276 #Hrul
+	religion = pagan
+	culture = core_worlder
+	female = yes
+	941.1.1={
+		birth=yes
+	}
+	1030.9.1={
+		death=yes
+	}
+}
+55290 = {
+	name= "Vilardo"
+	dynasty = 277 #Kaine
+	religion = pagan
+	culture = core_worlder
+	919.1.1={
+		birth=yes
+	}
+	967.1.1={
+		death=yes
+	}
+}
+55291 = {
+	name= "Ardus" # Penastar Ardus Kaine
+	dynasty = 277 #Kaine
+	religion = pagan
+	culture = core_worlder
+	father = 55290
+	946.1.1={
+		birth=yes
+	}
+	1010.1.1={
+		death=yes
+	}
+}
+55300 = {
+	name= "Merno"
+	dynasty = 285 #Blask
+	religion = pagan
+	culture = core_worlder
+	943.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+

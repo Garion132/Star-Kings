@@ -1,12 +1,11 @@
-# 438 - Province0438
+# 438 - Lialic
 
 # County Title
-title = c_province0438
+title = c_lialic
 
 # Settlements
 max_settlements = 4
-b_barony0438` = tribal
-b_barony0438a = temple
+b_lialic = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,12 +1,11 @@
-# 709 - Province0709
+# 709 - Echnos
 
 # County Title
-title = c_province0709
+title = c_echnos
 
 # Settlements
 max_settlements = 3
-b_barony0709` = tribal
-b_barony0709a = temple
+b_echnos = tribal
 
 # Misc
 culture = uncultured_swine

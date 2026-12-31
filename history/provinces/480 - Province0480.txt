@@ -1,12 +1,11 @@
-# 480 - Province0480
+# 480 - Dulvoyinn
 
 # County Title
-title = c_province0480
+title = c_dulvoyinn
 
 # Settlements
 max_settlements = 2
-b_barony0480` = tribal
-b_barony0480a = temple
+b_dulvoyinn = tribal
 
 # Misc
 culture = uncultured_swine

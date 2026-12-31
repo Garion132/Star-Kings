@@ -4,4 +4,14 @@
 959.1.1 = {
 	holder = 51640
 }
-
+978.1.1={
+	liege = e_CIS
+}
+981.1.1={
+	holder = 55260
+	liege = e_gal_republic
+}
+1004.1.1={
+	liege = e_new_republic
+	holder = 51642
+}

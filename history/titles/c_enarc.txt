@@ -1,3 +1,16 @@
-1.1.1 = {
+650.1.1 = {
 	liege = k_trade_federation
+}
+963.1.1={
+	holder = 10043
+}
+981.9.1={
+	liege = d_trade_federation_resistance
+}
+981.11.27={
+	holder = 0
+	liege = k_trade_federation
+}
+1000.1.1={
+	liege = e_gal_republic
 }

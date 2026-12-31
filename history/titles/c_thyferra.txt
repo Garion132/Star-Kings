@@ -10,7 +10,7 @@
 979.1.1={
 	liege = d_xucphra_corporation
 }
-1003.1.1={
+1007.7.1={
 	holder = 2211
 }
 1009.1.1={

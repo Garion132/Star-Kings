@@ -1,0 +1,6 @@
+1.1.1={
+	liege = d_dynali_sector
+}
+968.1.1={
+	holder = 55280
+}

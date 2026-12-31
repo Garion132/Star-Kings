@@ -1,15 +1,14 @@
-# 536 - Province0536
+# 536 - Khomm
 
 # County Title
-title = c_province0536
+title = c_khomm
 
 # Settlements
 max_settlements = 1
-b_barony0536` = tribal
-b_barony0536a = temple
+b_khomm = tribal
 
 # Misc
-culture = uncultured_swine
+culture = khommite
 religion = pagan
 
 # History

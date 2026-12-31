@@ -1,12 +1,11 @@
-# 645 - Province0645
+# 645 - Shulxi
 
 # County Title
-title = c_province0645
+title = c_shulxi
 
 # Settlements
 max_settlements = 1
-b_barony0645` = tribal
-b_barony0645a = temple
+b_shulxi = tribal
 
 # Misc
 culture = uncultured_swine

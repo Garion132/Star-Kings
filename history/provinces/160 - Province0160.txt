@@ -1,11 +1,11 @@
-# 160 - Province0160
+# 160 - Parshoone
 
 # County Title
-title = c_province0160
+title = c_parshoone
 
 # Settlements
 max_settlements = 2
-b_barony0160` = tribal
+b_parshoone = tribal
 
 # Misc
 culture = uncultured_swine

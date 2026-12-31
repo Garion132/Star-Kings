@@ -1,12 +1,11 @@
-# 547 - Province0547
+# 547 - Crystan
 
 # County Title
-title = c_province0547
+title = c_crystan
 
 # Settlements
 max_settlements = 5
-b_barony0547` = tribal
-b_barony0547a = temple
+b_crystan = tribal
 
 # Misc
 culture = uncultured_swine

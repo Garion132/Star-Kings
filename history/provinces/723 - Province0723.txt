@@ -1,12 +1,11 @@
-# 723 - Province0723
+# 723 - Sestria
 
 # County Title
-title = c_province0723
+title = c_sestria
 
 # Settlements
 max_settlements = 3
-b_barony0723` = tribal
-b_barony0723a = temple
+b_sestria = tribal
 
 # Misc
 culture = uncultured_swine

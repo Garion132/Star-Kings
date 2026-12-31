@@ -1,12 +1,11 @@
-# 567 - Province0567
+# 567 - Frego
 
 # County Title
-title = c_province0567
+title = c_frego
 
 # Settlements
 max_settlements = 1
-b_barony0567` = tribal
-b_barony0567a = temple
+b_frego = tribal
 
 # Misc
 culture = uncultured_swine

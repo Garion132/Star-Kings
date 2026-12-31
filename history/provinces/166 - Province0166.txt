@@ -1,15 +1,14 @@
-# 166 - Province0166
+# 166 - Guiteica
 
 # County Title
-title = c_province0166
+title = c_guiteica
 
 # Settlements
 max_settlements = 5
-b_barony0166` = tribal
-b_barony0166a = temple
+b_guiteica = tribal
 
 # Misc
-culture = uncultured_swine
+culture = bitthaevrian
 religion = pagan
 
 # History

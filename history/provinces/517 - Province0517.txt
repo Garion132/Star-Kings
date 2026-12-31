@@ -1,12 +1,11 @@
-# 517 - Province0517
+# 517 - Janara
 
 # County Title
-title = c_province0517
+title = c_janara
 
 # Settlements
 max_settlements = 4
-b_barony0517` = tribal
-b_barony0517a = temple
+b_janara = tribal
 
 # Misc
 culture = uncultured_swine

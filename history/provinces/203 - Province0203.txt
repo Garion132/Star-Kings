@@ -1,12 +1,11 @@
-# 203 - Province0203
+# 203 - Taspir
 
 # County Title
-title = c_province0203
+title = c_taspir
 
 # Settlements
 max_settlements = 2
-b_barony0203` = tribal
-b_barony0203a = temple
+b_taspir = tribal
 
 # Misc
 culture = uncultured_swine

@@ -825,6 +825,18 @@
 		death=yes
 	}
 }
+60361 = {
+	name= "Skijid" 
+	dynasty = 260 #Vrescot
+	religion = pagan
+	culture = j_feh
+	921.1.1={
+		birth=yes
+	}
+	967.1.1={
+		death=yes
+	}
+}
 60370 = {
 	name= "Nar-Somo-Dali" 
 	#dynasty = 
@@ -2009,6 +2021,305 @@
 		birth=yes
 	}
 	1030.9.1={
+		death=yes
+	}
+}
+60700 = {
+	name= "Doffen"
+	dynasty = 258 #Gaitag
+	religion = pagan
+	culture = qiraash 
+	900.1.1={
+		birth=yes
+	}
+	972.7.1={
+		death=yes
+	}
+}
+60701 = {
+	name= ""
+	dynasty = 258 #Gaitag
+	religion = pagan
+	culture = qiraash
+	father = 60700
+	921.1.1={
+		birth=yes
+	}
+	999.7.1={
+		death=yes
+	}
+}
+60702 = {
+	name= "Qimberly"
+	dynasty = 259 #Gaitag-Delio
+	religion = pagan
+	culture = qiraash 
+	mother = 60701
+	female = yes
+	949.1.1={
+		birth=yes
+	}
+	1030.7.1={
+		death=yes
+	}
+}
+60710 = {
+	name= "Kelek"
+	#dynasty = 
+	religion = pagan
+	culture = tefaun 
+	female = yes
+	945.1.1={
+		birth=yes
+	}
+	968.1.1={
+		give_nickname = nick_the_insensate
+	}
+	1004.7.1={
+		death=yes
+	}
+}
+60720 = {
+	name= "Cody"
+	dynasty = 262 #Sunn-Childe
+	religion = pagan
+	culture = jaswik 
+	949.1.1={
+		birth=yes
+	}
+	1003.1.1={
+		death=yes
+	}
+}
+60730 = {
+	name= "Bunji"
+	religion = pagan
+	culture = zambarti 
+	967.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+60740 = {
+	name= "Ozz"
+	religion = pagan
+	culture = ugnaught
+	add_trait = immortal
+	853.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+60750 = {#Grevious
+	name= "Qymaen"
+	dynasty = 272 #jai Sheelal
+	religion = pagan
+	culture = kaleesh
+	940.1.1={
+		birth=yes
+	}
+	960.1.1={
+		add_spouse = 60751
+	}
+	969.2.1={
+		give_nickname = nick_grevious
+	}
+	981.6.1={
+		death={
+			death_reason=death_battle
+			#killer = #Obiwan
+		}
+	}
+}
+60751 = {
+	name= "Ronderu"
+	dynasty = 273 #lij Kummar
+	religion = pagan
+	culture = kaleesh
+	female = yes
+	940.1.1={
+		birth=yes
+	}
+	969.2.1={
+		death={
+			death_reason=death_battle
+		}
+	}
+}
+60752 = {
+	name= "Bentilais"
+	dynasty = 274 #san Sk'ar
+	religion = pagan
+	culture = kaleesh
+	940.1.1={
+		birth=yes
+	}
+	1003.1.1={
+		death={
+			death_reason=death_battle
+			#killer = #Chewie
+		}
+	}
+}
+60760 = {
+	name= "Catharius"
+	dynasty = 275 #Tavier
+	religion = pagan
+	culture = kaleesh
+	940.1.1={
+		birth=yes
+	}
+	1020.6.1={
+		death=yes
+	}
+}
+60770 = {
+	name= "Suribran"
+	dynasty = 283 #Tu
+	religion = pagan
+	culture = ishi_tib
+	921.1.1={
+		birth=yes
+	}
+	979.4.15={
+		death = {
+			death_reason = death_execution_beheading #
+			killer = 1012 # Count Dooku
+		}
+	}
+}
+60771 = {#ex-jedi
+	name= "Sora"
+	dynasty = 284 #Bulq
+	religion = pagan
+	culture = weequay
+	940.1.1={
+		birth=yes
+	}
+	981.6.1={
+		death=yes
+	}
+}
+60780 = {
+	name= "Wwebyls"
+	religion = pagan
+	culture = yn
+	940.1.1={
+		birth=yes
+	}
+	1050.6.1={
+		death=yes
+	}
+}
+60790 = {
+	name= ""
+	dynasty = 286 #Vos
+	religion = pagan
+	culture = kiffar
+	858.1.1={
+		birth=yes
+	}
+	927.6.1={
+		death=yes
+	}
+}
+60791 = {
+	name= ""
+	dynasty = 286 #Vos
+	religion = pagan
+	culture = kiffar
+	father = 60790
+	881.1.1={
+		birth=yes
+	}
+	934.1.1={
+		death=yes
+	}
+}
+60792 = {
+	name= ""
+	dynasty = 286 #Vos
+	religion = pagan
+	culture = kiffar
+	father = 60790
+	884.1.1={
+		birth=yes
+	}
+	1050.6.1={
+		death=yes
+	}
+}
+60793 = {
+	name= "Kurlin"
+	dynasty = 286 #Vos
+	religion = pagan
+	culture = kiffar
+	father = 60791
+	903.1.1={
+		birth=yes
+	}
+	940.6.1={
+		death=yes
+	}
+}
+60794 = {
+	name= "Tinté"
+	dynasty = 286 #Vos
+	religion = pagan
+	culture = kiffar
+	father = 60791
+	female = yes
+	907.1.1={
+		birth=yes
+	}
+	978.6.1={
+		death = {
+			death_reason = death_murder #
+			killer = 60797 # Quinlan Vos
+		}
+	}
+}
+60795 = {
+	name= "Quian"
+	dynasty = 286 #Vos
+	religion = pagan
+	culture = kiffar
+	father = 60792
+	female = yes
+	884.1.1={
+		birth=yes
+	}
+	1050.6.1={
+		death=yes
+	}
+}
+60796 = {
+	name= "Pethros"
+	dynasty = 286 #Vos
+	religion = pagan
+	culture = kiffar
+	884.1.1={
+		birth=yes
+	}
+	1050.6.1={
+		death=yes
+	}
+}
+60797 = {
+	name= "Quinlan"
+	dynasty = 286 #Vos
+	religion = pagan
+	culture = kiffar
+	father = 60796
+	mother = 60795
+	943.1.1={
+		birth=yes
+	}
+	1030.1.1={
 		death=yes
 	}
 }

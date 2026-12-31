@@ -1,12 +1,11 @@
-# 518 - Province0518
+# 518 - Ketal
 
 # County Title
-title = c_province0518
+title = c_ketal
 
 # Settlements
 max_settlements = 1
-b_barony0518` = tribal
-b_barony0518a = temple
+b_ketal = tribal
 
 # Misc
 culture = uncultured_swine

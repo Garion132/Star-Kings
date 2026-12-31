@@ -1,0 +1,10 @@
+900.1.1={
+	liege = e_gal_republic
+}
+1004.1.1={
+	liege = k_zero_command
+	holder = 2470
+}
+1012.1.1 = {
+	holder = 0
+}

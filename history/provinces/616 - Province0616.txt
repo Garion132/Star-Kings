@@ -1,11 +1,10 @@
-# 616 - Province0616
+# 616 - Laertos
 
 # County Title
-title = c_province0616
-
+title = c_laertos
 # Settlements
 max_settlements = 1
-b_barony0616` = tribal
+b_laertos = tribal
 
 # Misc
 culture = uncultured_swine

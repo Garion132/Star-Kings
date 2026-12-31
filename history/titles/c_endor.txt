@@ -12,6 +12,7 @@
 }
 1003.1.1={
 	liege = e_gal_republic
+	clear_tribute_suzerain = yes
 }
 1004.1.1={
 	liege = e_new_republic

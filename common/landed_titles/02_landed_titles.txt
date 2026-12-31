@@ -34,6 +34,16 @@ e_new_republic = {
 	
 }
 
+e_CIS = {
+	color={ 21 21 95 }
+	color2={ 5 104 179 }	
+	
+	#capital = 0485
+	primary = yes
+	short_name = yes
+	
+}
+
 e_gal_republic = {
 	color={ 130 20 50 }
 	color2={ 200 0 0 }
@@ -1388,6 +1398,230 @@ e_gal_republic = {
 					
 				}
 			}
+			c_eamus = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_eamus = {
+					
+				}
+			}
+			c_plexis = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_plexis = {
+					
+				}
+			}
+			c_steelious = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_steelious = {
+					
+				}
+			}
+			c_yarrv = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_yarrv = {
+					
+				}
+			}
+			c_frego = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_frego = {
+					
+				}
+			}
+		}
+		d_shulxin_sector ={ #unnamed
+			color={ 79 157 181 }
+			color2={ 255 255 255 }
+			
+			c_azbrian = {
+				color={ 15 154 71 }
+				color2={ 255 255 255 }
+				
+				b_azbrian = {
+					
+				}
+			}
+			c_shulxi = {
+				color={ 15 154 71 }
+				color2={ 255 255 255 }
+				
+				b_shulxi = {
+					
+				}
+			}
+			c_lujo = {
+				color={ 15 154 71 }
+				color2={ 255 255 255 }
+				
+				b_lujo = {
+					
+				}
+			}
+		}
+		d_testarr_sector ={
+			color={ 79 157 181 }
+			color2={ 255 255 255 }
+			
+			c_sestria = {
+				color={ 15 154 71 }
+				color2={ 255 255 255 }
+				
+				b_sestria = {
+					
+				}
+			}
+			c_andara = {
+				color={ 15 154 71 }
+				color2={ 255 255 255 }
+				
+				b_andara = {
+					
+				}
+			}
+			c_lansono = {
+				color={ 15 154 71 }
+				color2={ 255 255 255 }
+				
+				b_lansono = {
+					
+				}
+			}
+		}
+		d_emmo_sector ={
+			color={ 79 157 181 }
+			color2={ 255 255 255 }
+			
+			c_kobaria = {
+				color={ 15 154 71 }
+				color2={ 255 255 255 }
+				
+				b_kobaria = {
+					
+				}
+			}
+			c_danteel = {
+				color={ 15 154 71 }
+				color2={ 255 255 255 }
+				
+				b_danteel = {
+					
+				}
+			}
+		}
+		d_balosar_sector ={
+			color={ 79 157 181 }
+			color2={ 255 255 255 }
+			
+			c_balosar= {
+				color={ 15 154 71 }
+				color2={ 255 255 255 }
+				
+				b_balosar = {
+					
+				}
+			}
+			c_gama = {
+				color={ 15 154 71 }
+				color2={ 255 255 255 }
+				
+				b_gama = {
+					
+				}
+			}
+		}
+		d_fulcrim_sector ={ #unnamed
+			color={ 79 157 181 }
+			color2={ 255 255 255 }
+			
+			c_chamm= {
+				color={ 15 154 71 }
+				color2={ 255 255 255 }
+				
+				b_chamm = {
+					
+				}
+			}
+			c_shumogi = {
+				color={ 15 154 71 }
+				color2={ 255 255 255 }
+				
+				b_shumogi = {
+					
+				}
+			}
+			c_hemei = {
+				color={ 15 154 71 }
+				color2={ 255 255 255 }
+				
+				b_hemei = {
+					
+				}
+			}
+		}
+		d_parmorak_sector ={
+			color={ 79 157 181 }
+			color2={ 255 255 255 }
+			
+			c_karvoss = {
+				color={ 15 154 71 }
+				color2={ 255 255 255 }
+				
+				b_karvoss = {
+					
+				}
+			}
+		}
+		d_lettow_sector ={ #unnamed
+			color={ 79 157 181 }
+			color2={ 255 255 255 }
+			
+			c_lettow = {
+				color={ 15 154 71 }
+				color2={ 255 255 255 }
+				
+				b_lettow = {
+					
+				}
+			}
+			c_columus = {
+				color={ 15 154 71 }
+				color2={ 255 255 255 }
+				
+				b_columus = {
+					
+				}
+			}
+		}
+		d_cortinan_sector ={ #unnamed
+			color={ 79 157 181 }
+			color2={ 255 255 255 }
+			
+			c_cortina = {
+				color={ 15 154 71 }
+				color2={ 255 255 255 }
+				
+				b_cortina = {
+					
+				}
+			}
+			c_thebeon = {
+				color={ 15 154 71 }
+				color2={ 255 255 255 }
+				
+				b_thebeon = {
+					
+				}
+			}
 		}
 	}
 	k_deep_core={
@@ -1539,6 +1773,14 @@ e_gal_republic = {
 					
 				}
 			}
+			c_kampe = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_kampe = {
+					
+				}
+			}
 		}
 		d_sector_5={#shadow hand
 			color={ 254 133 2 }
@@ -1565,6 +1807,67 @@ e_gal_republic = {
 				color2={ 255 255 255 }
 				
 				b_byss = {
+					
+				}
+			}
+		}
+		d_constancian={#unnamed
+			color={ 254 133 2 }
+			color2={ 255 255 255 }
+			
+			c_crystan = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_crystan = {
+					
+				}
+			}
+			c_khomm = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_khomm = {
+					
+				}
+			}
+			c_dulvoyinn = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_dulvoyinn = {
+					
+				}
+			}
+			c_constancia = {
+				color={ 238 27 36 }
+				color2={ 255 255 255 }
+				
+				b_constancia = {
+					
+				}
+			}
+			c_lialic = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_lialic = {
+					
+				}
+			}
+			c_zamael = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_zamael = {
+					
+				}
+			}
+			c_kalist = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_kalist = {
 					
 				}
 			}
@@ -6674,6 +6977,14 @@ e_gal_republic = {
 					
 				}
 			}
+			c_parshoone = {
+				color={ 100 20 2 }
+				color2={ 255 255 255 }
+				
+				b_parshoone = {
+					
+				}
+			}
 		}
 		d_quelii_sector = {
 			color={ 206 161 161 }
@@ -6927,6 +7238,14 @@ e_gal_republic = {
 				color2={ 255 255 255 }
 				
 				b_ord_mantell = {
+					
+				}
+			}
+			c_jubille_wheel = {
+				color={ 100 20 2 }
+				color2={ 255 255 255 }
+				
+				b_jubille_wheel = {
 					
 				}
 			}
@@ -8259,6 +8578,73 @@ e_gal_republic = {
 				}
 			}
 		}
+		d_kadok_regions = {
+			color={ 221 224 78 }
+			color2={ 255 255 255 }
+			
+			c_guiteica = {
+				color={ 221 224 78 }
+				color2={ 255 255 255 }
+				
+				b_guiteica = {
+					
+				}
+			}
+			
+			c_kalee = {
+				color={ 221 224 78 }
+				color2={ 255 255 255 }
+				
+				b_kalee = {
+					
+				}
+			}
+			c_huk = {
+				color={ 221 224 78 }
+				color2={ 255 255 255 }
+				
+				b_huk = {
+					
+				}
+			}
+			c_oben = {
+				color={ 221 224 78 }
+				color2={ 255 255 255 }
+				
+				b_oben = {
+					
+				}
+			}
+			c_tovarskl = {
+				color={ 221 224 78 }
+				color2={ 255 255 255 }
+				
+				b_tovarskl = {
+					
+				}
+			}
+		}
+		d_dynali_sector = {
+			color={ 221 224 78 }
+			color2={ 255 255 255 }
+			
+			c_ord_thoden = {
+				color={ 221 224 78 }
+				color2={ 255 255 255 }
+				
+				b_ord_thoden = {
+					
+				}
+			}
+			c_taspir = {
+				color={ 221 224 78 }
+				color2={ 255 255 255 }
+				
+				b_taspir = {
+					
+				}
+			}
+		}
 
 	}
 	k_cassandran_worlds = {
@@ -8569,6 +8955,38 @@ e_gal_republic = {
 				color2={ 255 255 255 }
 				
 				b_thape = {
+					
+				}
+			}
+			c_arbular = {
+				color={ 100 20 2 }
+				color2={ 255 255 255 }
+				
+				b_arbular = {
+					
+				}
+			}
+			c_horos = {
+				color={ 100 20 2 }
+				color2={ 255 255 255 }
+				
+				b_horos = {
+					
+				}
+			}
+			c_raquish = {
+				color={ 100 20 2 }
+				color2={ 255 255 255 }
+				
+				b_raquish = {
+					
+				}
+			}
+			c_secundus_ando = {
+				color={ 124 144 188 }
+				color2={ 255 255 255 }
+				
+				b_secundus_ando = {
 					
 				}
 			}
@@ -11888,14 +12306,6 @@ e_gal_republic = {
 					
 				}
 			}
-			c_tasariq = {
-				color={ 254 133 2 }
-				color2={ 255 255 255 }
-				
-				b_tasariq = {
-					
-				}
-			}
 		}
 		d_guagenian_sector ={
 			color={ 79 157 181 }
@@ -11914,6 +12324,62 @@ e_gal_republic = {
 				color2={ 255 255 255 }
 				
 				b_jandur = {
+					
+				}
+			}
+			c_tasariq = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_tasariq = {
+					
+				}
+			}
+			c_shasfath = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_shasfath = {
+					
+				}
+			}
+			c_k_taktaxka = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_k_taktaxka = {
+					
+				}
+			}
+			c_trevura = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_trevura = {
+					
+				}
+			}
+			c_pa_tho = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_pa_tho = {
+					
+				}
+			}
+			c_fennesa = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_fennesa = {
+					
+				}
+			}
+			c_yn = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_yn = {
 					
 				}
 			}
@@ -12250,6 +12716,127 @@ e_gal_republic = {
 				color2={ 255 255 255 }
 				
 				b_lequabis = {
+					
+				}
+			}
+		}
+		d_parnabe_sector ={
+			color={ 79 157 181 }
+			color2={ 255 255 255 }
+			
+			c_qat_chrystac = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_qat_chrystac = {
+					
+				}
+			}
+		}
+		d_rocantor_sector ={
+			color={ 79 157 181 }
+			color2={ 255 255 255 }
+			
+			c_rainos_cluster = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_rainos_cluster = {
+					
+				}
+			}
+		}
+		d_alchenaut_sector ={
+			color={ 79 157 181 }
+			color2={ 255 255 255 }
+			
+			c_pendarr = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_pendarr = {
+					
+				}
+			}
+			c_nkllon = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_nkllon = {
+					
+				}
+			}
+			c_ord_vaug = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_ord_vaug = {
+					
+				}
+			}
+		}
+		d_hadar_sector ={
+			color={ 79 157 181 }
+			color2={ 255 255 255 }
+			
+			c_tibrin = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_tibrin = {
+					
+				}
+			}
+			c_echnos = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_echnos = {
+					
+				}
+			}
+		}
+		d_kiffu_sector ={
+			color={ 79 157 181 }
+			color2={ 255 255 255 }
+			
+			c_kiffu = {
+				color={ 234 214 2 }
+				color2={ 255 255 255 }
+				
+				b_kiffu = {
+					
+				}
+			}
+			c_janara = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_janara = {
+					
+				}
+			}
+			c_dulin = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_dulin = {
+					
+				}
+			}
+			c_ketal = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_ketal = {
+					
+				}
+			}
+			c_laertos = {
+				color={ 254 133 2 }
+				color2={ 255 255 255 }
+				
+				b_laertos = {
 					
 				}
 			}
@@ -14469,6 +15056,30 @@ e_gal_republic = {
 					
 				}
 			}
+			c_amarin = {
+				color={ 92 101 165 }
+				color2={ 255 255 255 }
+				
+				b_amarin = {
+					
+				}
+			}
+			c_dravione = {
+				color={ 92 101 165 }
+				color2={ 255 255 255 }
+				
+				b_dravione = {
+					
+				}
+			}
+			c_embaril = {
+				color={ 92 101 165 }
+				color2={ 255 255 255 }
+				
+				b_embaril = {
+					
+				}
+			}
 		}
 		d_tion_hegemony = {
 			color={ 63 132 158 }
@@ -14732,6 +15343,14 @@ e_gal_republic = {
 				color2={ 255 255 255 }
 				
 				b_algor = {
+					
+				}
+			}
+			c_argai = {
+				color={ 221 224 78 }
+				color2={ 255 255 255 }
+				
+				b_argai = {
 					
 				}
 			}
@@ -16207,7 +16826,7 @@ d_galactic_spice_mining_guild = {
 	color = { 171 138 79 }
 }
 d_spiverelda = {
-	color = { 171 138 79 }
+	color = { 208 87 121 }
 }
 d_andoan_free_colonies = {
 	color = { 171 138 79 }
@@ -16455,19 +17074,42 @@ d_calian_confederacy = {
 d_twelve_tribes_of_tsyriel = {
 	color={ 200 171 234 }
 }
-e_CIS = {
-	color={ 21 21 95 }
-	color2={ 5 104 179 }	
-	
-	#capital = 0485
-	primary = yes
-	short_name = yes
-	
+k_stark_commercial_combine = {
+	color={ 200 171 234 }
+}
+d_jaminere_marches = {
+	color={ 200 171 234 }
+}
+d_pendarran_warriors = {
+	color={ 109 196 255 }
+}
+d_huk_warlords = {
+	color={ 200 171 234 }
+}
+d_columi_enclave = {
+	color={ 200 171 234 }
 }
 
 #CIS Holdouts
 d_dellso_holdouts = {
-	color={ 200 171 234 }
+	color={ 21 21 95 }
+}
+d_trade_federation_resistance = {
+	color={ 21 21 95 }
+}
+d_sy_myrthian_insurrection = {
+	color={ 21 21 95 }
+}
+
+#Imperial Succesor States
+k_eriadu_authority = {
+	color={ 136 136 136 }
+}
+e_pentastar = {
+	color={ 1 137 180 }
+}
+k_zero_command = {
+	color={ 50 132 128 }
 }
 
 #pirates
@@ -16509,6 +17151,12 @@ d_oasis_privateers = {
 }
 k_zann_consortium = {
 	color={ 255 119 1 }
+}
+d_zenowai = {
+	color={ 64 64 64 }
+}
+d_cobal = {
+	color={ 64 64 64 }
 }
 
 e_gal_empire = {

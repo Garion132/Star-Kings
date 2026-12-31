@@ -1,12 +1,11 @@
-# 956 - Province0956
+# 956 - Argai
 
 # County Title
-title = c_province0956
+title = c_argai
 
 # Settlements
 max_settlements = 3
-b_barony0956` = tribal
-b_barony0956a = temple
+b_argai = tribal
 
 # Misc
 culture = uncultured_swine

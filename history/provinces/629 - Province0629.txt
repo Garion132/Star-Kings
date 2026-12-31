@@ -1,12 +1,11 @@
-# 629 - Province0629
+# 629 - Rainos Cluster
 
 # County Title
-title = c_province0629
+title = c_rainos_cluster
 
 # Settlements
 max_settlements = 3
-b_barony0629` = tribal
-b_barony0629a = temple
+b_rainos_cluster = tribal
 
 # Misc
 culture = uncultured_swine

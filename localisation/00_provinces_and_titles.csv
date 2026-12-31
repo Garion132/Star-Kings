@@ -169,7 +169,7 @@ PROV168;Brodo Asogi;Brodo Asogi;Brodo Asogi;;Brodo Asogi;;;;;;;;;x
 PROV169;Aeten;Aeten;Aeten;;Aeten;;;;;;;;;x
 PROV170;Halm;Halm;Halm;;Halm;;;;;;;;;x
 PROV171;Keskin;Keskin;Keskin;;Keskin;;;;;;;;;x
-PROV172;Tovarski;Tovarski;Tovarski;;Tovarski;;;;;;;;;x
+PROV172;Tovarskl;Tovarskl;Tovarskl;;Tovarskl;;;;;;;;;x
 PROV173;Keitum;Keitum;Keitum;;Keitum;;;;;;;;;x
 PROV174;Vaced;Vaced;Vaced;;Vaced;;;;;;;;;x
 PROV175;Montitia;Montitia;Montitia;;Montitia;;;;;;;;;x
@@ -932,19 +932,19 @@ PROV931;Haruun Kal;Haruun Kal;Haruun Kal;;Haruun Kal;;;;;;;;;x
 PROV932;Darknell;Darknell;Darknell;;Darknell;;;;;;;;;x
 PROV933;Loronar;Loronar;Loronar;;Loronar;;;;;;;;;x
 PROV934;Xorrn;Xorrn;Xorrn;;Xorrn;;;;;;;;;x
-PROV935;Province0935;Province0935;Province0935;;Province0935;;;;;;;;;x
+PROV935;Yarrv;Yarrv;Yarrv;;Yarrv;;;;;;;;;x
 PROV936;Bellassa;Bellassa;Bellassa;;Bellassa;;;;;;;;;x
-PROV937;Province0937;Province0937;Province0937;;Province0937;;;;;;;;;x
+PROV937;Jubilee Wheel;Jubilee Wheel;Jubilee Wheel;;Jubilee Wheel;;;;;;;;;x
 PROV938;Corsin;Corsin;Corsin;;Corsin;;;;;;;;;x
 PROV939;Opiteihr;Opiteihr;Opiteihr;;Opiteihr;;;;;;;;;x
 PROV940;Aleen;Aleen;Aleen;;Aleen;;;;;;;;;x
 PROV941;Joiol;Joiol;Joiol;;Joiol;;;;;;;;;x
 PROV942;Kattada;Kattada;Kattada;;Kattada;;;;;;;;;x
-PROV943;Province0943;Province0943;Province0943;;Province0943;;;;;;;;;x
+PROV943;Kampe;Kampe;Kampe;;Kampe;;;;;;;;;x
 PROV944;Seyugi;Seyugi;Seyugi;;Seyugi;;;;;;;;;x
 PROV945;Atzerri;Atzerri;Atzerri;;Atzerri;;;;;;;;;x
 PROV946;Jaciprus;Jaciprus;Jaciprus;;Jaciprus;;;;;;;;;x
-PROV947;Hofer;Hofer;Hofer;;Hofer;;;;;;;;;x	# Byblos; Not a real/canon name
+PROV947;Amarin;Amarin;Amarin;;Amarin;;;;;;;;;x
 PROV948;Vaklin;Vaklin;Vaklin;;Vaklin;;;;;;;;;x
 PROV949;Jurzan;Jurzan;Jurzan;;Jurzan;;;;;;;;;x
 PROV950;Aquilaris;Aquilaris;Aquilaris;;Aquilaris;;;;;;;;;x
@@ -952,28 +952,28 @@ PROV951;Shalam;Shalam;Shalam;;Shalam;;;;;;;;;x
 PROV952;Byblos;Byblos;Byblos;;Byblos;;;;;;;;;x # Byblos; Not a real/canon name
 PROV953;Balmorra;Balmorra;Balmorra;;Balmorra;;;;;;;;;x
 PROV954;Neimoidia;Neimoidia;Neimoidia;;Neimoidia;;;;;;;;;x
-PROV955;Province0955;Province0955;Province0955;;Province0955;;;;;;;;;x
-PROV956;Weigho;Weigho;Weigho;;Weigho;;;;;;;;;x # Byblos; Not a real/canon name
+PROV955;Dravione;Dravione;Dravione;;Dravione;;;;;;;;;x
+PROV956;Argai;Argai;Argai;;Argai;;;;;;;;;x
 PROV957;Humbarine;Humbarine;Humbarine;;Humbarine;;;;;;;;;x
-PROV958;Province0958;Province0958;Province0958;;Province0958;;;;;;;;;x
+PROV958;Embaril;Embaril;Embaril;;Embaril;;;;;;;;;x
 PROV959;Chryya;Chryya;Chryya;;Chryya;;;;;;;;;x
 PROV960;Lavisar;Lavisar;Lavisar;;Lavisar;;;;;;;;;x
 PROV961;Sochi;Sochi;Sochi;;Sochi;;;;;;;;;x
 PROV962;Voktunma;Voktunma;Voktunma;;Voktunma;;;;;;;;;x
 PROV963;Dagary Minor;Dagary Minor;Dagary Minor;;Dagary Minor;;;;;;;;;x
 PROV964;Exodeen;Exodeen;Exodeen;;Exodeen;;;;;;;;;x
-PROV965;Province0965;Province0965;Province0965;;Province0965;;;;;;;;;x
+PROV965;Pendarr;Pendarr;Pendarr;;Pendarr;;;;;;;;;x
 PROV966;Jutrand;Jutrand;Jutrand;;Jutrand;;;;;;;;;x
-PROV967;Province0967;Province0967;Province0967;;Province0967;;;;;;;;;x
+PROV967;Arbular;Arbular;Arbular;;Arbular;;;;;;;;;x
 PROV968;Pencael;Pencael;Pencael;;Pencael;;;;;;;;;x
-PROV969;Province0969;Province0969;Province0969;;Province0969;;;;;;;;;x
+PROV969;Horos;Horos;Horos;;Horos;;;;;;;;;x
 PROV970;Utapau;Utapau;Utapau;;Utapau;;;;;;;;;x
 PROV971;Boudolayz;Boudolayz;Boudolayz;;Boudolayz;;;;;;;;;x
-PROV972;Province0972;Province0972;Province0972;;Province0972;;;;;;;;;x
-PROV973;Ching;Ching;Ching;;Ching;;;;;;;;;x	# Chazwa; Not a real/canon name
+PROV972;Raquish;Raquish;Raquish;;Raquish;;;;;;;;;x
+PROV973;Secundus Ando;Secundus Ando;Secundus Ando;;Secundus Ando;;;;;;;;;x
 PROV974;Chazwa;Chazwa;Chazwa;;Chazwa;;;;;;;;;x
-PROV975;Province0975;Province0975;Province0975;;Province0975;;;;;;;;;x
-PROV976;Province0976;Province0976;Province0976;;Province0976;;;;;;;;;x
+PROV975;Oden;Oden;Oden;;Oden;;;;;;;;;x
+PROV976;Abbaji;Abbaji;Abbaji;;Abbaji;;;;;;;;;x
 PROV977;Foundry;Foundry;Foundry;;Foundry;;;;;;;;;x
 PROV978;Province0978;Province0978;Province0978;;Province0978;;;;;;;;;x
 PROV979;Derra;Derra;Derra;;Derra;;;;;;;;;x

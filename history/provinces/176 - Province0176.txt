@@ -1,15 +1,14 @@
-# 176 - Province0176
+# 176 - Kalee
 
 # County Title
-title = c_province0176
+title = c_kalee
 
 # Settlements
 max_settlements = 7
-b_barony0176` = tribal
-b_barony0176a = temple
+b_kalee = tribal
 
 # Misc
-culture = uncultured_swine
+culture = kaleesh
 religion = pagan
 
 # History

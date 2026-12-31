@@ -1,15 +1,14 @@
-# 693 - Province0693
+# 693 - Gama
 
 # County Title
-title = c_province0693
+title = c_gama
 
 # Settlements
 max_settlements = 3
-b_barony0693` = tribal
-b_barony0693a = temple
+b_gama = tribal
 
 # Misc
-culture = uncultured_swine
+culture = gama-senn
 religion = pagan
 
 # History

@@ -1,12 +1,11 @@
-# 722 - Province0722
+# 722 - Lansono
 
 # County Title
-title = c_province0722
+title = c_lansono
 
 # Settlements
 max_settlements = 3
-b_barony0722` = tribal
-b_barony0722a = temple
+b_lansono = tribal
 
 # Misc
 culture = uncultured_swine

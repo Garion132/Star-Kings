@@ -1,12 +1,11 @@
-# 388 - Province0388
+# 388 - Fennesa
 
 # County Title
-title = c_province0388
+title = c_fennesa
 
 # Settlements
 max_settlements = 4
-b_barony0388` = tribal
-b_barony0388a = temple
+b_fennesa = tribal
 
 # Misc
 culture = uncultured_swine

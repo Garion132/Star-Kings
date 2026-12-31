@@ -1,15 +1,14 @@
-# 403 - Province0403
+# 403 - Yn
 
 # County Title
-title = c_province0403
+title = c_yn
 
 # Settlements
 max_settlements = 2
-b_barony0403` = tribal
-b_barony0403a = temple
+b_yn = tribal
 
 # Misc
-culture = uncultured_swine
+culture = yn
 religion = pagan
 
 # History

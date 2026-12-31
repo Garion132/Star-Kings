@@ -1,15 +1,14 @@
-# 342 - Province0342
+# 342 - Trevura
 
 # County Title
-title = c_province0342
+title = c_trevura
 
 # Settlements
 max_settlements = 2
-b_barony0342` = tribal
-b_barony0342a = temple
+b_trevura = tribal
 
 # Misc
-culture = uncultured_swine
+culture = droid
 religion = pagan
 
 # History

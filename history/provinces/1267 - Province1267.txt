@@ -8,7 +8,7 @@ max_settlements = 4
 b_zeltros = tribal
 
 # Misc
-culture = uncultured_swine
+culture = zeltron
 religion = pagan
 
 # History

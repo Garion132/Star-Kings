@@ -1,12 +1,11 @@
-# 751 - Province0751
+# 751 - Kobaria
 
 # County Title
-title = c_province0751
+title = c_kobaria
 
 # Settlements
 max_settlements = 3
-b_barony0751` = tribal
-b_barony0751a = temple
+b_kobaria = tribal
 
 # Misc
 culture = uncultured_swine

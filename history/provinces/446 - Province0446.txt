@@ -1,12 +1,11 @@
-# 446 - Province0446
+# 446 - Kalist
 
 # County Title
-title = c_province0446
+title = c_kalist
 
 # Settlements
 max_settlements = 4
-b_barony0446` = tribal
-b_barony0446a = temple
+b_kalist = tribal
 
 # Misc
 culture = uncultured_swine

@@ -1,14 +1,14 @@
-# 972 - Province0972
+# 972 - Raquish
 
 # County Title
-title = c_province0972
+title = c_raquish
 
 # Settlements
 max_settlements = 1
-b_barony0972` = tribal
+b_raquish = tribal
 
 # Misc
-culture = uncultured_swine
+culture = aquala
 religion = pagan
 
 # History

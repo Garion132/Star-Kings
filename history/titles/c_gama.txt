@@ -1,0 +1,12 @@
+900.1.1={
+	liege = e_gal_republic
+}
+1008.1.1={
+	liege = e_new_republic
+}
+1010.10.1 = {
+	liege = e_gal_republic
+}
+1011.1.1={
+	liege = e_new_republic
+}

@@ -1,15 +1,14 @@
-# 576 - Province0576
+# 576 - Kiffu
 
 # County Title
-title = c_province0576
+title = c_kiffu
 
 # Settlements
 max_settlements = 1
-b_barony0576` = tribal
-b_barony0576a = temple
+b_kiffu = tribal
 
 # Misc
-culture = uncultured_swine
+culture = kiffar
 religion = pagan
 
 # History

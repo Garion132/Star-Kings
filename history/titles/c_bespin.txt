@@ -1,3 +1,31 @@
 1.1.1 = {
 	liege = e_gal_republic
 }
+968.1.1={
+	holder = 55230
+}
+983.1.1={
+	holder = 55210
+}
+1001.1.1={
+	holder = 51900 #Lando
+}
+1003.1.1={
+	holder = 2450
+	liege = d_anoat_sector
+}
+1003.8.1={
+	holder = 55240
+}
+1005.1.1={
+	holder = 51900 #Lando
+	liege = e_new_republic
+}
+1005.6.1={
+	holder = 70003
+	liege = 0
+}
+1010.1.1={
+	holder = 60740
+	liege = e_new_republic
+}

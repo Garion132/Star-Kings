@@ -1,6 +1,5 @@
 9999 = {
 	name= "Yoda" # 
-	#dynasty = 5 #Tambor
 	religion = pagan
 	culture = uncultured_swine
 	add_trait = immortal
@@ -19,7 +18,7 @@
 	903.1.1={
 		birth=yes
 	}
-	981.1.1={
+	981.9.1={
 		death=yes
 	}
 }
@@ -69,7 +68,7 @@
 	903.1.1={
 		birth=yes
 	}
-	981.1.1={
+	981.9.1={
 		death=yes
 	}
 }
@@ -81,7 +80,42 @@
 	924.1.1={
 		birth=yes
 	}
-	981.1.1={
+	981.9.1={
+		death=yes
+	}
+}
+10041 = {
+	name= "Hask" #
+	religion = pagan
+	culture = neimoidian
+	909.1.1={
+		birth=yes
+	}
+	971.1.1={
+		death=yes
+	}
+}
+10042 = {
+	name= "Sentepeth" #
+	dynasty = 250 #Findos
+	religion = pagan
+	culture = neimoidian
+	937.1.1={
+		birth=yes
+	}
+	1002.1.1={
+		death=yes
+	}
+}
+10043 = {
+	name= "Marath" #
+	dynasty = 251 #Vooro
+	religion = pagan
+	culture = neimoidian
+	928.1.1={
+		birth=yes
+	}
+	984.1.1={
 		death=yes
 	}
 }
@@ -273,6 +307,41 @@
 	dynasty = 236 #Gavrisom
 	religion = pagan
 	culture = calibop
+	983.1.1={
+		birth=yes
+	}
+	1030.1.1={
+		death=yes
+	}
+}
+10214 = {
+	name= "Kaell" # 114
+	religion = pagan
+	culture = khommite
+	931.1.1={
+		birth=yes
+	}
+	997.1.1={
+		death=yes
+	}
+}
+10215 = {
+	name= "Kaell" # 115
+	religion = pagan
+	culture = khommite
+	father = 10214 #clone
+	951.1.1={
+		birth=yes
+	}
+	1012.1.1={
+		death=yes
+	}
+}
+10216 = {
+	name= "Kaell" # 116
+	religion = pagan
+	culture = khommite
+	father = 10215 #clone
 	983.1.1={
 		birth=yes
 	}

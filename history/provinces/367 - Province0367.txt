@@ -1,12 +1,11 @@
-# 367 - Province0367
+# 367 - Pa Tho
 
 # County Title
-title = c_province0367
+title = c_pa_tho
 
 # Settlements
 max_settlements = 4
-b_barony0367` = tribal
-b_barony0367a = temple
+b_pa_tho = tribal
 
 # Misc
 culture = uncultured_swine

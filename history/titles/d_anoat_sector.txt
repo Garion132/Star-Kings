@@ -1,0 +1,10 @@
+1000.1.1={
+	holder = 55240
+	liege = e_gal_republic
+}
+1004.1.1={
+	liege = 0
+}
+1005.1.1={
+	holder = 0
+}

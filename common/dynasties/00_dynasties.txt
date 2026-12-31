@@ -994,6 +994,154 @@
 	name="Gogum"
 	culture="geonosian"
 }
+250 = {
+	name="Findos"
+	culture="neimoidian"
+}
+251 = {
+	name="Vooro"
+	culture="neimoidian"
+}
+252 = {
+	name="Clynch"
+	culture="core_worlder"
+}
+253 = {
+	name="Ko"
+	culture="core_worlder"
+}
+254 = {
+	name="Darpheos"
+	culture="core_worlder"
+}
+255 = {
+	name="Stark"
+	culture="core_worlder"
+}
+256 = {
+	name="Rossum"
+	culture="core_worlder"
+}
+257 = {
+	name="Cross"
+	culture="core_worlder"
+}
+258 = {
+	name="Gaitag"
+	culture="qiraash"
+}
+259 = {
+	name="Gaitag-Delio"
+	culture="qiraash"
+}
+260 = {
+	name="Vrescot"
+	culture="j_feh"
+}
+261 = {
+	name="Raynor"
+	culture="core_worlder"
+}
+262 = {
+	name="Sunn-Childe"
+	culture="jaswik"
+}
+263 = {
+	name="Wermis"
+	culture="core_worlder"
+}
+264 = {
+	name="Raventhorn"
+	culture="zeltron"
+}
+265 = {
+	name="Treece"
+	culture="core_worlder"
+}
+266 = {
+	name="Shallence"
+	culture="core_worlder"
+}
+267 = {
+	name="Adelhard"
+	culture="core_worlder"
+}
+268 = {
+	name="Delvardus"
+	culture="core_worlder"
+}
+269 = {
+	name="Cronus"
+	culture="core_worlder"
+}
+270 = {
+	name="Andal"
+	culture="core_worlder"
+}
+271 = {
+	name="Delan"
+	culture="core_worlder"
+}
+272 = {
+	name="jai Sheelal"
+	culture="Kalessh"
+}
+273 = {
+	name="lij Kummar"
+	culture="Kalessh"
+}
+274 = {
+	name="san Sk'ar"
+	culture="Kalessh"
+}
+275 = {
+	name="Tavier"
+	culture="bitthaevrian"
+}
+276 = {
+	name="Hrul"
+	culture="core_worlder"
+}
+277 = {
+	name="Kaine"
+	culture="core_worlder"
+}
+278 = {
+	name="Cobral"
+	culture="core_worlder"
+}
+279 = {
+	name="Harrsk"
+	culture="core_worlder"
+}
+280 = {
+	name="Tarturi"
+	culture="core_worlder"
+}
+281 = {
+	name="Sauro"
+	culture="core_worlder"
+}
+282 = {
+	name="Bu"
+	culture="core_worlder"
+}
+283 = {
+	name="Tu"
+	culture="ishi_tib"
+}
+284 = {
+	name="Bulq"
+	culture="weequay"
+}
+285 = {
+	name="Blask"
+	culture="core_worlder"
+}
+286 = {
+	name="Vos"
+	culture="kiffar"
+}
 
 300 = {
 	name="Skywalker"

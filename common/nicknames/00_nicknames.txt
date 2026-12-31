@@ -2716,3 +2716,5 @@ nick_the_elder = {
 
 nick_the_lesser = {}
 nick_the_vaulted = {}
+nick_the_insensate = {}
+nick_grevious = {}

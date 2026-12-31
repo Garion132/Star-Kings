@@ -1,12 +1,11 @@
-# 937 - Province0937
+# 937 - Jubille Wheel
 
 # County Title
-title = c_province0937
+title = c_jubille_wheel
 
 # Settlements
 max_settlements = 3
-b_barony0937` = tribal
-b_barony0937a = temple
+b_jubille_wheel = tribal
 
 # Misc
 culture = uncultured_swine

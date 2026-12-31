@@ -1,12 +1,11 @@
-# 764 - Province0764
+# 764 - Shumogi
 
 # County Title
-title = c_province0764
+title = c_shumogi
 
 # Settlements
 max_settlements = 2
-b_barony0764` = tribal
-b_barony0764a = temple
+b_shumogi = tribal
 
 # Misc
 culture = uncultured_swine

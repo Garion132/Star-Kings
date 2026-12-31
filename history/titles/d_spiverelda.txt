@@ -13,3 +13,9 @@
 965.1.1 = {
 	holder = 60020
 }
+977.9.1={
+	liege = e_CIS
+}
+981.9.1 = {
+	liege = e_gal_republic
+}

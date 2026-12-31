@@ -1,3 +1,26 @@
-1.1.1 = {
+916.1.1={
+	holder = 60700
+}
+963.1.1={
+	holder = 60361
+}
+967.1.1={
+	holder = 60710
+}
+971.1.1={
+	holder = 55210
+}
+977.1.1={
+	holder = 60720
+}
+982.1.1={
+	holder = 51091
+}
+1000.5.1={
+	holder = 2440
 	liege = e_gal_republic
+}
+1004.1.1={
+	holder = 55220
+	liege = e_new_republic
 }

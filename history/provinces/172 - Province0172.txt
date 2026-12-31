@@ -1,15 +1,14 @@
-# 172 - Province0172
+# 172 - Tovarskl
 
 # County Title
-title = c_province0172
+title = c_tovarskl
 
 # Settlements
 max_settlements = 6
-b_barony0172` = tribal
-b_barony0172a = temple
+b_tovarskl = tribal
 
 # Misc
-culture = uncultured_swine
+culture = yamrii
 religion = pagan
 
 # History

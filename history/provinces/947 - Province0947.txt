@@ -1,12 +1,11 @@
-# 947 - Province0947
+# 947 - Amarin
 
 # County Title
-title = c_province0947
+title = c_amarin
 
 # Settlements
 max_settlements = 3
-b_barony0947` = tribal
-b_barony0947a = temple
+b_amarin = tribal
 
 # Misc
 culture = uncultured_swine

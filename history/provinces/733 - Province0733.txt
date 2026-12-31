@@ -1,12 +1,11 @@
-# 733 - Province0733
+# 733 - Andara
 
 # County Title
-title = c_province0733
+title = c_andara
 
 # Settlements
 max_settlements = 2
-b_barony0733` = tribal
-b_barony0733a = temple
+b_andara = tribal
 
 # Misc
 culture = uncultured_swine

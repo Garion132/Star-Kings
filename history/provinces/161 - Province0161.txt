@@ -1,12 +1,11 @@
-# 161 - Province0161
+# 161 - Shasfath
 
 # County Title
-title = c_province0161
+title = c_shasfath
 
 # Settlements
 max_settlements = 5
-b_barony0161` = tribal
-b_barony0161a = temple
+b_shasfath = tribal
 
 # Misc
 culture = uncultured_swine

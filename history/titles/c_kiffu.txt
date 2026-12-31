@@ -1,0 +1,21 @@
+1.1.1={
+	liege = e_gal_republic
+}
+900.1.1={
+	holder = 60790
+}
+927.6.1={
+	holder = 60791
+}
+934.1.1={
+	holder = 60793
+}
+940.1.1={
+	holder = 60794
+}
+978.6.1={
+	liege = e_CIS
+}
+981.9.1={
+	liege = e_gal_republic
+}

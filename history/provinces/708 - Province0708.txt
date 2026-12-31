@@ -1,12 +1,11 @@
-# 708 - Province0708
+# 708 - Qat Chrystac
 
 # County Title
-title = c_province0708
+title = c_qat_chrystac
 
 # Settlements
 max_settlements = 3
-b_barony0708` = tribal
-b_barony0708a = temple
+b_qat_chrystac = tribal
 
 # Misc
 culture = uncultured_swine

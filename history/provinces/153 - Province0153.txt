@@ -1,12 +1,11 @@
-# 153 - Province0153
+# 153 - K'taktaxka
 
 # County Title
-title = c_province0153
+title = c_k_taktaxka
 
 # Settlements
 max_settlements = 5
-b_barony0153` = tribal
-b_barony0153a = temple
+b_k_taktaxka = tribal
 
 # Misc
 culture = uncultured_swine

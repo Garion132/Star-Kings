@@ -1,12 +1,11 @@
-# 349 - Province0349
+# 349 - Cortina
 
 # County Title
-title = c_province0349
+title = c_cortina
 
 # Settlements
 max_settlements = 4
-b_barony0349` = tribal
-b_barony0349a = temple
+b_cortina = tribal
 
 # Misc
 culture = uncultured_swine

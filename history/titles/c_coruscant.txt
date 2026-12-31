@@ -30,4 +30,5 @@
 }
 1007.7.1={
 	holder = 2030 #NR takes it, Mon Mothma is head of state
+	liege = e_new_republic
 }

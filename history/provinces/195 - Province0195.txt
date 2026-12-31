@@ -1,12 +1,11 @@
-# 195 - Province0195
+# 195 - Ord Thoden
 
 # County Title
-title = c_province0195
+title = c_ord_thoden
 
 # Settlements
 max_settlements = 3
-b_barony0195` = tribal
-b_barony0195a = temple
+b_ord_thoden = tribal
 
 # Misc
 culture = uncultured_swine

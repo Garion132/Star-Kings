@@ -718,17 +718,20 @@ From;To;Type;Through;-1;-1;-1;-1;Comment
 1831;1813;major_river;;-1;-1;-1;-1;Kismaano to Cadinth
 1766;1799;major_river;;-1;-1;-1;-1;Lianna to Spinax
 1813;1799;major_river;;-1;-1;-1;-1;Cadinth to Spinax
-1813;1845;major_river;;-1;-1;-1;-1;Cadinth to Desargorr
-1862;1845;major_river;;-1;-1;-1;-1;Voss to Desargorr
+1813;0958;major_river;;-1;-1;-1;-1;Cadinth to Embaril
+1862;0958;major_river;;-1;-1;-1;-1;Voss to Embaril
 1862;1882;major_river;;-1;-1;-1;-1;Voss to Jaminere
-1849;1882;major_river;;-1;-1;-1;-1;Corlax to Jaminere
-1849;1840;major_river;;-1;-1;-1;-1;Corlax to Omman
+1849;0955;major_river;;-1;-1;-1;-1;Corlax to Dravione
+1849;0947;major_river;;-1;-1;-1;-1;Corlax to Amarin
+0947;1840;major_river;;-1;-1;-1;-1;Amarin to Omman
 1824;1840;major_river;;-1;-1;-1;-1;Folende to Omman
 1824;1802;major_river;;-1;-1;-1;-1;Folende to Desevro
 1841;1885;major_river;;-1;-1;-1;-1;Arramanx to Derellium
 1887;1885;major_river;;-1;-1;-1;-1;Panna to Derellium
 1887;1901;major_river;;-1;-1;-1;-1;Panna to Corlass
-1882;1901;major_river;;-1;-1;-1;-1;Jaminere to Corlass
+1882;0955;major_river;;-1;-1;-1;-1;Jaminere to Dravione
+0955;0956;major_river;;-1;-1;-1;-1;Dravione to Argai
+0956;1901;major_river;;-1;-1;-1;-1;Argai to Corlass
 1903;1885;major_river;;-1;-1;-1;-1;Eibon to Derellium
 1903;1914;major_river;;-1;-1;-1;-1;Eibon to Algor
 1921;1914;major_river;;-1;-1;-1;-1;Saheelindeel to Algor
@@ -1231,8 +1234,7 @@ From;To;Type;Through;-1;-1;-1;-1;Comment
 1612;1589;sea;;-1;-1;-1;-1;Rodia to Ragan
 1612;0051;sea;;-1;-1;-1;-1;Rodia to Christophsis
 1612;1618;sea;;-1;-1;-1;-1;Rodia to Pii
-1585;0073;sea;;-1;-1;-1;-1;Tythe to Savareen
-1474;1517;sea;;-1;-1;-1;-1;Andosha to Ando 
+1585;0073;sea;;-1;-1;-1;-1;Tythe to Savareen 
 1669;1663;sea;;-1;-1;-1;-1;Dalchon to Shimia
 1663;0086;sea;;-1;-1;-1;-1;Shimia to Mynos III
 1605;0086;sea;;-1;-1;-1;-1;Orvax to Mynos III
@@ -1805,7 +1807,8 @@ From;To;Type;Through;-1;-1;-1;-1;Comment
 0579;0586;sea;;-1;-1;-1;-1;Quesaya to Ukatis
 0608;0629;sea;;-1;-1;-1;-1;Borkyne to Rainos Cluster
 0686;0629;sea;;-1;-1;-1;-1;Ord Vaug to Rainos Cluster
-0686;0621;sea;;-1;-1;-1;-1;Ord Vaug to Nkllon
+0686;0965;sea;;-1;-1;-1;-1;Ord Vaug to Pendarr
+0965;0621;sea;;-1;-1;-1;-1;Pendarr to Nkllon
 0224;0193;sea;;-1;-1;-1;-1;Elbara to Porchello
 0089;0090;sea;;-1;-1;-1;-1;Firrerre to Houche
 0087;0090;sea;;-1;-1;-1;-1;Rattatak to Houche
@@ -2247,3 +2250,35 @@ From;To;Type;Through;-1;-1;-1;-1;Comment
 1646;0930;sea;;-1;-1;-1;-1;Tatooine to Zaadja
 1674;0934;sea;;-1;-1;-1;-1;Geonosis to Xorrn
 1801;0934;sea;;-1;-1;-1;-1;Hypori to Xorrn
+0426;0935;sea;;-1;-1;-1;-1;Steelious to Yarrv
+0943;0731;sea;;-1;-1;-1;-1;Kampe to Ebaq
+1845;0958;sea;;-1;-1;-1;-1;Desargorr to Embaril 
+0708;0813;sea;;-1;-1;-1;-1;Qat Chrystac to Alakatha 
+0708;0621;sea;;-1;-1;-1;-1;Qat Chrystac to Nkllon
+1474;0967;sea;;-1;-1;-1;-1;Andosha to Arbular
+0969;0967;sea;;-1;-1;-1;-1;Horos to Arbular
+0972;0967;sea;;-1;-1;-1;-1;Raquish to Arbular
+0969;1517;sea;;-1;-1;-1;-1;Horos to Ando
+0972;1517;sea;;-1;-1;-1;-1;Raquish to Ando
+0973;1517;sea;;-1;-1;-1;-1;Secundus Ando to Ando
+0196;0176;sea;;-1;-1;-1;-1;Vexta to Kalee
+0166;0176;sea;;-1;-1;-1;-1;Guiteica to Kalee
+0158;0975;sea;;-1;-1;-1;-1;Huk to Oden
+0975;0176;sea;;-1;-1;-1;-1;Oden to Kalee
+0172;0176;sea;;-1;-1;-1;-1;Tovarski to Kalee
+0158;0172;sea;;-1;-1;-1;-1;Huk to Tovarski 
+0158;0160;sea;;-1;-1;-1;-1;Huk to Parshoone 
+0196;0195;sea;;-1;-1;-1;-1;Vexta to Ord Thoden
+0203;0195;sea;;-1;-1;-1;-1;Taspir to Ord Thoden
+0723;0733;sea;;-1;-1;-1;-1;Andara to Sestria
+0732;0764;sea;;-1;-1;-1;-1;Hemei to Shumogi
+0802;0784;sea;;-1;-1;-1;-1;Columus to Lettow
+0349;0410;sea;;-1;-1;-1;-1;Cortina to Thebeon
+0600;0576;sea;;-1;-1;-1;-1;Vanik to Kiffu
+0517;0576;sea;;-1;-1;-1;-1;Janara to Kiffu
+0517;0518;sea;;-1;-1;-1;-1;Janara to Ketal
+0394;0518;sea;;-1;-1;-1;-1;Dulin to Ketal
+0616;0518;sea;;-1;-1;-1;-1;Laertos to Ketal
+0616;0665;sea;;-1;-1;-1;-1;Laertos to Tauber
+0656;0709;sea;;-1;-1;-1;-1;Tibrin to Echnos
+0656;0587;major_river;;-1;-1;-1;-1;Tibrin to Belsavis

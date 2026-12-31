@@ -1,15 +1,14 @@
-# 444 - Province0444
+# 444 - Constancia
 
 # County Title
-title = c_province0444
+title = c_constancia
 
 # Settlements
 max_settlements = 4
-b_barony0444` = tribal
-b_barony0444a = temple
+b_constancia = tribal
 
 # Misc
-culture = uncultured_swine
+culture = constancian
 religion = pagan
 
 # History

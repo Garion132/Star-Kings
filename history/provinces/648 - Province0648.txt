@@ -1,12 +1,11 @@
-# 648 - Province0648
+# 648 - Azbrian
 
 # County Title
-title = c_province0648
+title = c_azbrian
 
 # Settlements
 max_settlements = 2
-b_barony0648` = tribal
-b_barony0648a = temple
+b_azbrian = tribal
 
 # Misc
 culture = uncultured_swine

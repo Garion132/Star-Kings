@@ -4,3 +4,6 @@
 786.1.1={
 	liege = k_trade_federation
 }
+1000.1.1={
+	liege = e_gal_republic
+}

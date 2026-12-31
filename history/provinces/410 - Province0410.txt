@@ -1,12 +1,11 @@
-# 410 - Province0410
+# 410 - Thebeon
 
 # County Title
-title = c_province0410
+title = c_thebeon
 
 # Settlements
 max_settlements = 4
-b_barony0410` = tribal
-b_barony0410a = temple
+b_thebeon = tribal
 
 # Misc
 culture = uncultured_swine

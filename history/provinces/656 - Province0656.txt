@@ -1,15 +1,14 @@
-# 656 - Province0656
+# 656 - Tibrin
 
 # County Title
-title = c_province0656
+title = c_tibrin
 
 # Settlements
 max_settlements = 3
-b_barony0656` = tribal
-b_barony0656a = temple
+b_tibrin = tribal
 
 # Misc
-culture = uncultured_swine
+culture = ishi_tib
 religion = pagan
 
 # History

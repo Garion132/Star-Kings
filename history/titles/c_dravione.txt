@@ -1,0 +1,6 @@
+1.1.1={
+	liege = d_jaminere_marches
+}
+981.9.1={
+	liege = e_gal_republic
+}

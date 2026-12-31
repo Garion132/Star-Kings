@@ -1,12 +1,11 @@
-# 935 - Province0935
+# 935 - Yarrv
 
 # County Title
-title = c_province0935
+title = c_yarrv
 
 # Settlements
 max_settlements = 3
-b_barony0935` = tribal
-b_barony0935a = temple
+b_yarrv = tribal
 
 # Misc
 culture = uncultured_swine

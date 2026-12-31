@@ -1,12 +1,11 @@
-# 516 - Province0516
+# 516 - Plexis
 
 # County Title
-title = c_province0516
+title = c_plexis
 
 # Settlements
 max_settlements = 2
-b_barony0516` = tribal
-b_barony0516a = temple
+b_plexis = tribal
 
 # Misc
 culture = uncultured_swine

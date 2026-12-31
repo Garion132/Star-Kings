@@ -1,12 +1,11 @@
-# 769 - Province0769
+# 769 - Karvoss
 
 # County Title
-title = c_province0769
+title = c_karvoss
 
 # Settlements
 max_settlements = 3
-b_barony0769` = tribal
-b_barony0769a = temple
+b_karvoss = tribal
 
 # Misc
 culture = uncultured_swine

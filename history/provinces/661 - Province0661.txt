@@ -1,15 +1,14 @@
-# 661 - Province0661
+# 661 - Balosar
 
 # County Title
-title = c_province0661
+title = c_balosar
 
 # Settlements
 max_settlements = 3
-b_barony0661` = tribal
-b_barony0661a = temple
+b_balosar = tribal
 
 # Misc
-culture = uncultured_swine
+culture = balosar
 religion = pagan
 
 # History

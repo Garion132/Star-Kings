@@ -1,12 +1,11 @@
-# 607 - Province0607
+# 607 - Lujo
 
 # County Title
-title = c_province0607
+title = c_lujo
 
 # Settlements
 max_settlements = 1
-b_barony0607` = tribal
-b_barony0607a = temple
+b_lujo = tribal
 
 # Misc
 culture = uncultured_swine

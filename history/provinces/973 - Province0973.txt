@@ -1,15 +1,14 @@
-# 973 - Province0973
+# 973 - Secundus Ando
 
 # County Title
-title = c_province0973
+title = c_secundus_ando
 
 # Settlements
 max_settlements = 1
-b_barony0973` = tribal
-b_barony0973a = temple
+b_secundus_ando = tribal
 
 # Misc
-culture = uncultured_swine
+culture = harch
 religion = pagan
 
 # History

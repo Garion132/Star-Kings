@@ -1,12 +1,11 @@
-# 426 - Province0426
+# 426 - Steelious
 
 # County Title
-title = c_province0426
+title = c_steelious
 
 # Settlements
 max_settlements = 4
-b_barony0426` = tribal
-b_barony0426a = temple
+b_steelious = tribal
 
 # Misc
 culture = uncultured_swine

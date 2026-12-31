@@ -1,15 +1,14 @@
-# 158 - Province0158
+# 158 - Huk
 
 # County Title
-title = c_province0158
+title = c_huk
 
 # Settlements
 max_settlements = 5
-b_barony0158` = tribal
-b_barony0158a = temple
+b_huk = tribal
 
 # Misc
-culture = uncultured_swine
+culture = yamrii
 religion = pagan
 
 # History

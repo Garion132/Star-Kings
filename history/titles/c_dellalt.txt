@@ -1,3 +1,9 @@
 1.1.1={
 	liege = e_gal_republic
 }
+978.1.1={
+	liege = e_CIS
+}
+981.9.1={
+	liege = e_gal_republic
+}

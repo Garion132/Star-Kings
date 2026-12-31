@@ -10,3 +10,15 @@
 967.1.1={
 	holder = 51560
 }
+1000.1.1={
+	holder = 51567
+}
+1004.1.1={
+	liege = k_eriadu_authority
+}
+1005.6.1={
+	liege = 0
+}
+1010.1.1={
+	liege = e_new_republic
+}

@@ -13,3 +13,11 @@
 957.1.1 = {
 	holder = 103015
 }
+1000.1.1={
+	holder = 55240
+	liege = d_anoat_sector
+}
+1005.1.1={
+	holder = 0
+	liege = e_new_republic
+}

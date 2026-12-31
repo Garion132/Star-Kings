@@ -1,12 +1,11 @@
-# 784 - Province0784
+# 784 - Lettow
 
 # County Title
-title = c_province0784
+title = c_lettow
 
 # Settlements
 max_settlements = 2
-b_barony0784` = tribal
-b_barony0784a = temple
+b_lettow = tribal
 
 # Misc
 culture = uncultured_swine

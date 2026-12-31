@@ -4,3 +4,9 @@
 964.1.1={
 	holder = 51070
 }
+978.1.1={
+	liege = 0 #Declares Neutrality
+}
+981.9.1={
+	liege = e_gal_republic
+}
